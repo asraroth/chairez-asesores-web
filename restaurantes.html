@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="es-MX" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restaurantes y Comercios — Cobros, Protección y Liquidez | Cháirez Asesores Financieros</title>
+  <meta name="description" content="Terminales Punto de Venta fijas e inalámbricas con MSI, Seguro TPV, Crédito Express Restauranteros y cuentas operativas con atención directa." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Jost', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              DEFAULT: '#1B274A',
+              dark: '#131C36',
+              light: '#263663',
+            },
+            skyaccent: '#97B6E3',
+            neutralcool: '#D2D6D9',
+            neutralwarm: '#CAC4C2',
+            neutralsand: '#E5DBCC',
+            whatsapp: {
+              DEFAULT: '#16A34A',
+              hover: '#15803D',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Jost', system-ui, -apple-system, sans-serif;
+      font-style: normal;
+      color: #1B274A;
+      background-color: #FFFFFF;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#97B6E3]/30 selection:text-[#1B274A]">
+
+  <!-- Barra de Navegación -->
+  <header class="sticky top-0 z-40 bg-[#1B274A] text-white border-b border-white/10 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between min-h-[76px] py-2 gap-4">
+        <a href="index.html" class="flex items-center gap-3 shrink-0 focus:outline-none">
+          <div class="p-2 rounded-md bg-[#1B274A]">
+            <img src="./assets/logo-inbursa-azul.jpg" alt="Inbursa Asesor Financiero" class="h-10 sm:h-11 w-auto object-contain" />
+          </div>
+          <div class="hidden sm:flex flex-col border-l border-[#97B6E3]/35 pl-3 leading-tight">
+            <span class="text-xs font-medium text-white tracking-wide">Luis Enrique Cháirez</span>
+            <span class="text-[11px] font-normal text-[#D2D6D9]">Cháirez Asesores Financieros</span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-1 xl:gap-2" aria-label="Navegación principal">
+          <a href="index.html" class="px-3 py-2 text-sm font-medium text-white/90 hover:text-[#97B6E3] transition-colors">Inicio</a>
+          <a href="medicos.html" class="px-3 py-2 text-sm font-medium text-white/90 hover:text-[#97B6E3] transition-colors">Médicos</a>
+          <a href="restaurantes.html" aria-current="page" class="px-3 py-2 text-sm font-semibold text-[#97B6E3] border-b-2 border-[#97B6E3]">Restaurantes</a>
+          <a href="empresas.html" class="px-3 py-2 text-sm font-medium text-white/90 hover:text-[#97B6E3] transition-colors">Empresas</a>
+          <a href="familia.html" class="px-3 py-2 text-sm font-medium text-white/90 hover:text-[#97B6E3] transition-colors">Familia</a>
+          <a href="inversiones.html" class="px-3 py-2 text-sm font-medium text-white/90 hover:text-[#97B6E3] transition-colors">Inversiones</a>
+          <a
+            href="https://wa.me/524921448972?text=Hola%20Luis,%20tengo%20un%20negocio/restaurante%20y%20me%20gustar%C3%ADa%20cotizar%20la%20TPV%20o%20el%20Cr%C3%A9dito%20Express."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="ml-3 inline-flex items-center gap-2 rounded-lg bg-[#16A34A] hover:bg-[#15803D] px-4 py-2.5 text-sm font-semibold text-white transition-colors shadow-sm"
+          >
+            <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.9 11.9 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.45-9.91 9.92-9.91 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.89-9.92 9.89Zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+            WhatsApp
+          </a>
+        </nav>
+
+        <button
+          id="menu-toggle"
+          type="button"
+          class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-lg text-white hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-[#97B6E3]"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          aria-label="Abrir menú de navegación"
+        >
+          <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden lg:hidden bg-[#131C36] border-t border-white/10">
+      <div class="px-4 pt-3 pb-5 space-y-1">
+        <p class="px-3 pb-2 text-xs text-[#D2D6D9] border-b border-white/10 sm:hidden">Luis Enrique Cháirez | Cháirez Asesores Financieros</p>
+        <a href="index.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-white/5">Inicio</a>
+        <a href="medicos.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-white/5">Médicos</a>
+        <a href="restaurantes.html" aria-current="page" class="block px-3 py-2.5 rounded-lg text-base font-semibold text-[#97B6E3] bg-white/5">Restaurantes</a>
+        <a href="empresas.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-white/5">Empresas</a>
+        <a href="familia.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-white/5">Familia</a>
+        <a href="inversiones.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-white/5">Inversiones</a>
+        <div class="pt-3">
+          <a
+            href="https://wa.me/524921448972?text=Hola%20Luis,%20tengo%20un%20negocio/restaurante%20y%20me%20gustar%C3%ADa%20cotizar%20la%20TPV%20o%20el%20Cr%C3%A9dito%20Express."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full inline-flex items-center justify-center gap-2 rounded-lg bg-[#16A34A] hover:bg-[#15803D] px-4 py-3 text-sm font-semibold text-white transition-colors"
+          >
+            <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.9 11.9 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.45-9.91 9.92-9.91 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.89-9.92 9.89Zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+            Hablar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Encabezado Hero Editorial 2 Columnas -->
+    <section class="relative bg-[#1B274A] text-white overflow-hidden">
+      <div class="absolute inset-0 pointer-events-none opacity-25" style="background-image: radial-gradient(circle at 85% 20%, #97B6E3 0%, transparent 45%);"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20">
+        <a href="index.html" class="inline-flex items-center gap-2 text-sm font-medium text-[#97B6E3] hover:text-white transition-colors mb-7">
+          ← Volver al inicio
+        </a>
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          <div class="lg:col-span-7">
+            <span class="inline-block rounded-full border border-[#97B6E3]/40 bg-white/5 px-3.5 py-1 text-xs font-semibold uppercase tracking-widest text-[#97B6E3] mb-4">
+              Restaurantes y Comercios
+            </span>
+            <h1 class="text-3xl sm:text-4xl lg:text-[42px] font-bold leading-tight mb-5">
+              Herramientas de cobro, protección y liquidez para Restaurantes y Comercios
+            </h1>
+            <p class="text-base sm:text-lg text-[#D2D6D9] leading-relaxed">
+              No pierdas ventas por falta de terminal ni pongas en riesgo tu negocio ante imprevistos. Opera con tasas competitivas y disponibilidad rápida de tus recursos.
+            </p>
+          </div>
+          <div class="lg:col-span-5">
+            <div class="rounded-2xl overflow-hidden border border-white/15 shadow-xl shadow-black/25 bg-[#1B274A]/20">
+              <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80"
+                alt="Interior elegante y acogedor de un restaurante"
+                loading="eager"
+                class="w-full h-60 sm:h-72 lg:h-[310px] object-cover bg-[#1B274A]/20"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 Tarjetas Detalladas -->
+    <section class="py-16 sm:py-24 bg-[#F7F8FA]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-2 gap-6 lg:gap-8">
+
+          <!-- Tarjeta 1 -->
+          <article class="reveal bg-white rounded-2xl border border-[#D2D6D9] p-7 sm:p-8 shadow-sm hover:border-[#97B6E3] transition-colors flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-5">
+                <span class="w-12 h-12 rounded-xl bg-[#1B274A] text-[#97B6E3] flex items-center justify-center shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
+                </span>
+                <span class="rounded-full bg-[#E5DBCC]/70 text-[#1B274A] px-3 py-1 text-xs font-semibold">Cobros Ágiles</span>
+              </div>
+              <h2 class="text-xl sm:text-2xl font-bold text-[#1B274A] mb-3">
+                Terminal Punto de Venta (TPV) fija e inalámbrica con MSI
+              </h2>
+              <p class="text-sm sm:text-base text-[#1B274A]/80 leading-relaxed mb-5">
+                Cobra directamente en mesa, en barra o a domicilio con equipos confiables, comisiones competitivas y esquemas de Meses Sin Intereses que elevan tu ticket promedio.
+              </p>
+              <ul class="space-y-2.5 text-sm text-[#1B274A]/85">
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-1 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                  <span>Equipos fijos e inalámbricos con conectividad estable para horas pico.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-1 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                  <span>Activación de Meses Sin Intereses y control claro de tus depósitos diarios.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-1 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                  <span>Soporte directo para alta, configuración y seguimiento sin vueltas a sucursal.</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Tarjeta 2 -->
+          <article class="reveal bg-white rounded-2xl border border-[#D2D6D9] p-7 sm:p-8 shadow-sm hover:border-[#97B6E3] transition-colors flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-5">
+                <span class="w-12 h-12 rounded-xl bg-[#1B274A] text-[#97B6E3] flex items-center justify-center shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                </span>
+                <span class="rounded-full bg-[#97B6E3]/25 text-[#1B274A] px-3 py-1 text-xs font-semibold">Blindaje Comercial</span>
+              </div>
+              <h2 class="text-xl sm:text-2xl font-bold text-[#1B274A] mb-3">
+                Seguro TPV para proteger el establecimiento y operación
+              </h2>
+              <p class="text-sm sm:text-base text-[#1B274A]/80 leading-relaxed mb-5">
+                Resguarda tu local, equipo de cocina, mobiliario e inventario ante incendios, robos, daños materiales y responsabilidad civil frente a tus comensales y clientes.
+              </p>
+              <ul class="space-y-2.5 text-sm text-[#1B274A]/85">
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-1 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                  <span>Cobertura pensada para comercios y restaurantes que facturan con terminal.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-1 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                  <span>Protección patrimonial accesible para que un imprevisto no frene tu operación.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-1 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                  <span>Acompañamiento real 24/7 en caso de siniestro o emergencia en tu negocio.</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Tarjeta 3 -->
+          <article class="reveal bg-white rounded-2xl border border-[#D2D6D9] p-7 sm:p-8 shadow-sm hover:border-[#97B6E3] transition-colors flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-5">
+                <span class="w-12 h-12 rounded-xl bg-[#1B274A] text-[#97B6E3] flex items-center justify-center shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                </span>
+                <span class="rounded-full bg-[#E5DBCC]/70 text-[#1B274A] px-3 py-1 text-xs font-semibold">Impulso a tu Negocio</span>
+              </div>
+              <h2 class="text-xl sm:text-2xl font-bold text-[#1B274A] mb-3">
+                Crédito Express Restauranteros
+              </h2>
+              <p class="text-sm sm:text-base text-[#1B274A]/80 leading-relaxed mb-5">
+                Obtén liquidez oportuna para remodelar tu comedor, comprar equipo de cocina, abrir una nueva sucursal o prepararte para temporadas altas sin descapitalizarte.
+              </p>
+              <ul class="space-y-2.5 text-sm text-[#1B274A]/85">
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-1 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                  <span>Proceso ágil basado en la operación real de tu restaurante o comercio.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-1 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                  <span>Plazos claros y pagos diseñados para acompañar tu flujo de ventas.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-1 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                  <span>Revisión transparente de requisitos y simulación directa antes de firmar.</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Tarjeta 4 -->
+          <article class="reveal bg-white rounded-2xl border border-[#D2D6D9] p-7 sm:p-8 shadow-sm hover:border-[#97B6E3] transition-colors flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-4 mb-5">
+                <span class="w-12 h-12 rounded-xl bg-[#1B274A] text-[#97B6E3] flex items-center justify-center shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                </span>
+                <span class="rounded-full bg-[#97B6E3]/25 text-[#1B274A] px-3 py-1 text-xs font-semibold">Control Diario</span>
+              </div>
+              <h2 class="text-xl sm:text-2xl font-bold text-[#1B274A] mb-3">
+                Cuentas Operativas y Empresariales
+              </h2>
+              <p class="text-sm sm:text-base text-[#1B274A]/80 leading-relaxed mb-5">
+                Centraliza tus cobros con tarjeta, paga a proveedores y dispersa nómina con orden financiero y disponibilidad rápida de tus ingresos.
+              </p>
+              <ul class="space-y-2.5 text-sm text-[#1B274A]/85">
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-1 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                  <span>Opciones tanto para Persona Física con Actividad Empresarial como para Personas Morales.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-1 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                  <span>Banca digital práctica para transferencias SPEI, pagos de impuestos y control de sucursales.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-1 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                  <span>Atención ejecutiva directa cuando necesites resolver cualquier movimiento o alta.</span>
+                </li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ¿Cómo funciona tu trámite en 3 pasos? -->
+    <section class="py-16 sm:py-20 bg-[#F8FAFC] border-y border-[#D2D6D9]/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+          <span class="text-xs font-semibold uppercase tracking-widest text-[#1B274A]/65">Proceso ágil y transparente</span>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-[#1B274A]">
+            ¿Cómo funciona tu trámite en 3 pasos?
+          </h2>
+        </div>
+
+        <div class="relative grid md:grid-cols-3 gap-8 lg:gap-10">
+          <!-- Línea conectora sutil en escritorio -->
+          <div class="hidden md:block absolute top-7 left-[16.666%] right-[16.666%] h-0.5 bg-[#97B6E3]/60" aria-hidden="true"></div>
+
+          <!-- Paso 1 -->
+          <div class="reveal relative flex flex-col items-center text-center">
+            <div class="relative z-10 w-14 h-14 rounded-full bg-[#1B274A] text-white font-bold text-lg flex items-center justify-center ring-4 ring-[#F8FAFC] shadow-sm mb-5">
+              1
+            </div>
+            <h3 class="text-lg font-bold text-[#1B274A] mb-2">Revisión rápida por WhatsApp</h3>
+            <p class="text-sm text-[#1B274A]/75 leading-relaxed max-w-xs">
+              Me cuentas qué necesitas y revisamos viabilidad sin compromiso.
+            </p>
+          </div>
+
+          <!-- Paso 2 -->
+          <div class="reveal relative flex flex-col items-center text-center">
+            <div class="relative z-10 w-14 h-14 rounded-full bg-[#1B274A] text-white font-bold text-lg flex items-center justify-center ring-4 ring-[#F8FAFC] shadow-sm mb-5">
+              2
+            </div>
+            <h3 class="text-lg font-bold text-[#1B274A] mb-2">Gestión digital sin filas</h3>
+            <p class="text-sm text-[#1B274A]/75 leading-relaxed max-w-xs">
+              Preparo tu expediente y tramito tu autorización directamente.
+            </p>
+          </div>
+
+          <!-- Paso 3 -->
+          <div class="reveal relative flex flex-col items-center text-center">
+            <div class="relative z-10 w-14 h-14 rounded-full bg-[#1B274A] text-white font-bold text-lg flex items-center justify-center ring-4 ring-[#F8FAFC] shadow-sm mb-5">
+              3
+            </div>
+            <h3 class="text-lg font-bold text-[#1B274A] mb-2">Activación y respaldo continuo</h3>
+            <p class="text-sm text-[#1B274A]/75 leading-relaxed max-w-xs">
+              Recibes tu terminal, línea o póliza lista para operar, con atención directa 24/7.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section class="py-16 sm:py-20 bg-white">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal rounded-3xl bg-[#1B274A] text-white p-8 sm:p-12 text-center shadow-xl">
+          <span class="inline-block text-xs font-semibold uppercase tracking-widest text-[#97B6E3] mb-3">Cotización rápida y directa</span>
+          <h2 class="text-2xl sm:text-3xl font-bold mb-4">
+            ¿Listo para mejorar las comisiones de tu terminal o impulsar tu restaurante?
+          </h2>
+          <p class="text-sm sm:text-base text-[#D2D6D9] max-w-2xl mx-auto mb-8">
+            Mándame un mensaje por WhatsApp, dime el giro de tu negocio y te presento números claros para tu TPV, Seguro TPV o Crédito Express.
+          </p>
+          <a
+            href="https://wa.me/524921448972?text=Hola%20Luis,%20tengo%20un%20negocio/restaurante%20y%20me%20gustar%C3%ADa%20cotizar%20la%20TPV%20o%20el%20Cr%C3%A9dito%20Express."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-2.5 rounded-xl bg-[#16A34A] hover:bg-[#15803D] px-7 py-4 text-base font-semibold text-white transition-colors shadow-lg"
+          >
+            <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.9 11.9 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.45-9.91 9.92-9.91 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.89-9.92 9.89Zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+            Cotizar TPV o Crédito Express
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de Página -->
+  <footer class="bg-[#1B274A] text-white border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid md:grid-cols-12 gap-10 pb-10 border-b border-white/15">
+        <div class="md:col-span-5 space-y-4">
+          <div class="inline-block p-2 rounded-md bg-[#1B274A]">
+            <img src="./assets/logo-inbursa-azul.jpg" alt="Inbursa Asesor Financiero" class="h-11 w-auto object-contain" />
+          </div>
+          <p class="text-sm text-[#D2D6D9] leading-relaxed">
+            Luis Enrique Cháirez · Cháirez Asesores Financieros. Asesoría directa y transparente para profesionistas, negocios, empresas y familias.
+          </p>
+        </div>
+
+        <div class="md:col-span-4 space-y-3 text-sm text-[#D2D6D9]">
+          <h3 class="text-white font-semibold uppercase tracking-wider text-xs mb-3">Contacto y Horarios</h3>
+          <p>
+            <strong class="text-white font-medium">Contacto Directo:</strong>
+            <a href="https://wa.me/524921448972?text=Hola%20Luis,%20tengo%20un%20negocio/restaurante%20y%20me%20gustar%C3%ADa%20cotizar%20la%20TPV%20o%20el%20Cr%C3%A9dito%20Express." target="_blank" rel="noopener noreferrer" class="text-[#97B6E3] hover:underline ml-1">WhatsApp 492 144 8972</a>
+          </p>
+          <p><strong class="text-white font-medium">Horario de asesoría y trámites:</strong> Lunes a sábado de 8:30 a.m. a 8:00 p.m.</p>
+          <p><strong class="text-white font-medium">Respaldo:</strong> Atención a siniestros y emergencias 24/7.</p>
+          <p><strong class="text-white font-medium">Cobertura:</strong> Atención presencial en Colima y Zacatecas · Gestión digital en todo México.</p>
+        </div>
+
+        <div class="md:col-span-3 space-y-2 text-sm text-[#D2D6D9]">
+          <h3 class="text-white font-semibold uppercase tracking-wider text-xs mb-3">Secciones</h3>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="hover:text-[#97B6E3] transition-colors">Inicio</a></li>
+            <li><a href="medicos.html" class="hover:text-[#97B6E3] transition-colors">Médicos</a></li>
+            <li><a href="restaurantes.html" class="hover:text-[#97B6E3] transition-colors">Restaurantes</a></li>
+            <li><a href="empresas.html" class="hover:text-[#97B6E3] transition-colors">Empresas</a></li>
+            <li><a href="familia.html" class="hover:text-[#97B6E3] transition-colors">Familia</a></li>
+            <li><a href="inversiones.html" class="hover:text-[#97B6E3] transition-colors">Inversiones</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 text-xs text-[#D2D6D9]/85 leading-relaxed space-y-2">
+        <p>
+          Luis Enrique Cháirez — Asesor Financiero independiente autorizado para la intermediación de productos de Grupo Financiero Inbursa y Promotor Autorizado de Atila Financiera. Este portal es operado por Cháirez Asesores Financieros por cuenta propia y no constituye un sitio oficial de Grupo Financiero Inbursa.
+        </p>
+        <p class="text-[#D2D6D9]/65">© <span id="year"></span> Cháirez Asesores Financieros. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón Flotante de WhatsApp -->
+  <a
+    href="https://wa.me/524921448972?text=Hola%20Luis,%20tengo%20un%20negocio/restaurante%20y%20me%20gustar%C3%ADa%20cotizar%20la%20TPV%20o%20el%20Cr%C3%A9dito%20Express."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar a Luis Enrique Cháirez por WhatsApp"
+    class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2.5 rounded-full bg-[#16A34A] hover:bg-[#15803D] text-white px-4 py-3.5 sm:px-5 shadow-xl shadow-black/25 transition-transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#16A34A]"
+  >
+    <svg class="w-6 h-6 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.9 11.9 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.45-9.91 9.92-9.91 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.89-9.92 9.89Zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+    <span class="hidden sm:inline text-sm font-semibold">WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      const yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      const toggleBtn = document.getElementById('menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('icon-open');
+      const iconClose = document.getElementById('icon-close');
+
+      if (toggleBtn && mobileMenu) {
+        toggleBtn.addEventListener('click', function () {
+          const isOpen = !mobileMenu.classList.contains('hidden');
+          mobileMenu.classList.toggle('hidden');
+          iconOpen.classList.toggle('hidden');
+          iconClose.classList.toggle('hidden');
+          toggleBtn.setAttribute('aria-expanded', String(!isOpen));
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+            mobileMenu.classList.add('hidden');
+            iconOpen.classList.remove('hidden');
+            iconClose.classList.add('hidden');
+            toggleBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12 }
+        );
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="es-MX" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luis Enrique Cháirez | Cháirez Asesores Financieros — Asesoría Financiera, Bancaria y Patrimonial</title>
+  <meta name="description" content="Asesoría financiera, bancaria y patrimonial con trato directo en Colima, Zacatecas y todo México. Soluciones para médicos, restaurantes, empresas, familias e inversionistas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Jost', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              DEFAULT: '#1B274A',
+              dark: '#131C36',
+              light: '#263663',
+            },
+            skyaccent: '#97B6E3',
+            neutralcool: '#D2D6D9',
+            neutralwarm: '#CAC4C2',
+            neutralsand: '#E5DBCC',
+            whatsapp: {
+              DEFAULT: '#16A34A',
+              hover: '#15803D',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Jost', system-ui, -apple-system, sans-serif;
+      font-style: normal;
+      color: #1B274A;
+      background-color: #FFFFFF;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#97B6E3]/30 selection:text-[#1B274A]">
+
+  <!-- Barra de Navegación -->
+  <header class="sticky top-0 z-40 bg-[#1B274A] text-white border-b border-white/10 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between min-h-[76px] py-2 gap-4">
+        <!-- Logo Institucional + Marca Propia (sin mayor peso visual que el logo institucional) -->
+        <a href="index.html" class="flex items-center gap-3 shrink-0 group focus:outline-none">
+          <div class="p-2 rounded-md bg-[#1B274A]">
+            <img
+              src="./assets/logo-inbursa-azul.jpg"
+              alt="Inbursa Asesor Financiero"
+              class="h-10 sm:h-11 w-auto object-contain"
+            />
+          </div>
+          <div class="hidden sm:flex flex-col border-l border-[#97B6E3]/35 pl-3 leading-tight">
+            <span class="text-xs font-medium text-white tracking-wide">Luis Enrique Cháirez</span>
+            <span class="text-[11px] font-normal text-[#D2D6D9]">Cháirez Asesores Financieros</span>
+          </div>
+        </a>
+
+        <!-- Navegación Escritorio -->
+        <nav class="hidden lg:flex items-center gap-1 xl:gap-2" aria-label="Navegación principal">
+          <a href="index.html" aria-current="page" class="px-3 py-2 text-sm font-semibold text-[#97B6E3] border-b-2 border-[#97B6E3]">Inicio</a>
+          <a href="medicos.html" class="px-3 py-2 text-sm font-medium text-white/90 hover:text-[#97B6E3] transition-colors">Médicos</a>
+          <a href="restaurantes.html" class="px-3 py-2 text-sm font-medium text-white/90 hover:text-[#97B6E3] transition-colors">Restaurantes</a>
+          <a href="empresas.html" class="px-3 py-2 text-sm font-medium text-white/90 hover:text-[#97B6E3] transition-colors">Empresas</a>
+          <a href="familia.html" class="px-3 py-2 text-sm font-medium text-white/90 hover:text-[#97B6E3] transition-colors">Familia</a>
+          <a href="inversiones.html" class="px-3 py-2 text-sm font-medium text-white/90 hover:text-[#97B6E3] transition-colors">Inversiones</a>
+          <a
+            href="https://wa.me/524921448972?text=Hola%20Luis,%20vi%20tu%20p%C3%A1gina%20principal%20y%20quiero%20platicar%20sobre%20una%20asesor%C3%ADa."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="ml-3 inline-flex items-center gap-2 rounded-lg bg-[#16A34A] hover:bg-[#15803D] px-4 py-2.5 text-sm font-semibold text-white transition-colors shadow-sm"
+          >
+            <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.9 11.9 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.45-9.91 9.92-9.91 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.89-9.92 9.89Zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+            WhatsApp
+          </a>
+        </nav>
+
+        <!-- Botón Hamburguesa Móvil -->
+        <button
+          id="menu-toggle"
+          type="button"
+          class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-lg text-white hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-[#97B6E3]"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          aria-label="Abrir menú de navegación"
+        >
+          <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú Móvil -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-[#131C36] border-t border-white/10">
+      <div class="px-4 pt-3 pb-5 space-y-1">
+        <p class="px-3 pb-2 text-xs text-[#D2D6D9] border-b border-white/10 sm:hidden">Luis Enrique Cháirez | Cháirez Asesores Financieros</p>
+        <a href="index.html" aria-current="page" class="block px-3 py-2.5 rounded-lg text-base font-semibold text-[#97B6E3] bg-white/5">Inicio</a>
+        <a href="medicos.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-white/5">Médicos</a>
+        <a href="restaurantes.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-white/5">Restaurantes</a>
+        <a href="empresas.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-white/5">Empresas</a>
+        <a href="familia.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-white/5">Familia</a>
+        <a href="inversiones.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-white/5">Inversiones</a>
+        <div class="pt-3">
+          <a
+            href="https://wa.me/524921448972?text=Hola%20Luis,%20vi%20tu%20p%C3%A1gina%20principal%20y%20quiero%20platicar%20sobre%20una%20asesor%C3%ADa."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full inline-flex items-center justify-center gap-2 rounded-lg bg-[#16A34A] hover:bg-[#15803D] px-4 py-3 text-sm font-semibold text-white transition-colors"
+          >
+            <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.9 11.9 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.45-9.91 9.92-9.91 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.89-9.92 9.89Zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+            Hablar por WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Principal -->
+    <section class="relative bg-[#1B274A] text-white overflow-hidden">
+      <div class="absolute inset-0 pointer-events-none opacity-25" style="background-image: radial-gradient(circle at 82% 20%, #97B6E3 0%, transparent 45%), radial-gradient(circle at 12% 90%, #263663 0%, transparent 50%);"></div>
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-8">
+            <span class="inline-flex items-center gap-2 rounded-full border border-[#97B6E3]/40 bg-white/5 px-4 py-1.5 text-xs sm:text-sm font-medium text-[#97B6E3] tracking-wide mb-6">
+              <span class="w-2 h-2 rounded-full bg-[#97B6E3]"></span>
+              Asesoría Financiera, Bancaria y Patrimonial
+            </span>
+            <h1 class="text-3xl sm:text-5xl lg:text-[52px] font-bold tracking-tight leading-[1.12] text-white mb-6">
+              Soluciones financieras claras, sin filas de sucursal y con respaldo directo.
+            </h1>
+            <p class="text-base sm:text-lg lg:text-xl text-[#D2D6D9] leading-relaxed max-w-2xl mb-9">
+              Soy Luis Enrique Cháirez. Te ayudo a optimizar la operación de tu negocio, proteger tu patrimonio y hacer crecer tu capital con el respaldo de Grupo Financiero Inbursa y Atila Financiera. Atención personalizada en Colima, Zacatecas y de forma remota en todo México.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a
+                href="https://wa.me/524921448972?text=Hola%20Luis,%20vi%20tu%20p%C3%A1gina%20principal%20y%20quiero%20platicar%20sobre%20una%20asesor%C3%ADa."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center gap-2.5 rounded-xl bg-[#16A34A] hover:bg-[#15803D] px-7 py-4 text-base font-semibold text-white shadow-lg shadow-black/20 transition-all"
+              >
+                <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.9 11.9 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.45-9.91 9.92-9.91 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.89-9.92 9.89Zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+                Solicitar asesoría por WhatsApp
+              </a>
+              <a
+                href="#perfiles"
+                class="inline-flex items-center justify-center gap-2 rounded-xl border border-[#97B6E3]/50 bg-white/5 hover:bg-white/10 px-7 py-4 text-base font-medium text-white transition-colors"
+              >
+                Explorar soluciones por perfil
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Tarjeta de Referencia Rápida -->
+          <div class="lg:col-span-4">
+            <div class="rounded-2xl bg-white/5 border border-[#97B6E3]/25 p-6 sm:p-7 backdrop-blur-sm">
+              <p class="text-xs font-semibold uppercase tracking-widest text-[#97B6E3] mb-4">Atención directa sin intermediarios</p>
+              <ul class="space-y-4 text-sm text-[#D2D6D9]">
+                <li class="flex items-start gap-3">
+                  <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#97B6E3]/20 text-[#97B6E3]">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  </span>
+                  <span><strong class="text-white font-semibold">Colima y Zacatecas:</strong> citas presenciales en tu negocio, consultorio u oficina.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#97B6E3]/20 text-[#97B6E3]">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  </span>
+                  <span><strong class="text-white font-semibold">Todo México:</strong> trámite digital ágil, transparente y acompañado paso a paso.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#97B6E3]/20 text-[#97B6E3]">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                  </span>
+                  <span><strong class="text-white font-semibold">Respaldo 24/7:</strong> atención real ante siniestros, urgencias médicas o viales.</span>
+                </li>
+              </ul>
+              <div class="mt-6 pt-5 border-t border-white/10 flex items-center justify-between text-xs text-[#D2D6D9]">
+                <span>WhatsApp directo</span>
+                <span class="font-semibold text-white text-sm">492 144 8972</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 Pilares de Valor -->
+    <section class="py-16 sm:py-20 bg-[#F7F8FA] border-b border-[#D2D6D9]/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12 reveal">
+          <span class="text-xs font-semibold uppercase tracking-widest text-[#1B274A]/70">Por qué trabajar conmigo</span>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-[#1B274A]">
+            Una relación financiera basada en claridad, cercanía y respuesta real.
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6 lg:gap-8">
+          <!-- Pilar 1 -->
+          <div class="reveal bg-white rounded-2xl p-7 border border-[#D2D6D9] shadow-sm hover:border-[#97B6E3] transition-colors">
+            <div class="w-12 h-12 rounded-xl bg-[#1B274A] text-[#97B6E3] flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8h2a2 2 0 012 2v6a2 2 0 01-2 2h-2v4l-4-4H9a1.994 1.994 0 01-1.414-.586m0 0L11 14h4a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2v4l.586-.586z"/></svg>
+            </div>
+            <h3 class="text-xl font-bold text-[#1B274A] mb-3">Trato directo de principio a fin</h3>
+            <p class="text-sm sm:text-base text-[#1B274A]/80 leading-relaxed">
+              Sin call centers interminables ni ejecutivos que cambian cada trimestre. Hablas directamente conmigo desde la cotización hasta cualquier trámite o ajuste futuro.
+            </p>
+          </div>
+
+          <!-- Pilar 2 -->
+          <div class="reveal bg-white rounded-2xl p-7 border border-[#D2D6D9] shadow-sm hover:border-[#97B6E3] transition-colors">
+            <div class="w-12 h-12 rounded-xl bg-[#1B274A] text-[#97B6E3] flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <h3 class="text-xl font-bold text-[#1B274A] mb-3">Respaldo de dos generaciones</h3>
+            <p class="text-sm sm:text-base text-[#1B274A]/80 leading-relaxed">
+              En Cháirez Asesores Financieros combinamos la experiencia acumulada de dos generaciones en el sector financiero con agilidad digital para resolver rápido y bien.
+            </p>
+          </div>
+
+          <!-- Pilar 3 -->
+          <div class="reveal bg-white rounded-2xl p-7 border border-[#D2D6D9] shadow-sm hover:border-[#97B6E3] transition-colors">
+            <div class="w-12 h-12 rounded-xl bg-[#1B274A] text-[#97B6E3] flex items-center justify-center mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <h3 class="text-xl font-bold text-[#1B274A] mb-3">Acompañamiento real 24/7</h3>
+            <p class="text-sm sm:text-base text-[#1B274A]/80 leading-relaxed">
+              El verdadero valor de un asesor se nota cuando más lo necesitas. Cuentas con acompañamiento directo las 24 horas en siniestros y emergencias.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grid de 5 Tarjetas de Acceso a Subpáginas -->
+    <section id="perfiles" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+          <span class="inline-block px-3.5 py-1 rounded-full bg-[#E5DBCC]/60 text-[#1B274A] text-xs font-semibold uppercase tracking-widest mb-3">Soluciones a tu medida</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-[#1B274A] mb-4">Elige el perfil que mejor describe lo que necesitas</h2>
+          <p class="text-base sm:text-lg text-[#1B274A]/75">
+            Cada actividad tiene riesgos, flujos y oportunidades distintas. Entra a tu sección para conocer las herramientas diseñadas específicamente para ti.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+          <!-- 1. Médicos -->
+          <a href="medicos.html" class="reveal group flex flex-col justify-between rounded-2xl border border-[#D2D6D9] bg-white p-7 shadow-sm hover:shadow-lg hover:border-[#1B274A] transition-all">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="w-12 h-12 rounded-xl bg-[#97B6E3]/25 text-[#1B274A] flex items-center justify-center group-hover:bg-[#1B274A] group-hover:text-white transition-colors">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg>
+                </span>
+                <span class="text-xs font-semibold uppercase tracking-wider text-[#1B274A]/60">01</span>
+              </div>
+              <h3 class="text-xl font-bold text-[#1B274A] mb-2.5">Médicos</h3>
+              <p class="text-sm text-[#1B274A]/75 leading-relaxed mb-6">
+                Soluciones exclusivas para médicos, odontólogos y veterinarios: TPV con Responsabilidad Civil incluida, Crédito Express, Tarjeta Enlace Médico e Inburmedic.
+              </p>
+            </div>
+            <span class="inline-flex items-center gap-2 text-sm font-semibold text-[#1B274A] group-hover:text-[#263663]">
+              Ver soluciones para médicos
+              <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </span>
+          </a>
+
+          <!-- 2. Restaurantes -->
+          <a href="restaurantes.html" class="reveal group flex flex-col justify-between rounded-2xl border border-[#D2D6D9] bg-white p-7 shadow-sm hover:shadow-lg hover:border-[#1B274A] transition-all">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="w-12 h-12 rounded-xl bg-[#97B6E3]/25 text-[#1B274A] flex items-center justify-center group-hover:bg-[#1B274A] group-hover:text-white transition-colors">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
+                </span>
+                <span class="text-xs font-semibold uppercase tracking-wider text-[#1B274A]/60">02</span>
+              </div>
+              <h3 class="text-xl font-bold text-[#1B274A] mb-2.5">Restaurantes</h3>
+              <p class="text-sm text-[#1B274A]/75 leading-relaxed mb-6">
+                Terminales Punto de Venta fijas e inalámbricas con MSI, Seguro TPV para tu operación, Crédito Express Restauranteros y cuentas operativas ágiles.
+              </p>
+            </div>
+            <span class="inline-flex items-center gap-2 text-sm font-semibold text-[#1B274A] group-hover:text-[#263663]">
+              Ver soluciones para restaurantes
+              <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </span>
+          </a>
+
+          <!-- 3. Empresas y Patrimonio -->
+          <a href="empresas.html" class="reveal group flex flex-col justify-between rounded-2xl border border-[#D2D6D9] bg-white p-7 shadow-sm hover:shadow-lg hover:border-[#1B274A] transition-all">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="w-12 h-12 rounded-xl bg-[#97B6E3]/25 text-[#1B274A] flex items-center justify-center group-hover:bg-[#1B274A] group-hover:text-white transition-colors">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                </span>
+                <span class="text-xs font-semibold uppercase tracking-wider text-[#1B274A]/60">03</span>
+              </div>
+              <h3 class="text-xl font-bold text-[#1B274A] mb-2.5">Empresas y Patrimonio</h3>
+              <p class="text-sm text-[#1B274A]/75 leading-relaxed mb-6">
+                Tesorería productiva con liquidez diaria (CT Empresarial y CT Max), flotillas Autotal, seguros de daños empresariales y protección de socios y hombre clave.
+              </p>
+            </div>
+            <span class="inline-flex items-center gap-2 text-sm font-semibold text-[#1B274A] group-hover:text-[#263663]">
+              Ver soluciones empresariales
+              <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </span>
+          </a>
+
+          <!-- 4. Familia y Protección Personal -->
+          <a href="familia.html" class="reveal group flex flex-col justify-between rounded-2xl border border-[#D2D6D9] bg-white p-7 shadow-sm hover:shadow-lg hover:border-[#1B274A] transition-all">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="w-12 h-12 rounded-xl bg-[#97B6E3]/25 text-[#1B274A] flex items-center justify-center group-hover:bg-[#1B274A] group-hover:text-white transition-colors">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+                </span>
+                <span class="text-xs font-semibold uppercase tracking-wider text-[#1B274A]/60">04</span>
+              </div>
+              <h3 class="text-xl font-bold text-[#1B274A] mb-2.5">Familia y Protección Personal</h3>
+              <p class="text-sm text-[#1B274A]/75 leading-relaxed mb-6">
+                Gastos Médicos Mayores, Seguro de Vida y Protección Familiar, Planes Personales de Retiro (PPR) deducibles y Seguro de Auto Autotal con respaldo 24/7.
+              </p>
+            </div>
+            <span class="inline-flex items-center gap-2 text-sm font-semibold text-[#1B274A] group-hover:text-[#263663]">
+              Ver protección personal
+              <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </span>
+          </a>
+
+          <!-- 5. Inversiones Atila -->
+          <a href="inversiones.html" class="reveal group flex flex-col justify-between rounded-2xl border border-[#D2D6D9] bg-white p-7 shadow-sm hover:shadow-lg hover:border-[#1B274A] transition-all">
+            <div>
+              <div class="flex items-center justify-between mb-5">
+                <span class="w-12 h-12 rounded-xl bg-[#97B6E3]/25 text-[#1B274A] flex items-center justify-center group-hover:bg-[#1B274A] group-hover:text-white transition-colors">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+                </span>
+                <span class="text-xs font-semibold uppercase tracking-wider text-[#1B274A]/60">05</span>
+              </div>
+              <h3 class="text-xl font-bold text-[#1B274A] mb-2.5">Inversiones Atila</h3>
+              <p class="text-sm text-[#1B274A]/75 leading-relaxed mb-6">
+                Haz crecer tu capital con instrumentos estructurados desde $10,000 MXN a través de Atila Financiera. Conoce Atila Inversión 10, Atila 10+ y revisa una comparativa transparente con acompañamiento personal.
+              </p>
+            </div>
+            <span class="inline-flex items-center gap-2 text-sm font-semibold text-[#1B274A] group-hover:text-[#263663]">
+              Ir a la sección de Inversiones Atila
+              <svg class="w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Sobre Mí -->
+    <section class="py-16 sm:py-24 bg-white border-t border-[#D2D6D9]/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <!-- Fotografía del Asesor -->
+          <div class="lg:col-span-5 reveal">
+            <div class="relative max-w-md mx-auto lg:mx-0">
+              <div class="rounded-2xl overflow-hidden border border-[#D2D6D9] shadow-lg bg-[#F7F8FA]">
+                <img
+                  src="./assets/foto-luis.jpg"
+                  alt="Luis Enrique Cháirez, Asesor Financiero"
+                  class="w-full aspect-[4/5] object-cover object-top"
+                />
+              </div>
+              <div class="mt-4 rounded-xl bg-[#E5DBCC]/45 border border-[#CAC4C2]/60 px-5 py-3.5 flex items-center justify-between gap-4">
+                <div>
+                  <p class="text-sm font-bold text-[#1B274A]">Luis Enrique Cháirez</p>
+                  <p class="text-xs text-[#1B274A]/75">Cháirez Asesores Financieros</p>
+                </div>
+                <span class="text-xs font-semibold text-[#1B274A] bg-white px-3 py-1.5 rounded-lg border border-[#D2D6D9]">Colima · Zacatecas · México</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Texto Sobre Mí y Logo Blanco con Área Libre -->
+          <div class="lg:col-span-7 reveal">
+            <span class="text-xs font-semibold uppercase tracking-widest text-[#1B274A]/65">Sobre mí</span>
+            <h2 class="mt-2 text-3xl sm:text-4xl font-bold text-[#1B274A] mb-6">
+              Asesoría financiera clara, humana y sin rodeos.
+            </h2>
+            <p class="text-base sm:text-lg text-[#1B274A]/85 leading-relaxed mb-8">
+              En Cháirez Asesores Financieros creemos que contratar un producto bancario, un seguro o una inversión no debería ser un proceso burocrático ni confuso. Mi trabajo es escuchar lo que realmente necesita tu consultorio, restaurante, empresa o familia, explicarte las condiciones con total transparencia y encargarnos del trámite para que tú sigas enfocado en tu actividad.
+            </p>
+
+            <!-- Logo Institucional en Fondo Blanco respetando área libre p-3 -->
+            <div class="mb-8 inline-block rounded-xl bg-white border border-[#D2D6D9] p-3 shadow-sm">
+              <img
+                src="./assets/logo-inbursa-blanco.jpg"
+                alt="Inbursa Asesor Financiero"
+                class="h-12 sm:h-14 w-auto object-contain"
+              />
+            </div>
+
+            <div class="flex flex-wrap items-center gap-4">
+              <a
+                href="https://wa.me/524921448972?text=Hola%20Luis,%20vi%20tu%20p%C3%A1gina%20principal%20y%20quiero%20platicar%20sobre%20una%20asesor%C3%ADa."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2.5 rounded-xl bg-[#16A34A] hover:bg-[#15803D] px-6 py-3.5 text-sm sm:text-base font-semibold text-white transition-colors shadow-sm"
+              >
+                <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.9 11.9 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.45-9.91 9.92-9.91 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.89-9.92 9.89Zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+                Escríbeme por WhatsApp
+              </a>
+              <span class="text-sm text-[#1B274A]/70">Horario: Lun a Sáb · 8:30 a.m. a 8:00 p.m.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de Página -->
+  <footer class="bg-[#1B274A] text-white border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid md:grid-cols-12 gap-10 pb-10 border-b border-white/15">
+        <div class="md:col-span-5 space-y-4">
+          <div class="inline-block p-2 rounded-md bg-[#1B274A]">
+            <img src="./assets/logo-inbursa-azul.jpg" alt="Inbursa Asesor Financiero" class="h-11 w-auto object-contain" />
+          </div>
+          <p class="text-sm text-[#D2D6D9] leading-relaxed">
+            Luis Enrique Cháirez · Cháirez Asesores Financieros. Asesoría directa y transparente para profesionistas, negocios, empresas y familias.
+          </p>
+        </div>
+
+        <div class="md:col-span-4 space-y-3 text-sm text-[#D2D6D9]">
+          <h3 class="text-white font-semibold uppercase tracking-wider text-xs mb-3">Contacto y Horarios</h3>
+          <p>
+            <strong class="text-white font-medium">Contacto Directo:</strong>
+            <a href="https://wa.me/524921448972?text=Hola%20Luis,%20vi%20tu%20p%C3%A1gina%20principal%20y%20quiero%20platicar%20sobre%20una%20asesor%C3%ADa." target="_blank" rel="noopener noreferrer" class="text-[#97B6E3] hover:underline ml-1">WhatsApp 492 144 8972</a>
+          </p>
+          <p><strong class="text-white font-medium">Horario de asesoría y trámites:</strong> Lunes a sábado de 8:30 a.m. a 8:00 p.m.</p>
+          <p><strong class="text-white font-medium">Respaldo:</strong> Atención a siniestros y emergencias 24/7.</p>
+          <p><strong class="text-white font-medium">Cobertura:</strong> Atención presencial en Colima y Zacatecas · Gestión digital en todo México.</p>
+        </div>
+
+        <div class="md:col-span-3 space-y-2 text-sm text-[#D2D6D9]">
+          <h3 class="text-white font-semibold uppercase tracking-wider text-xs mb-3">Secciones</h3>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="hover:text-[#97B6E3] transition-colors">Inicio</a></li>
+            <li><a href="medicos.html" class="hover:text-[#97B6E3] transition-colors">Médicos</a></li>
+            <li><a href="restaurantes.html" class="hover:text-[#97B6E3] transition-colors">Restaurantes</a></li>
+            <li><a href="empresas.html" class="hover:text-[#97B6E3] transition-colors">Empresas</a></li>
+            <li><a href="familia.html" class="hover:text-[#97B6E3] transition-colors">Familia</a></li>
+            <li><a href="inversiones.html" class="hover:text-[#97B6E3] transition-colors">Inversiones</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 text-xs text-[#D2D6D9]/85 leading-relaxed space-y-2">
+        <p>
+          Luis Enrique Cháirez — Asesor Financiero independiente autorizado para la intermediación de productos de Grupo Financiero Inbursa y Promotor Autorizado de Atila Financiera. Este portal es operado por Cháirez Asesores Financieros por cuenta propia y no constituye un sitio oficial de Grupo Financiero Inbursa.
+        </p>
+        <p class="text-[#D2D6D9]/65">© <span id="year"></span> Cháirez Asesores Financieros. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón Flotante de WhatsApp -->
+  <a
+    href="https://wa.me/524921448972?text=Hola%20Luis,%20vi%20tu%20p%C3%A1gina%20principal%20y%20quiero%20platicar%20sobre%20una%20asesor%C3%ADa."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar a Luis Enrique Cháirez por WhatsApp"
+    class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2.5 rounded-full bg-[#16A34A] hover:bg-[#15803D] text-white px-4 py-3.5 sm:px-5 shadow-xl shadow-black/25 transition-transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#16A34A]"
+  >
+    <svg class="w-6 h-6 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.9 11.9 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.45-9.91 9.92-9.91 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.89-9.92 9.89Zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+    <span class="hidden sm:inline text-sm font-semibold">WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      const yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      const toggleBtn = document.getElementById('menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('icon-open');
+      const iconClose = document.getElementById('icon-close');
+
+      if (toggleBtn && mobileMenu) {
+        toggleBtn.addEventListener('click', function () {
+          const isOpen = !mobileMenu.classList.contains('hidden');
+          mobileMenu.classList.toggle('hidden');
+          iconOpen.classList.toggle('hidden');
+          iconClose.classList.toggle('hidden');
+          toggleBtn.setAttribute('aria-expanded', String(!isOpen));
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+            mobileMenu.classList.add('hidden');
+            iconOpen.classList.remove('hidden');
+            iconClose.classList.add('hidden');
+            toggleBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12 }
+        );
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>
