@@ -5,9 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Aviso de Privacidad, Términos y Legales | Cháirez Asesores Financieros</title>
   <meta name="description" content="Acreditación de asesores ante CNSF, Aviso de Privacidad Integral (LFPDPPP 2025), Términos y Condiciones, Transparencia Regulatoria y Política de Cookies de Cháirez Asesores Financieros." />
-  <link rel="icon" href="./favicon.ico" sizes="any" />
-  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
-  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -38,39 +35,55 @@
       },
     };
   </script>
-  <link rel="stylesheet" href="./assets/apple-ui.css" />
+  <style>
+    body {
+      font-family: 'Jost', system-ui, -apple-system, sans-serif;
+      font-style: normal;
+      color: #1B274A;
+      background-color: #FFFFFF;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
 </head>
 <body class="antialiased selection:bg-[#97B6E3]/30 selection:text-[#1B274A]">
 
   <!-- Barra de Navegación -->
-  <header id="site-header" class="glass-header sticky top-0 z-40 text-white">
-    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between min-h-[78px] py-2 gap-4">
-        <a href="index.html" class="tactile flex items-center gap-3 shrink-0 group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#97B6E3] rounded-xl">
-          <div class="header-logo-frame">
+  <header class="sticky top-0 z-40 bg-[#1B274A] text-white border-b border-white/10 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between min-h-[76px] py-2 gap-4">
+        <a href="index.html" class="flex items-center gap-3 shrink-0 group focus:outline-none">
+          <div class="p-2 rounded-md bg-[#1B274A]">
             <img
               src="./assets/logo-inbursa-azul.jpg"
               alt="Inbursa Asesor Financiero"
               class="h-10 sm:h-11 w-auto object-contain"
             />
           </div>
-          <div class="hidden sm:flex flex-col border-l border-[#97B6E3]/30 pl-3.5 leading-tight">
+          <div class="hidden sm:flex flex-col border-l border-[#97B6E3]/35 pl-3 leading-tight">
             <span class="text-xs font-medium text-[#D2D6D9] tracking-wide">Cháirez Asesores Financieros</span>
           </div>
         </a>
 
-        <nav class="hidden lg:flex items-center gap-1" aria-label="Navegación principal">
-          <a href="index.html" class="tactile px-3.5 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/[0.07]">Inicio</a>
-          <a href="medicos.html" class="tactile px-3.5 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/[0.07]">Médicos</a>
-          <a href="restaurantes.html" class="tactile px-3.5 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/[0.07]">Restaurantes</a>
-          <a href="empresas.html" class="tactile px-3.5 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/[0.07]">Empresas</a>
-          <a href="familia.html" class="tactile px-3.5 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/[0.07]">Familia</a>
-          <a href="inversiones.html" class="tactile px-3.5 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/[0.07]">Inversiones</a>
+        <nav class="hidden lg:flex items-center gap-1 xl:gap-2" aria-label="Navegación principal">
+          <a href="index.html" class="px-3 py-2 text-sm font-medium text-white/90 hover:text-[#97B6E3] transition-colors">Inicio</a>
+          <a href="medicos.html" class="px-3 py-2 text-sm font-medium text-white/90 hover:text-[#97B6E3] transition-colors">Médicos</a>
+          <a href="restaurantes.html" class="px-3 py-2 text-sm font-medium text-white/90 hover:text-[#97B6E3] transition-colors">Restaurantes</a>
+          <a href="empresas.html" class="px-3 py-2 text-sm font-medium text-white/90 hover:text-[#97B6E3] transition-colors">Empresas</a>
+          <a href="familia.html" class="px-3 py-2 text-sm font-medium text-white/90 hover:text-[#97B6E3] transition-colors">Familia</a>
+          <a href="inversiones.html" class="px-3 py-2 text-sm font-medium text-white/90 hover:text-[#97B6E3] transition-colors">Inversiones</a>
           <a
             href="https://wa.me/523122212317?text=Hola,%20vi%20la%20p%C3%A1gina%20de%20Ch%C3%A1irez%20Asesores%20Financieros%20y%20quiero%20platicar%20sobre%20una%20asesor%C3%ADa."
             target="_blank"
             rel="noopener noreferrer"
-            class="tactile cta-pill ml-3 inline-flex items-center gap-2 rounded-full bg-[#16A34A] hover:bg-[#15803D] px-4 py-2 text-sm font-semibold text-white"
+            class="ml-3 inline-flex items-center gap-2 rounded-lg bg-[#16A34A] hover:bg-[#15803D] px-4 py-2.5 text-sm font-semibold text-white transition-colors shadow-sm"
           >
             <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.9 11.9 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.45-9.91 9.92-9.91 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.89-9.92 9.89Zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
             WhatsApp
@@ -80,7 +93,7 @@
         <button
           id="menu-toggle"
           type="button"
-          class="tactile lg:hidden inline-flex items-center justify-center p-2.5 rounded-full text-white hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#97B6E3]"
+          class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-lg text-white hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-[#97B6E3]"
           aria-controls="mobile-menu"
           aria-expanded="false"
           aria-label="Abrir menú de navegación"
@@ -91,315 +104,288 @@
       </div>
     </div>
 
-    <div id="mobile-menu" data-open="false" aria-hidden="true" class="mobile-drawer lg:hidden bg-[#131C36]/95 border-t border-white/10">
-      <div class="mobile-drawer-inner">
-        <div class="px-5 pt-4 pb-6 space-y-1">
-          <p class="px-3 pb-2.5 text-xs text-[#D2D6D9] border-b border-white/10 sm:hidden">Cháirez Asesores Financieros</p>
-          <a href="index.html" class="tactile block px-3.5 py-2.5 rounded-xl text-base font-medium text-white hover:bg-white/[0.06]">Inicio</a>
-          <a href="medicos.html" class="tactile block px-3.5 py-2.5 rounded-xl text-base font-medium text-white hover:bg-white/[0.06]">Médicos</a>
-          <a href="restaurantes.html" class="tactile block px-3.5 py-2.5 rounded-xl text-base font-medium text-white hover:bg-white/[0.06]">Restaurantes</a>
-          <a href="empresas.html" class="tactile block px-3.5 py-2.5 rounded-xl text-base font-medium text-white hover:bg-white/[0.06]">Empresas</a>
-          <a href="familia.html" class="tactile block px-3.5 py-2.5 rounded-xl text-base font-medium text-white hover:bg-white/[0.06]">Familia</a>
-          <a href="inversiones.html" class="tactile block px-3.5 py-2.5 rounded-xl text-base font-medium text-white hover:bg-white/[0.06]">Inversiones</a>
-          <div class="pt-4 space-y-3">
-            <a
-              href="https://wa.me/523122212317?text=Hola,%20vi%20la%20p%C3%A1gina%20de%20Ch%C3%A1irez%20Asesores%20Financieros%20y%20quiero%20platicar%20sobre%20una%20asesor%C3%ADa."
-              target="_blank"
-              rel="noopener noreferrer"
-              class="tactile cta-pill w-full inline-flex items-center justify-center gap-2 rounded-full bg-[#16A34A] hover:bg-[#15803D] px-5 py-3 text-sm font-semibold text-white"
-            >
-              <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.9 11.9 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.45-9.91 9.92-9.91 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.89-9.92 9.89Zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
-              Hablar por WhatsApp
-            </a>
-            <p class="text-[11px] text-[#D2D6D9]/85 leading-relaxed text-center px-1">
-              Al contactarnos aceptas nuestro <a href="legales.html#privacidad" class="text-white visited:text-white underline decoration-[#97B6E3] underline-offset-2 hover:text-[#97B6E3] transition-colors">Aviso de Privacidad</a>.
-            </p>
-          </div>
+    <div id="mobile-menu" class="hidden lg:hidden bg-[#131C36] border-t border-white/10">
+      <div class="px-4 pt-3 pb-5 space-y-1">
+        <p class="px-3 pb-2 text-xs text-[#D2D6D9] border-b border-white/10 sm:hidden">Cháirez Asesores Financieros</p>
+        <a href="index.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-white/5">Inicio</a>
+        <a href="medicos.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-white/5">Médicos</a>
+        <a href="restaurantes.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-white/5">Restaurantes</a>
+        <a href="empresas.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-white/5">Empresas</a>
+        <a href="familia.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-white/5">Familia</a>
+        <a href="inversiones.html" class="block px-3 py-2.5 rounded-lg text-base font-medium text-white hover:bg-white/5">Inversiones</a>
+        <div class="pt-3 space-y-2.5">
+          <a
+            href="https://wa.me/523122212317?text=Hola,%20vi%20la%20p%C3%A1gina%20de%20Ch%C3%A1irez%20Asesores%20Financieros%20y%20quiero%20platicar%20sobre%20una%20asesor%C3%ADa."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full inline-flex items-center justify-center gap-2 rounded-lg bg-[#16A34A] hover:bg-[#15803D] px-4 py-3 text-sm font-semibold text-white transition-colors"
+          >
+            <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.9 11.9 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.45-9.91 9.92-9.91 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.89-9.92 9.89Zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
+            Hablar por WhatsApp
+          </a>
+          <p class="text-[11px] text-[#D2D6D9]/85 leading-relaxed text-center px-1">
+            Al contactarnos aceptas nuestro <a href="legales.html#privacidad" class="text-white visited:text-white underline decoration-[#97B6E3] underline-offset-2 hover:text-[#97B6E3] transition-colors">Aviso de Privacidad</a>.
+          </p>
         </div>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- Encabezado Hero Legal Ejecutivo -->
+    <!-- Encabezado Hero Legal -->
     <section class="relative bg-[#1B274A] text-white overflow-hidden">
-      <div class="hero-grid-bg absolute inset-0 pointer-events-none"></div>
-      <div
-        class="absolute inset-0 pointer-events-none"
-        style="background-image: radial-gradient(ellipse 58% 55% at 86% 18%, rgba(151, 182, 227, 0.25) 0%, transparent 64%), radial-gradient(ellipse 46% 52% at 10% 92%, rgba(38, 54, 99, 0.8) 0%, transparent 62%);"
-      ></div>
-      <div class="relative max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 pt-10 pb-16 sm:pt-14 sm:pb-20">
-        <a href="index.html" class="hero-enter tactile inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.05] hover:bg-white/[0.12] px-4 py-1.5 text-xs sm:text-sm font-medium text-[#97B6E3] hover:text-white mb-7" style="--delay: 0ms;">
+      <div class="absolute inset-0 pointer-events-none opacity-25" style="background-image: radial-gradient(circle at 85% 20%, #97B6E3 0%, transparent 45%);"></div>
+      <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-18">
+        <a href="index.html" class="inline-flex items-center gap-2 text-sm font-medium text-[#97B6E3] hover:text-white transition-colors mb-6">
           ← Volver al inicio
         </a>
-        <div class="max-w-4xl">
-          <span class="hero-enter type-eyebrow inline-block rounded-full border border-[#97B6E3]/35 bg-white/[0.06] px-4 py-1.5 text-[11px] font-semibold uppercase text-[#97B6E3] mb-5" style="--delay: 50ms;">
-            Información Legal y Regulatoria
-          </span>
-          <h1 class="hero-enter type-display-sub font-bold text-white mb-5" style="--delay: 110ms;">
-            Transparencia, Privacidad y Términos de Uso
-          </h1>
-          <p class="hero-enter type-body text-base sm:text-lg text-[#D2D6D9] max-w-3xl mb-9" style="--delay: 160ms;">
-            Consulta aquí la acreditación oficial de nuestros asesores, el Aviso de Privacidad Integral (LFPDPPP 2025), los Términos y Condiciones con advertencias regulatorias y nuestra Política de Cookies.
-          </p>
+        <span class="block text-xs font-semibold uppercase tracking-widest text-[#97B6E3] mb-3">
+          Información Legal y Regulatoria
+        </span>
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-4">
+          Transparencia, Privacidad y Términos de Uso
+        </h1>
+        <p class="text-base sm:text-lg text-[#D2D6D9] leading-relaxed max-w-3xl mb-8">
+          Consulta aquí la acreditación oficial de nuestros asesores, el Aviso de Privacidad Integral (LFPDPPP 2025), los Términos y Condiciones con advertencias regulatorias y nuestra Política de Cookies.
+        </p>
 
-          <!-- Índice de Navegación por Anclas -->
-          <nav aria-label="Índice legal" class="hero-enter flex flex-wrap gap-2.5" style="--delay: 210ms;">
-            <a href="#acreditacion" class="tactile rounded-full border border-[#97B6E3]/35 bg-white/[0.06] hover:bg-white/[0.14] px-4 py-2 text-xs sm:text-sm font-medium text-white">1. Acreditación y Domicilio</a>
-            <a href="#privacidad" class="tactile rounded-full border border-[#97B6E3]/35 bg-white/[0.06] hover:bg-white/[0.14] px-4 py-2 text-xs sm:text-sm font-medium text-white">2. Aviso de Privacidad</a>
-            <a href="#terminos" class="tactile rounded-full border border-[#97B6E3]/35 bg-white/[0.06] hover:bg-white/[0.14] px-4 py-2 text-xs sm:text-sm font-medium text-white">3. Términos y Transparencia</a>
-            <a href="#cookies" class="tactile rounded-full border border-[#97B6E3]/35 bg-white/[0.06] hover:bg-white/[0.14] px-4 py-2 text-xs sm:text-sm font-medium text-white">4. Política de Cookies</a>
-          </nav>
-        </div>
+        <!-- Índice de Navegación por Anclas -->
+        <nav aria-label="Índice legal" class="flex flex-wrap gap-2.5">
+          <a href="#acreditacion" class="rounded-lg border border-[#97B6E3]/40 bg-white/5 hover:bg-white/15 px-4 py-2 text-xs sm:text-sm font-medium text-white transition-colors">1. Acreditación y Domicilio</a>
+          <a href="#privacidad" class="rounded-lg border border-[#97B6E3]/40 bg-white/5 hover:bg-white/15 px-4 py-2 text-xs sm:text-sm font-medium text-white transition-colors">2. Aviso de Privacidad</a>
+          <a href="#terminos" class="rounded-lg border border-[#97B6E3]/40 bg-white/5 hover:bg-white/15 px-4 py-2 text-xs sm:text-sm font-medium text-white transition-colors">3. Términos y Transparencia</a>
+          <a href="#cookies" class="rounded-lg border border-[#97B6E3]/40 bg-white/5 hover:bg-white/15 px-4 py-2 text-xs sm:text-sm font-medium text-white transition-colors">4. Política de Cookies</a>
+        </nav>
       </div>
     </section>
 
-    <!-- Contenido Legal con Navegación Lateral Fija en Escritorio -->
-    <section class="py-16 sm:py-24 bg-[#F4F6FA]">
-      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
-        <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+    <!-- Contenido Legal -->
+    <section class="py-14 sm:py-20 bg-[#F7F8FA]">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
 
-          <!-- Índice Lateral Fijo (Escritorio) -->
-          <aside class="hidden lg:block lg:col-span-3 sticky top-28">
-            <div class="bento-card rounded-[26px] p-6">
-              <p class="type-eyebrow text-[11px] font-semibold uppercase text-[#1B274A]/60 mb-4">Contenido Legal</p>
-              <nav aria-label="Índice lateral legal" class="space-y-1.5 text-sm">
-                <a href="#acreditacion" class="tactile block rounded-xl px-3.5 py-2.5 font-medium text-[#1B274A]/85 hover:text-[#1B274A] hover:bg-[#1B274A]/[0.05]">1. Acreditación y Domicilio</a>
-                <a href="#privacidad" class="tactile block rounded-xl px-3.5 py-2.5 font-medium text-[#1B274A]/85 hover:text-[#1B274A] hover:bg-[#1B274A]/[0.05]">2. Aviso de Privacidad</a>
-                <a href="#terminos" class="tactile block rounded-xl px-3.5 py-2.5 font-medium text-[#1B274A]/85 hover:text-[#1B274A] hover:bg-[#1B274A]/[0.05]">3. Términos y Transparencia</a>
-                <a href="#cookies" class="tactile block rounded-xl px-3.5 py-2.5 font-medium text-[#1B274A]/85 hover:text-[#1B274A] hover:bg-[#1B274A]/[0.05]">4. Política de Cookies</a>
-              </nav>
+        <!-- 1. Acreditación de los Asesores y Domicilio -->
+        <article id="acreditacion" class="scroll-mt-24 reveal bg-white rounded-2xl border border-[#D2D6D9] p-7 sm:p-10 shadow-sm">
+          <span class="inline-block rounded-full bg-[#E5DBCC]/65 text-[#1B274A] px-3 py-1 text-xs font-semibold uppercase tracking-wider mb-3">Sección 1</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-[#1B274A] mb-4">
+            Acreditación de los Asesores y Domicilio
+          </h2>
+          <p class="text-sm sm:text-base text-[#1B274A]/85 leading-relaxed mb-6">
+            Cháirez Asesores Financieros es una marca comercial operada por agentes personas físicas independientes bajo contrato mercantil:
+          </p>
+
+          <div class="grid md:grid-cols-2 gap-5 mb-6">
+            <div class="rounded-xl bg-[#F7F8FA] border border-[#D2D6D9] p-5 flex flex-col justify-between">
+              <div>
+                <h3 class="text-base font-bold text-[#1B274A] mb-2">Luis Enrique Cháirez López</h3>
+                <p class="text-sm text-[#1B274A]/80 leading-relaxed">
+                  Agente de Seguros autorizado por la CNSF, Cédula <strong>G408532</strong> (Categorías A y B, vigente al 30/01/2029) | Clave Inbursa: <strong>260482</strong> | Promotor independiente autorizado de Atila Financiera.
+                </p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-[#D2D6D9] space-y-1.5">
+                <p class="text-sm text-[#1B274A]">
+                  <strong class="font-semibold">Tel / WhatsApp:</strong>
+                  <a href="https://wa.me/524921448972" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#263663] ml-1">492 144 8972</a>
+                </p>
+                <p>
+                  <a href="https://agentesajustadores.cnsf.gob.mx/qr_agente?cedula=G408532" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-[#1B274A]/75 hover:text-[#1B274A] underline decoration-[#97B6E3] underline-offset-2 transition-colors">
+                    Verificar cédula oficial en CNSF ↗
+                  </a>
+                </p>
+              </div>
             </div>
-          </aside>
-
-          <!-- Documentos Legales en Tarjetas Bento -->
-          <div class="lg:col-span-9 space-y-8">
-
-            <!-- 1. Acreditación de los Asesores y Domicilio -->
-            <article id="acreditacion" class="scroll-mt-28 reveal bento-card rounded-[28px] p-7 sm:p-10">
-              <span class="type-eyebrow inline-block rounded-full bg-[#E5DBCC]/70 text-[#1B274A] px-3.5 py-1 text-[11px] font-semibold uppercase mb-4">Sección 1</span>
-              <h2 class="type-heading font-bold text-[#1B274A] mb-4">
-                Acreditación de los Asesores y Domicilio
-              </h2>
-              <p class="type-body text-sm sm:text-base text-[#1B274A]/85 mb-7">
-                Cháirez Asesores Financieros es una marca comercial operada por agentes personas físicas independientes bajo contrato mercantil:
-              </p>
-
-              <div class="grid md:grid-cols-2 gap-5 mb-6">
-                <div class="rounded-2xl bg-[#F4F6FA] border border-[#D2D6D9]/80 p-6 flex flex-col justify-between">
-                  <div>
-                    <h3 class="text-base font-bold text-[#1B274A] mb-2">Luis Enrique Cháirez López</h3>
-                    <p class="text-sm text-[#1B274A]/80 leading-relaxed">
-                      Agente de Seguros autorizado por la CNSF, Cédula <strong>G408532</strong> (Categorías A y B, vigente al 30/01/2029) | Clave Inbursa: <strong>260482</strong> | Promotor independiente autorizado de Atila Financiera.
-                    </p>
-                  </div>
-                  <div class="mt-5 pt-4 border-t border-[#D2D6D9]/80 space-y-2">
-                    <p class="text-sm text-[#1B274A]">
-                      <strong class="font-semibold">Tel / WhatsApp:</strong>
-                      <a href="https://wa.me/524921448972" target="_blank" rel="noopener noreferrer" class="tabular-nums underline hover:text-[#263663] ml-1">492 144 8972</a>
-                    </p>
-                    <p>
-                      <a href="https://agentesajustadores.cnsf.gob.mx/qr_agente?cedula=G408532" target="_blank" rel="noopener noreferrer" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white border border-[#D2D6D9] hover:border-[#1B274A] px-3 py-1 text-xs font-semibold text-[#1B274A]">
-                        Verificar cédula oficial en CNSF ↗
-                      </a>
-                    </p>
-                  </div>
-                </div>
-                <div class="rounded-2xl bg-[#F4F6FA] border border-[#D2D6D9]/80 p-6 flex flex-col justify-between">
-                  <div>
-                    <h3 class="text-base font-bold text-[#1B274A] mb-2">J. Socorro Cháirez Martínez</h3>
-                    <p class="text-sm text-[#1B274A]/80 leading-relaxed">
-                      Agente de Seguros autorizado por la CNSF, Cédula <strong>Y404986</strong> (Categoría A, vigente al 08/12/2028) | Clave Inbursa: <strong>216566</strong>. Más de 35 años de trayectoria en el sector financiero y bancario.
-                    </p>
-                  </div>
-                  <div class="mt-5 pt-4 border-t border-[#D2D6D9]/80 space-y-2">
-                    <p class="text-sm text-[#1B274A]">
-                      <strong class="font-semibold">Tel / WhatsApp:</strong>
-                      <a href="https://wa.me/526711058419" target="_blank" rel="noopener noreferrer" class="tabular-nums underline hover:text-[#263663] ml-1">671 105 8419</a>
-                    </p>
-                    <p>
-                      <a href="https://agentesajustadores.cnsf.gob.mx/qr_agente?cedula=Y404986" target="_blank" rel="noopener noreferrer" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white border border-[#D2D6D9] hover:border-[#1B274A] px-3 py-1 text-xs font-semibold text-[#1B274A]">
-                        Verificar cédula oficial en CNSF ↗
-                      </a>
-                    </p>
-                  </div>
-                </div>
+            <div class="rounded-xl bg-[#F7F8FA] border border-[#D2D6D9] p-5 flex flex-col justify-between">
+              <div>
+                <h3 class="text-base font-bold text-[#1B274A] mb-2">J. Socorro Cháirez Martínez</h3>
+                <p class="text-sm text-[#1B274A]/80 leading-relaxed">
+                  Agente de Seguros autorizado por la CNSF, Cédula <strong>Y404986</strong> (Categoría A, vigente al 08/12/2028) | Clave Inbursa: <strong>216566</strong>. Más de 35 años de trayectoria en el sector financiero y bancario.
+                </p>
               </div>
-
-              <div class="rounded-2xl bg-[#1B274A]/[0.04] border border-[#97B6E3]/45 p-6 space-y-2.5 text-sm text-[#1B274A]/85">
-                <p><strong class="text-[#1B274A]">Domicilio físico para notificaciones y atención:</strong> C. Emiliano Zapata 29, Col. Juan Aldama Centro, C.P. 98300, Juan Aldama, Zacatecas, México.</p>
-                <p><strong class="text-[#1B274A]">Teléfonos / WhatsApp:</strong> <a href="https://wa.me/524921448972" target="_blank" rel="noopener noreferrer" class="tabular-nums underline hover:text-[#263663]">492 144 8972</a> (Luis Enrique Cháirez) · <a href="https://wa.me/526711058419" target="_blank" rel="noopener noreferrer" class="tabular-nums underline hover:text-[#263663]">671 105 8419</a> (J. Socorro Cháirez)</p>
-                <p><strong class="text-[#1B274A]">Correo electrónico de atención y Derechos ARCO:</strong> <a href="mailto:contacto@chairezasesores.com" class="underline font-medium hover:text-[#263663]">contacto@chairezasesores.com</a></p>
+              <div class="mt-4 pt-3 border-t border-[#D2D6D9] space-y-1.5">
+                <p class="text-sm text-[#1B274A]">
+                  <strong class="font-semibold">Tel / WhatsApp:</strong>
+                  <a href="https://wa.me/526711058419" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#263663] ml-1">671 105 8419</a>
+                </p>
+                <p>
+                  <a href="https://agentesajustadores.cnsf.gob.mx/qr_agente?cedula=Y404986" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-medium text-[#1B274A]/75 hover:text-[#1B274A] underline decoration-[#97B6E3] underline-offset-2 transition-colors">
+                    Verificar cédula oficial en CNSF ↗
+                  </a>
+                </p>
               </div>
-            </article>
-
-            <!-- 2. Aviso de Privacidad Integral -->
-            <article id="privacidad" class="scroll-mt-28 reveal bento-card rounded-[28px] p-7 sm:p-10">
-              <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
-                <span class="type-eyebrow inline-block rounded-full bg-[#97B6E3]/25 text-[#1B274A] px-3.5 py-1 text-[11px] font-semibold uppercase">Sección 2</span>
-                <span class="text-xs font-medium text-[#1B274A]/65">Última actualización: 3 de diciembre de 2026</span>
-              </div>
-              <h2 class="type-heading font-bold text-[#1B274A] mb-7">
-                Aviso de Privacidad Integral (LFPDPPP 2025)
-              </h2>
-
-              <div class="space-y-6 text-sm sm:text-base text-[#1B274A]/85 leading-relaxed">
-                <div>
-                  <h3 class="type-subhead text-base sm:text-lg font-bold text-[#1B274A] mb-2">I. Identidad y domicilio de los Responsables</h3>
-                  <p>
-                    Luis Enrique Cháirez López y J. Socorro Cháirez Martínez, actuando como agentes personas físicas independientes bajo el nombre comercial "Cháirez Asesores Financieros", con domicilio en C. Emiliano Zapata 29, Col. Juan Aldama Centro, C.P. 98300, Juan Aldama, Zacatecas, México, y correo electrónico <a href="mailto:contacto@chairezasesores.com" class="underline font-medium text-[#1B274A]">contacto@chairezasesores.com</a>, son responsables del tratamiento de sus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP) vigente.
-                  </p>
-                </div>
-
-                <div>
-                  <h3 class="type-subhead text-base sm:text-lg font-bold text-[#1B274A] mb-2">II. Datos personales tratados</h3>
-                  <p>
-                    Recabamos directamente (vía WhatsApp, teléfono, correo electrónico o atención presencial) datos de identificación y contacto (nombre, teléfono, correo, domicilio, fecha de nacimiento, RFC, CURP, identificación oficial y datos fiscales o comerciales), datos patrimoniales y financieros (ingresos, cuentas bancarias, necesidades de crédito, bienes a asegurar y montos de inversión) y, exclusivamente para seguros médicos o de vida (Gastos Médicos Mayores e Inburmedic), datos personales sensibles referentes a su estado de salud presente, pasado o futuro. El tratamiento de datos patrimoniales requiere consentimiento expreso y el de datos sensibles requiere consentimiento expreso y por escrito previo a su trámite formal.
-                  </p>
-                </div>
-
-                <div>
-                  <h3 class="type-subhead text-base sm:text-lg font-bold text-[#1B274A] mb-2">III. Finalidades del tratamiento</h3>
-                  <ul class="space-y-3 mt-2">
-                    <li class="flex items-start gap-3">
-                      <span class="mt-2 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
-                      <span><strong class="text-[#1B274A]">Finalidades necesarias:</strong> Atender solicitudes de información y brindar asesoría financiera o de seguros; elaborar cotizaciones; integrar expedientes para contratar, emitir, renovar o cancelar pólizas, cuentas, TPV, créditos e inversiones; acompañar en siniestros; y cumplir obligaciones legales y fiscales.</span>
-                    </li>
-                    <li class="flex items-start gap-3">
-                      <span class="mt-2 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
-                      <span><strong class="text-[#1B274A]">Finalidades voluntarias:</strong> Enviar promociones, novedades financieras y encuestas de calidad. Puede negarse a estas finalidades secundarias enviando un correo a <a href="mailto:contacto@chairezasesores.com" class="underline font-medium text-[#1B274A]">contacto@chairezasesores.com</a> con el asunto "Derechos ARCO" o "Privacidad".</span>
-                    </li>
-                  </ul>
-                </div>
-
-                <div>
-                  <h3 class="type-subhead text-base sm:text-lg font-bold text-[#1B274A] mb-2">IV. Transferencias de datos personales</h3>
-                  <p>
-                    Para gestionar las cotizaciones, contrataciones y siniestros solicitados por usted, sus datos serán transferidos dentro de México a Grupo Financiero Inbursa (Seguros Inbursa, S.A. y Banco Inbursa, S.A.) y, únicamente en trámites de inversión gestionados por Luis Enrique Cháirez López, a Promotoría VVV, S.A.P.I. de C.V., SOFOM, E.N.R. ("Atila Financiera"), así como a autoridades competentes en los casos previstos por la ley.
-                  </p>
-                </div>
-
-                <div>
-                  <h3 class="type-subhead text-base sm:text-lg font-bold text-[#1B274A] mb-2">V. Derechos ARCO, revocación y limitación de uso</h3>
-                  <p>
-                    Puede ejercer sus derechos de Acceso, Rectificación, Cancelación u Oposición (ARCO), revocar su consentimiento o solicitar su inscripción en nuestro listado de exclusión enviando un correo a <a href="mailto:contacto@chairezasesores.com" class="underline font-medium text-[#1B274A]">contacto@chairezasesores.com</a> (indicando en el asunto "Derechos ARCO" o "Privacidad") o por escrito en nuestro domicilio, adjuntando nombre, medio de respuesta, copia de identificación oficial vigente y descripción clara de su solicitud. El trámite es gratuito; responderemos en un máximo de 20 días hábiles y, de proceder, se hará efectivo en 15 días hábiles siguientes. Ante inconformidad o falta de respuesta podrá acudir ante la Secretaría Anticorrupción y Buen Gobierno (SABG) dentro de los 15 días siguientes. También puede inscribirse en el REPEP (PROFECO) o REUS (CONDUSEF).
-                  </p>
-                </div>
-
-                <div>
-                  <h3 class="type-subhead text-base sm:text-lg font-bold text-[#1B274A] mb-2">VI. Seguridad, conservación y cambios</h3>
-                  <p>
-                    Protegemos sus datos con medidas administrativas, técnicas y físicas bajo estricta confidencialidad y los conservamos solo por el tiempo necesario para las finalidades y plazos legales aplicables. Cualquier cambio a este Aviso se publicará en <a href="https://chairezasesores.com/legales.html" class="underline font-medium text-[#1B274A]">https://chairezasesores.com/legales.html</a>.
-                  </p>
-                </div>
-              </div>
-            </article>
-
-            <!-- 3. Términos y Condiciones y Transparencia Regulatoria -->
-            <article id="terminos" class="scroll-mt-28 reveal bento-card rounded-[28px] p-7 sm:p-10">
-              <span class="type-eyebrow inline-block rounded-full bg-[#E5DBCC]/70 text-[#1B274A] px-3.5 py-1 text-[11px] font-semibold uppercase mb-4">Sección 3</span>
-              <h2 class="type-heading font-bold text-[#1B274A] mb-7">
-                Términos y Condiciones y Transparencia Regulatoria
-              </h2>
-
-              <div class="space-y-6 text-sm sm:text-base text-[#1B274A]/85 leading-relaxed">
-                <div>
-                  <h3 class="type-subhead text-base sm:text-lg font-bold text-[#1B274A] mb-2">1. Alcance informativo</h3>
-                  <p>
-                    La información de este portal es orientativa y no constituye oferta contractual vinculante ni aceptación de riesgo. Toda contratación está sujeta a evaluación y firma de contratos oficiales de cada institución.
-                  </p>
-                </div>
-
-                <div>
-                  <h3 class="type-subhead text-base sm:text-lg font-bold text-[#1B274A] mb-2">2. Advertencias sobre seguros (CNSF)</h3>
-                  <p>
-                    Los agentes de seguros carecen de facultades para aceptar riesgos o suscribir y modificar pólizas por sí mismos. El cliente no debe entregar dinero en efectivo, transferencias a cuentas personales ni anticipos a los asesores por primas, ni aceptar recibos informales; todo pago debe realizarse directamente a Seguros Inbursa, S.A., Grupo Financiero Inbursa por sus canales oficiales.
-                  </p>
-                </div>
-
-                <div>
-                  <h3 class="type-subhead text-base sm:text-lg font-bold text-[#1B274A] mb-2">3. Transparencia bancaria y SOFOM (CONDUSEF)</h3>
-                  <p class="mb-5">
-                    Los productos bancarios, cuentas, terminales punto de venta y créditos promovidos en este portal son gestionados por ambos asesores (Luis Enrique Cháirez López y J. Socorro Cháirez Martínez) y otorgados directamente por Banco Inbursa, S.A., Institución de Banca Múltiple, Grupo Financiero Inbursa. Por su parte, los instrumentos de inversión ("Atila Inversión 10" y "Atila 10+") son promovidos únicamente por Luis Enrique Cháirez López y respaldados por Promotoría VVV, S.A.P.I. de C.V., SOFOM, E.N.R. ("Atila Financiera"). Conforme al artículo 87-J de la Ley General de Organizaciones y Actividades Auxiliares del Crédito, Promotoría VVV, S.A.P.I. de C.V., SOFOM, E.N.R. es una sociedad financiera de objeto múltiple entidad no regulada que, para su constitución y operación con tal carácter, no requiere autorización de la Secretaría de Hacienda y Crédito Público y está sujeta a la supervisión de la CNBV únicamente para efectos del artículo 56 de dicha ley.
-                  </p>
-                  <div class="rounded-2xl bg-[#F4F6FA] border border-[#D2D6D9]/80 p-5">
-                    <p class="type-eyebrow text-[11px] font-semibold uppercase text-[#1B274A]/65 mb-3">Registros oficiales ante CONDUSEF:</p>
-                    <ul class="flex flex-wrap gap-3 text-sm font-semibold">
-                      <li>
-                        <a href="https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp" target="_blank" rel="noopener noreferrer" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white border border-[#D2D6D9] hover:border-[#1B274A] px-4 py-2 text-[#1B274A]">
-                          SIPRES ↗
-                        </a>
-                      </li>
-                      <li>
-                        <a href="https://registros.condusef.gob.mx/reca/" target="_blank" rel="noopener noreferrer" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white border border-[#D2D6D9] hover:border-[#1B274A] px-4 py-2 text-[#1B274A]">
-                          RECA ↗
-                        </a>
-                      </li>
-                      <li>
-                        <a href="https://www.buro.gob.mx/" target="_blank" rel="noopener noreferrer" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white border border-[#D2D6D9] hover:border-[#1B274A] px-4 py-2 text-[#1B274A]">
-                          Buró de Entidades Financieras ↗
-                        </a>
-                      </li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </article>
-
-            <!-- 4. Política de Cookies y Rastreo -->
-            <article id="cookies" class="scroll-mt-28 reveal bento-card rounded-[28px] p-7 sm:p-10">
-              <span class="type-eyebrow inline-block rounded-full bg-[#97B6E3]/25 text-[#1B274A] px-3.5 py-1 text-[11px] font-semibold uppercase mb-4">Sección 4</span>
-              <h2 class="type-heading font-bold text-[#1B274A] mb-4">
-                Política de Cookies y Rastreo
-              </h2>
-              <p class="type-body text-sm sm:text-base text-[#1B274A]/85">
-                Este portal informativo no utiliza cookies publicitarias ni scripts de perfilamiento comercial. Únicamente pueden emplearse identificadores técnicos indispensables del servidor para la seguridad y carga correcta del sitio.
-              </p>
-            </article>
-
+            </div>
           </div>
-        </div>
+
+          <div class="rounded-xl bg-[#1B274A]/[0.03] border border-[#97B6E3]/50 p-5 space-y-2 text-sm text-[#1B274A]/85">
+            <p><strong class="text-[#1B274A]">Domicilio físico para notificaciones y atención:</strong> C. Emiliano Zapata 29, Col. Juan Aldama Centro, C.P. 98300, Juan Aldama, Zacatecas, México.</p>
+            <p><strong class="text-[#1B274A]">Teléfonos / WhatsApp:</strong> <a href="https://wa.me/524921448972" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#263663]">492 144 8972</a> (Luis Enrique Cháirez) · <a href="https://wa.me/526711058419" target="_blank" rel="noopener noreferrer" class="underline hover:text-[#263663]">671 105 8419</a> (J. Socorro Cháirez)</p>
+            <p><strong class="text-[#1B274A]">Correo electrónico de atención y Derechos ARCO:</strong> <a href="mailto:contacto@chairezasesores.com" class="underline font-medium hover:text-[#263663]">contacto@chairezasesores.com</a></p>
+          </div>
+        </article>
+
+        <!-- 2. Aviso de Privacidad Integral -->
+        <article id="privacidad" class="scroll-mt-24 reveal bg-white rounded-2xl border border-[#D2D6D9] p-7 sm:p-10 shadow-sm">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+            <span class="inline-block rounded-full bg-[#97B6E3]/25 text-[#1B274A] px-3 py-1 text-xs font-semibold uppercase tracking-wider">Sección 2</span>
+            <span class="text-xs font-medium text-[#1B274A]/65">Última actualización: 3 de diciembre de 2026</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-bold text-[#1B274A] mb-6">
+            Aviso de Privacidad Integral (LFPDPPP 2025)
+          </h2>
+
+          <div class="space-y-6 text-sm sm:text-base text-[#1B274A]/85 leading-relaxed">
+            <div>
+              <h3 class="text-base sm:text-lg font-bold text-[#1B274A] mb-2">I. Identidad y domicilio de los Responsables</h3>
+              <p>
+                Luis Enrique Cháirez López y J. Socorro Cháirez Martínez, actuando como agentes personas físicas independientes bajo el nombre comercial "Cháirez Asesores Financieros", con domicilio en C. Emiliano Zapata 29, Col. Juan Aldama Centro, C.P. 98300, Juan Aldama, Zacatecas, México, y correo electrónico <a href="mailto:contacto@chairezasesores.com" class="underline font-medium text-[#1B274A]">contacto@chairezasesores.com</a>, son responsables del tratamiento de sus datos personales conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP) vigente.
+              </p>
+            </div>
+
+            <div>
+              <h3 class="text-base sm:text-lg font-bold text-[#1B274A] mb-2">II. Datos personales tratados</h3>
+              <p>
+                Recabamos directamente (vía WhatsApp, teléfono, correo electrónico o atención presencial) datos de identificación y contacto (nombre, teléfono, correo, domicilio, fecha de nacimiento, RFC, CURP, identificación oficial y datos fiscales o comerciales), datos patrimoniales y financieros (ingresos, cuentas bancarias, necesidades de crédito, bienes a asegurar y montos de inversión) y, exclusivamente para seguros médicos o de vida (Gastos Médicos Mayores e Inburmedic), datos personales sensibles referentes a su estado de salud presente, pasado o futuro. El tratamiento de datos patrimoniales requiere consentimiento expreso y el de datos sensibles requiere consentimiento expreso y por escrito previo a su trámite formal.
+              </p>
+            </div>
+
+            <div>
+              <h3 class="text-base sm:text-lg font-bold text-[#1B274A] mb-2">III. Finalidades del tratamiento</h3>
+              <ul class="space-y-3 mt-2">
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-2 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                  <span><strong class="text-[#1B274A]">Finalidades necesarias:</strong> Atender solicitudes de información y brindar asesoría financiera o de seguros; elaborar cotizaciones; integrar expedientes para contratar, emitir, renovar o cancelar pólizas, cuentas, TPV, créditos e inversiones; acompañar en siniestros; y cumplir obligaciones legales y fiscales.</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="mt-2 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                  <span><strong class="text-[#1B274A]">Finalidades voluntarias:</strong> Enviar promociones, novedades financieras y encuestas de calidad. Puede negarse a estas finalidades secundarias enviando un correo a <a href="mailto:contacto@chairezasesores.com" class="underline font-medium text-[#1B274A]">contacto@chairezasesores.com</a> con el asunto "Derechos ARCO" o "Privacidad".</span>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 class="text-base sm:text-lg font-bold text-[#1B274A] mb-2">IV. Transferencias de datos personales</h3>
+              <p>
+                Para gestionar las cotizaciones, contrataciones y siniestros solicitados por usted, sus datos serán transferidos dentro de México a Grupo Financiero Inbursa (Seguros Inbursa, S.A. y Banco Inbursa, S.A.) y, únicamente en trámites de inversión gestionados por Luis Enrique Cháirez López, a Promotoría VVV, S.A.P.I. de C.V., SOFOM, E.N.R. ("Atila Financiera"), así como a autoridades competentes en los casos previstos por la ley.
+              </p>
+            </div>
+
+            <div>
+              <h3 class="text-base sm:text-lg font-bold text-[#1B274A] mb-2">V. Derechos ARCO, revocación y limitación de uso</h3>
+              <p>
+                Puede ejercer sus derechos de Acceso, Rectificación, Cancelación u Oposición (ARCO), revocar su consentimiento o solicitar su inscripción en nuestro listado de exclusión enviando un correo a <a href="mailto:contacto@chairezasesores.com" class="underline font-medium text-[#1B274A]">contacto@chairezasesores.com</a> (indicando en el asunto "Derechos ARCO" o "Privacidad") o por escrito en nuestro domicilio, adjuntando nombre, medio de respuesta, copia de identificación oficial vigente y descripción clara de su solicitud. El trámite es gratuito; responderemos en un máximo de 20 días hábiles y, de proceder, se hará efectivo en 15 días hábiles siguientes. Ante inconformidad o falta de respuesta podrá acudir ante la Secretaría Anticorrupción y Buen Gobierno (SABG) dentro de los 15 días siguientes. También puede inscribirse en el REPEP (PROFECO) o REUS (CONDUSEF).
+              </p>
+            </div>
+
+            <div>
+              <h3 class="text-base sm:text-lg font-bold text-[#1B274A] mb-2">VI. Seguridad, conservación y cambios</h3>
+              <p>
+                Protegemos sus datos con medidas administrativas, técnicas y físicas bajo estricta confidencialidad y los conservamos solo por el tiempo necesario para las finalidades y plazos legales aplicables. Cualquier cambio a este Aviso se publicará en <a href="https://chairezasesores.com/legales.html" class="underline font-medium text-[#1B274A]">https://chairezasesores.com/legales.html</a>.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Términos y Condiciones y Transparencia Regulatoria -->
+        <article id="terminos" class="scroll-mt-24 reveal bg-white rounded-2xl border border-[#D2D6D9] p-7 sm:p-10 shadow-sm">
+          <span class="inline-block rounded-full bg-[#E5DBCC]/65 text-[#1B274A] px-3 py-1 text-xs font-semibold uppercase tracking-wider mb-3">Sección 3</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-[#1B274A] mb-6">
+            Términos y Condiciones y Transparencia Regulatoria
+          </h2>
+
+          <div class="space-y-6 text-sm sm:text-base text-[#1B274A]/85 leading-relaxed">
+            <div>
+              <h3 class="text-base sm:text-lg font-bold text-[#1B274A] mb-2">1. Alcance informativo</h3>
+              <p>
+                La información de este portal es orientativa y no constituye oferta contractual vinculante ni aceptación de riesgo. Toda contratación está sujeta a evaluación y firma de contratos oficiales de cada institución.
+              </p>
+            </div>
+
+            <div>
+              <h3 class="text-base sm:text-lg font-bold text-[#1B274A] mb-2">2. Advertencias sobre seguros (CNSF)</h3>
+              <p>
+                Los agentes de seguros carecen de facultades para aceptar riesgos o suscribir y modificar pólizas por sí mismos. El cliente no debe entregar dinero en efectivo, transferencias a cuentas personales ni anticipos a los asesores por primas, ni aceptar recibos informales; todo pago debe realizarse directamente a Seguros Inbursa, S.A., Grupo Financiero Inbursa por sus canales oficiales.
+              </p>
+            </div>
+
+            <div>
+              <h3 class="text-base sm:text-lg font-bold text-[#1B274A] mb-2">3. Transparencia bancaria y SOFOM (CONDUSEF)</h3>
+              <p class="mb-4">
+                Los productos bancarios, cuentas, terminales punto de venta y créditos promovidos en este portal son gestionados por ambos asesores (Luis Enrique Cháirez López y J. Socorro Cháirez Martínez) y otorgados directamente por Banco Inbursa, S.A., Institución de Banca Múltiple, Grupo Financiero Inbursa. Por su parte, los instrumentos de inversión ("Atila Inversión 10" y "Atila 10+") son promovidos únicamente por Luis Enrique Cháirez López y respaldados por Promotoría VVV, S.A.P.I. de C.V., SOFOM, E.N.R. ("Atila Financiera"). Conforme al artículo 87-J de la Ley General de Organizaciones y Actividades Auxiliares del Crédito, Promotoría VVV, S.A.P.I. de C.V., SOFOM, E.N.R. es una sociedad financiera de objeto múltiple entidad no regulada que, para su constitución y operación con tal carácter, no requiere autorización de la Secretaría de Hacienda y Crédito Público y está sujeta a la supervisión de la CNBV únicamente para efectos del artículo 56 de dicha ley.
+              </p>
+              <div class="rounded-xl bg-[#F7F8FA] border border-[#D2D6D9] p-4">
+                <p class="text-xs font-semibold uppercase tracking-wider text-[#1B274A]/70 mb-2">Registros oficiales ante CONDUSEF:</p>
+                <ul class="flex flex-wrap gap-3 text-sm font-medium">
+                  <li>
+                    <a href="https://webapps.condusef.gob.mx/SIPRES/jsp/pub/index.jsp" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-lg bg-white border border-[#D2D6D9] hover:border-[#1B274A] px-3.5 py-2 text-[#1B274A] transition-colors">
+                      SIPRES ↗
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://registros.condusef.gob.mx/reca/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-lg bg-white border border-[#D2D6D9] hover:border-[#1B274A] px-3.5 py-2 text-[#1B274A] transition-colors">
+                      RECA ↗
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.buro.gob.mx/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-lg bg-white border border-[#D2D6D9] hover:border-[#1B274A] px-3.5 py-2 text-[#1B274A] transition-colors">
+                      Buró de Entidades Financieras ↗
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Política de Cookies y Rastreo -->
+        <article id="cookies" class="scroll-mt-24 reveal bg-white rounded-2xl border border-[#D2D6D9] p-7 sm:p-10 shadow-sm">
+          <span class="inline-block rounded-full bg-[#97B6E3]/25 text-[#1B274A] px-3 py-1 text-xs font-semibold uppercase tracking-wider mb-3">Sección 4</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-[#1B274A] mb-4">
+            Política de Cookies y Rastreo
+          </h2>
+          <p class="text-sm sm:text-base text-[#1B274A]/85 leading-relaxed">
+            Este portal informativo no utiliza cookies publicitarias ni scripts de perfilamiento comercial. Únicamente pueden emplearse identificadores técnicos indispensables del servidor para la seguridad y carga correcta del sitio.
+          </p>
+        </article>
+
       </div>
     </section>
   </main>
 
   <!-- Pie de Página -->
   <footer class="bg-[#1B274A] text-white border-t border-white/10">
-    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-16 sm:py-20">
-      <div class="grid md:grid-cols-12 gap-10 lg:gap-12 pb-12 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid md:grid-cols-12 gap-10 pb-10 border-b border-white/15">
         <div class="md:col-span-5 space-y-4">
-          <div class="header-logo-frame inline-block">
+          <div class="inline-block p-2 rounded-md bg-[#1B274A]">
             <img src="./assets/logo-inbursa-azul.jpg" alt="Inbursa Asesor Financiero" class="h-11 w-auto object-contain" />
           </div>
-          <p class="type-body text-sm text-[#D2D6D9] max-w-sm">
+          <p class="text-sm text-[#D2D6D9] leading-relaxed">
             Cháirez Asesores Financieros. Asesoría directa y transparente para profesionistas, negocios, empresas y familias.
           </p>
-          <p class="text-xs text-[#D2D6D9]/80 leading-relaxed max-w-sm">
+          <p class="text-xs text-[#D2D6D9]/85 leading-relaxed">
             Operado por Luis Enrique Cháirez López y J. Socorro Cháirez Martínez, asesores independientes autorizados.
           </p>
         </div>
 
-        <div class="md:col-span-4 space-y-3 text-sm text-[#D2D6D9]">
-          <h3 class="type-eyebrow text-white font-semibold uppercase text-[11px] mb-4">Contacto, Domicilio y Horarios</h3>
+        <div class="md:col-span-4 space-y-2.5 text-sm text-[#D2D6D9]">
+          <h3 class="text-white font-semibold uppercase tracking-wider text-xs mb-3">Contacto, Domicilio y Horarios</h3>
           <p>
             <strong class="text-white font-medium">Contacto:</strong>
-            <a href="https://wa.me/524921448972?text=Hola,%20vi%20la%20p%C3%A1gina%20de%20Ch%C3%A1irez%20Asesores%20Financieros%20y%20quiero%20platicar%20sobre%20una%20asesor%C3%ADa." target="_blank" rel="noopener noreferrer" class="tabular-nums text-[#97B6E3] hover:underline underline-offset-2 ml-1">WhatsApp 492 144 8972</a>
-            <span class="mx-1 text-[#D2D6D9]/55">·</span>
-            <a href="tel:+526711058419" class="tabular-nums text-[#97B6E3] hover:underline underline-offset-2">671 105 8419</a>
+            <a href="https://wa.me/524921448972?text=Hola,%20vi%20la%20p%C3%A1gina%20de%20Ch%C3%A1irez%20Asesores%20Financieros%20y%20quiero%20platicar%20sobre%20una%20asesor%C3%ADa." target="_blank" rel="noopener noreferrer" class="text-[#97B6E3] hover:underline ml-1">WhatsApp 492 144 8972</a>
+            <span class="mx-1 text-[#D2D6D9]/60">·</span>
+            <a href="tel:+526711058419" class="text-[#97B6E3] hover:underline">671 105 8419</a>
           </p>
           <p>
             <strong class="text-white font-medium">Correo:</strong>
-            <a href="mailto:contacto@chairezasesores.com" class="text-[#97B6E3] hover:underline underline-offset-2 ml-1">contacto@chairezasesores.com</a>
+            <a href="mailto:contacto@chairezasesores.com" class="text-[#97B6E3] hover:underline ml-1">contacto@chairezasesores.com</a>
           </p>
-          <p class="leading-relaxed"><strong class="text-white font-medium">Domicilio:</strong> C. Emiliano Zapata 29, Col. Juan Aldama Centro, C.P. 98300, Juan Aldama, Zacatecas.</p>
+          <p><strong class="text-white font-medium">Domicilio:</strong> C. Emiliano Zapata 29, Col. Juan Aldama Centro, C.P. 98300, Juan Aldama, Zacatecas.</p>
           <p><strong class="text-white font-medium">Horario de asesoría y trámites:</strong> Lunes a sábado de 8:30 a.m. a 8:00 p.m.</p>
           <p><strong class="text-white font-medium">Respaldo:</strong> Atención a siniestros y emergencias 24/7.</p>
         </div>
 
-        <div class="md:col-span-3 space-y-6 text-sm text-[#D2D6D9]">
+        <div class="md:col-span-3 space-y-5 text-sm text-[#D2D6D9]">
           <div>
-            <h3 class="type-eyebrow text-white font-semibold uppercase text-[11px] mb-3.5">Secciones</h3>
-            <ul class="space-y-2.5">
+            <h3 class="text-white font-semibold uppercase tracking-wider text-xs mb-3">Secciones</h3>
+            <ul class="space-y-2">
               <li><a href="index.html" class="hover:text-[#97B6E3] transition-colors">Inicio</a></li>
               <li><a href="medicos.html" class="hover:text-[#97B6E3] transition-colors">Médicos</a></li>
               <li><a href="restaurantes.html" class="hover:text-[#97B6E3] transition-colors">Restaurantes</a></li>
@@ -409,8 +395,8 @@
             </ul>
           </div>
           <div>
-            <h3 class="type-eyebrow text-white font-semibold uppercase text-[11px] mb-3.5">Legales</h3>
-            <ul class="space-y-2.5">
+            <h3 class="text-white font-semibold uppercase tracking-wider text-xs mb-3">Legales</h3>
+            <ul class="space-y-2">
               <li><a href="legales.html#acreditacion" class="hover:text-[#97B6E3] transition-colors">Acreditación</a></li>
               <li><a href="legales.html#privacidad" class="hover:text-[#97B6E3] transition-colors">Aviso de Privacidad</a></li>
               <li><a href="legales.html#terminos" class="hover:text-[#97B6E3] transition-colors">Términos y Condiciones</a></li>
@@ -420,11 +406,11 @@
         </div>
       </div>
 
-      <div class="pt-8 text-xs text-[#D2D6D9]/80 leading-relaxed space-y-2">
+      <div class="pt-8 text-xs text-[#D2D6D9]/85 leading-relaxed space-y-2">
         <p>
           Este portal es operado por Cháirez Asesores Financieros por cuenta propia y no constituye un sitio oficial de Grupo Financiero Inbursa ni de Promotoría VVV, S.A.P.I. de C.V., SOFOM, E.N.R. (Atila Financiera).
         </p>
-        <p class="text-[#D2D6D9]/60">© <span id="year"></span> Cháirez Asesores Financieros. Todos los derechos reservados.</p>
+        <p class="text-[#D2D6D9]/65">© <span id="year"></span> Cháirez Asesores Financieros. Todos los derechos reservados.</p>
       </div>
     </div>
   </footer>
@@ -436,12 +422,58 @@
     rel="noopener noreferrer"
     aria-label="Contactar a Cháirez Asesores Financieros por WhatsApp"
     title="Al escribirnos por WhatsApp aplica nuestro Aviso de Privacidad (legales.html#privacidad)"
-    class="tactile cta-pill fixed bottom-5 right-5 z-50 inline-flex items-center gap-2.5 rounded-full bg-[#16A34A] hover:bg-[#15803D] text-white px-4 py-3.5 sm:px-5 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#16A34A]"
+    class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2.5 rounded-full bg-[#16A34A] hover:bg-[#15803D] text-white px-4 py-3.5 sm:px-5 shadow-xl shadow-black/25 transition-transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#16A34A]"
   >
     <svg class="w-6 h-6 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.9 11.9 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.45-9.91 9.92-9.91 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.89-9.92 9.89Zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg>
     <span class="hidden sm:inline text-sm font-semibold">WhatsApp</span>
   </a>
 
-  <script src="./assets/apple-ui.js" defer></script>
+  <script>
+    (function () {
+      const yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      const toggleBtn = document.getElementById('menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('icon-open');
+      const iconClose = document.getElementById('icon-close');
+
+      if (toggleBtn && mobileMenu) {
+        toggleBtn.addEventListener('click', function () {
+          const isOpen = !mobileMenu.classList.contains('hidden');
+          mobileMenu.classList.toggle('hidden');
+          iconOpen.classList.toggle('hidden');
+          iconClose.classList.toggle('hidden');
+          toggleBtn.setAttribute('aria-expanded', String(!isOpen));
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+            mobileMenu.classList.add('hidden');
+            iconOpen.classList.remove('hidden');
+            iconClose.classList.add('hidden');
+            toggleBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08 }
+        );
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('visible'); });
+      }
+    })();
+  </script>
 </body>
 </html>
