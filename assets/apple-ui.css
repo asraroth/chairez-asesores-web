@@ -1,0 +1,434 @@
+:root {
+  --brand-bg: #1B274A;
+  --brand-bg-rgb: 27, 39, 74;
+  --brand-dark: #131C36;
+  --brand-light: #263663;
+  --brand-accent: #97B6E3;
+  --brand-accent-rgb: 151, 182, 227;
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-press: cubic-bezier(0.2, 0, 0, 1);
+}
+
+[data-theme="atila"] {
+  --brand-bg: #0A2E27;
+  --brand-bg-rgb: 10, 46, 39;
+  --brand-dark: #07211C;
+  --brand-light: #12463C;
+  --brand-accent: #6AB023;
+  --brand-accent-rgb: 106, 176, 35;
+}
+
+body {
+  font-family: 'Jost', system-ui, -apple-system, sans-serif;
+  font-style: normal;
+  font-optical-sizing: auto;
+  color: var(--brand-bg);
+  background-color: #FFFFFF;
+  text-rendering: optimizeLegibility;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Jerarquía tipográfica de alto contraste (optical sizing + tracking por escala) */
+.type-display {
+  font-size: clamp(2.35rem, 4.9vw, 3.85rem);
+  line-height: 1.05;
+  letter-spacing: -0.032em;
+  text-wrap: balance;
+}
+
+.type-display-sub {
+  font-size: clamp(2.05rem, 4vw, 3.2rem);
+  line-height: 1.08;
+  letter-spacing: -0.028em;
+  text-wrap: balance;
+}
+
+.type-heading {
+  font-size: clamp(1.75rem, 3.1vw, 2.65rem);
+  line-height: 1.11;
+  letter-spacing: -0.024em;
+  text-wrap: balance;
+}
+
+.type-subhead {
+  line-height: 1.22;
+  letter-spacing: -0.015em;
+}
+
+.type-eyebrow {
+  letter-spacing: 0.12em;
+}
+
+.type-body {
+  line-height: 1.62;
+  text-wrap: pretty;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Textura arquitectónica sutil para fondos ejecutivos oscuros */
+.hero-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 85% 75% at 50% 25%, #000 35%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 85% 75% at 50% 25%, #000 35%, transparent 100%);
+}
+
+/* Barra de navegación integrada arriba y cristal translúcido al hacer scroll */
+.glass-header {
+  background: var(--brand-bg);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  transition: background-color 300ms var(--ease-spring),
+              border-color 300ms var(--ease-spring),
+              box-shadow 300ms var(--ease-spring),
+              backdrop-filter 300ms var(--ease-spring);
+}
+
+.glass-header[data-scrolled="true"] {
+  background: rgba(var(--brand-bg-rgb), 0.86);
+  backdrop-filter: blur(22px) saturate(185%);
+  -webkit-backdrop-filter: blur(22px) saturate(185%);
+  border-bottom-color: rgba(var(--brand-accent-rgb), 0.22);
+  box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.36);
+}
+
+/* Marco limpio para logo institucional Inbursa sin costuras en JPG */
+.header-logo-frame {
+  background: #1B274A;
+  border-radius: 0.625rem;
+  padding: 0.35rem 0.5rem;
+  transition: box-shadow 300ms var(--ease-spring);
+}
+
+.header-logo-frame img {
+  mix-blend-mode: lighten;
+}
+
+.glass-header[data-scrolled="true"] .header-logo-frame {
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+}
+
+/* Superficies translúcidas Bento Grid */
+.glass-panel {
+  position: relative;
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.03) 100%);
+  backdrop-filter: blur(26px) saturate(160%);
+  -webkit-backdrop-filter: blur(26px) saturate(160%);
+  border: 1px solid rgba(var(--brand-accent-rgb), 0.24);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    0 28px 54px -22px rgba(0, 0, 0, 0.5);
+}
+
+.bento-card {
+  position: relative;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgba(var(--brand-bg-rgb), 0.1);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    0 1px 2px rgba(var(--brand-bg-rgb), 0.04),
+    0 12px 30px -18px rgba(var(--brand-bg-rgb), 0.14);
+  transition: transform 400ms var(--ease-spring),
+              box-shadow 400ms var(--ease-spring),
+              border-color 280ms var(--ease-spring);
+}
+
+.bento-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(var(--brand-accent-rgb), 0.65);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 6px 14px rgba(var(--brand-bg-rgb), 0.06),
+    0 26px 48px -20px rgba(var(--brand-bg-rgb), 0.2);
+}
+
+.bento-card:active {
+  transform: translateY(-1px) scale(0.985);
+  transition: transform 95ms var(--ease-press);
+}
+
+.bento-card-dark {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(150deg, var(--brand-light) 0%, var(--brand-bg) 52%, var(--brand-dark) 100%);
+  border: 1px solid rgba(var(--brand-accent-rgb), 0.24);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 20px 44px -20px rgba(var(--brand-bg-rgb), 0.52);
+  transition: transform 400ms var(--ease-spring),
+              box-shadow 400ms var(--ease-spring),
+              border-color 280ms var(--ease-spring);
+}
+
+.bento-card-dark:hover {
+  transform: translateY(-5px);
+  border-color: rgba(var(--brand-accent-rgb), 0.5);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    0 30px 56px -22px rgba(var(--brand-bg-rgb), 0.65);
+}
+
+.bento-card-dark:active {
+  transform: translateY(-1px) scale(0.985);
+  transition: transform 95ms var(--ease-press);
+}
+
+.bento-card-tint {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(155deg, rgba(229, 219, 204, 0.42) 0%, rgba(255, 255, 255, 0.92) 65%);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(202, 196, 194, 0.55);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.8),
+    0 12px 30px -18px rgba(var(--brand-bg-rgb), 0.14);
+  transition: transform 400ms var(--ease-spring),
+              box-shadow 400ms var(--ease-spring),
+              border-color 280ms var(--ease-spring);
+}
+
+.bento-card-tint:hover {
+  transform: translateY(-5px);
+  border-color: rgba(var(--brand-accent-rgb), 0.65);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.92),
+    0 24px 44px -20px rgba(var(--brand-bg-rgb), 0.2);
+}
+
+.bento-card-tint:active {
+  transform: translateY(-1px) scale(0.985);
+  transition: transform 95ms var(--ease-press);
+}
+
+/* Brillo ambiental interactivo sutil siguiendo el puntero en tarjetas Bento */
+.bento-glow::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), rgba(var(--brand-accent-rgb), 0.16), transparent 60%);
+  transition: opacity 320ms ease;
+}
+
+.bento-glow:hover::before {
+  opacity: 1;
+}
+
+/* Microinteracción táctil en botones y enlaces interactivos */
+.tactile {
+  transition: transform 280ms var(--ease-spring),
+              background-color 200ms ease,
+              border-color 200ms ease,
+              box-shadow 280ms var(--ease-spring),
+              color 200ms ease;
+}
+
+.tactile:hover {
+  transform: translateY(-1px);
+}
+
+.tactile:active {
+  transform: scale(0.965);
+  transition: transform 90ms var(--ease-press);
+}
+
+/* Botón primario con profundidad y brillo especular superior */
+.cta-pill {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.24),
+    0 10px 24px -10px rgba(22, 163, 74, 0.55);
+}
+
+.cta-pill:hover {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.3),
+    0 16px 32px -10px rgba(22, 163, 74, 0.65);
+}
+
+/* Menú móvil fluido e interrumpible (entrada/salida simétrica) */
+.mobile-drawer {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden;
+  transition: grid-template-rows 340ms var(--ease-spring),
+              opacity 240ms var(--ease-spring),
+              visibility 0s linear 340ms;
+}
+
+.mobile-drawer[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  visibility: visible;
+  transition: grid-template-rows 340ms var(--ease-spring),
+              opacity 240ms var(--ease-spring),
+              visibility 0s linear 0s;
+}
+
+.mobile-drawer-inner {
+  overflow: hidden;
+  transform: translateY(-8px);
+  transition: transform 340ms var(--ease-spring);
+}
+
+.mobile-drawer[data-open="true"] .mobile-drawer-inner {
+  transform: translateY(0);
+}
+
+/* Apariciones en compositor (transform + opacity) */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 620ms var(--ease-spring) var(--delay, 0ms),
+              transform 620ms var(--ease-spring) var(--delay, 0ms);
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero-enter {
+  animation: heroRise 680ms var(--ease-spring) var(--delay, 0ms) both;
+}
+
+@keyframes heroRise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Controles tipo aplicación nativa para Simulador de Inversiones */
+.native-app-shell {
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(10, 46, 39, 0.12);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 24px 60px -24px rgba(10, 46, 39, 0.24),
+    0 4px 12px rgba(10, 46, 39, 0.05);
+}
+
+.segmented-track {
+  background: rgba(10, 46, 39, 0.06);
+  border: 1px solid rgba(10, 46, 39, 0.09);
+  box-shadow: inset 0 1px 2px rgba(10, 46, 39, 0.06);
+}
+
+.sim-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 10px;
+  border-radius: 9999px;
+  outline: none;
+  cursor: pointer;
+}
+
+.sim-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 9999px;
+  background: #FFFFFF;
+  border: 5px solid #0A2E27;
+  box-shadow: 0 0 0 2px #6AB023, 0 6px 16px rgba(10, 46, 39, 0.28);
+  cursor: pointer;
+  transition: transform 180ms var(--ease-spring), box-shadow 180ms var(--ease-spring);
+}
+
+.sim-range::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 0 3px #6AB023, 0 8px 20px rgba(10, 46, 39, 0.36);
+}
+
+.sim-range::-webkit-slider-thumb:active {
+  transform: scale(0.96);
+}
+
+.sim-range::-moz-range-thumb {
+  width: 28px;
+  height: 28px;
+  border-radius: 9999px;
+  background: #FFFFFF;
+  border: 5px solid #0A2E27;
+  box-shadow: 0 0 0 2px #6AB023, 0 6px 16px rgba(10, 46, 39, 0.28);
+  cursor: pointer;
+  transition: transform 180ms var(--ease-spring), box-shadow 180ms var(--ease-spring);
+}
+
+/* Accesibilidad: movimiento reducido, transparencia reducida y alto contraste */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hero-enter {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+  .reveal {
+    transform: none;
+    transition: opacity 200ms ease;
+  }
+  .bento-card:hover,
+  .bento-card:active,
+  .bento-card-dark:hover,
+  .bento-card-dark:active,
+  .bento-card-tint:hover,
+  .bento-card-tint:active,
+  .tactile:hover,
+  .tactile:active {
+    transform: none;
+  }
+  .bento-glow::before {
+    display: none;
+  }
+  .mobile-drawer,
+  .mobile-drawer-inner {
+    transition: opacity 180ms ease;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .glass-header,
+  .glass-header[data-scrolled="true"] {
+    background: var(--brand-bg);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .glass-panel {
+    background: var(--brand-light);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  .bento-card,
+  .bento-card-tint {
+    background: #FFFFFF;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .glass-header {
+    background: var(--brand-bg);
+    border-bottom-color: var(--brand-accent);
+  }
+  .bento-card,
+  .bento-card-tint {
+    border-color: var(--brand-bg);
+  }
+}
