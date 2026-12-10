@@ -284,15 +284,15 @@ body {
   transform: translateY(0);
 }
 
-/* Apariciones en compositor (transform + opacity) */
-.reveal {
+/* Apariciones en compositor (solo oculta cuando JS está activo) */
+.js-reveal .reveal {
   opacity: 0;
   transform: translateY(18px);
   transition: opacity 620ms var(--ease-spring) var(--delay, 0ms),
               transform 620ms var(--ease-spring) var(--delay, 0ms);
 }
 
-.reveal.visible {
+.js-reveal .reveal.visible {
   opacity: 1;
   transform: translateY(0);
 }
@@ -378,7 +378,7 @@ body {
     opacity: 1;
     transform: none;
   }
-  .reveal {
+  .js-reveal .reveal {
     transform: none;
     transition: opacity 200ms ease;
   }

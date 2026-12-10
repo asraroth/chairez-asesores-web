@@ -41,7 +41,15 @@
   }
 
   const reveals = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
+  if (reveals.length && 'IntersectionObserver' in window) {
+    const revealVisibleNow = function () {
+      reveals.forEach(function (el) {
+        if (el.getBoundingClientRect().top < window.innerHeight + 40) {
+          el.classList.add('visible');
+        }
+      });
+    };
+    document.documentElement.classList.add('js-reveal');
     const observer = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (entry) {
@@ -51,9 +59,11 @@
           }
         });
       },
-      { threshold: 0.06, rootMargin: '0px 0px -16px 0px' }
+      { threshold: 0.01, rootMargin: '0px 0px 40px 0px' }
     );
     reveals.forEach(function (el) { observer.observe(el); });
+    revealVisibleNow();
+    window.addEventListener('hashchange', revealVisibleNow);
   } else {
     reveals.forEach(function (el) { el.classList.add('visible'); });
   }

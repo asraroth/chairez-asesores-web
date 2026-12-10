@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Restaurantes y Comercios — Cobros, Protección y Liquidez | Cháirez Asesores Financieros</title>
-  <meta name="description" content="Terminales Punto de Venta fijas e inalámbricas con MSI, Seguro TPV, Crédito Express Restauranteros y cuentas operativas con atención directa." />
+  <meta name="description" content="Soluciones Inbursa para restaurantes: TPV con promoción vigente, Cuenta Inbursa CT Max, Crédito Express Restauranteros, Arrendamiento Puro de Flotilla de Autos y Comercio Integral Inbursa." />
   <link rel="icon" href="./favicon.ico" sizes="any" />
   <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
@@ -39,6 +39,143 @@
     };
   </script>
   <link rel="stylesheet" href="./assets/apple-ui.css" />
+  <style>
+    /* Tarjetas interactivas 3D estilo Apple (elevación separada de rotación y sin backdrop-filter en preserve-3d) */
+    .flip-card {
+      position: relative;
+    }
+
+    .flip-lift {
+      perspective: 1600px;
+      transition: transform 400ms var(--ease-spring);
+    }
+
+    .flip-card:hover .flip-lift {
+      transform: translateY(-5px);
+    }
+
+    .flip-card:active .flip-lift {
+      transform: translateY(-1px) scale(0.985);
+      transition: transform 95ms var(--ease-press);
+    }
+
+    .flip-inner {
+      position: relative;
+      width: 100%;
+      transform-style: preserve-3d;
+      transition: transform 620ms var(--ease-spring), height 420ms var(--ease-spring);
+    }
+
+    .flip-card[data-flipped="true"] .flip-inner {
+      transform: rotateY(180deg);
+    }
+
+    .flip-face {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+    }
+
+    .flip-inner > .flip-face {
+      transform: none;
+    }
+
+    .flip-face.bento-card {
+      background: #FFFFFF;
+    }
+
+    .flip-face.bento-card-tint {
+      background: linear-gradient(155deg, #F3ECE1 0%, #FFFFFF 70%);
+    }
+
+    .flip-face.bento-glow::before {
+      border-radius: inherit;
+      background: radial-gradient(
+        440px circle at var(--mx, 50%) var(--my, 50%),
+        rgba(var(--brand-accent-rgb), 0.2),
+        transparent 62%
+      );
+      opacity: 0;
+      transition: opacity 320ms ease;
+    }
+
+    .flip-face.bento-card-dark.bento-glow::before {
+      background: radial-gradient(
+        460px circle at var(--mx, 50%) var(--my, 50%),
+        rgba(var(--brand-accent-rgb), 0.26),
+        transparent 62%
+      );
+    }
+
+    .flip-card:hover .flip-face.bento-glow::before {
+      opacity: 1;
+    }
+
+    .flip-face-front {
+      position: relative;
+      rotate: y 0deg;
+      cursor: pointer;
+    }
+
+    .flip-face-back {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      rotate: y 180deg;
+      pointer-events: none;
+      max-height: 100%;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .flip-card[data-flipped="true"] .flip-face-front {
+      pointer-events: none;
+    }
+
+    .flip-card[data-flipped="true"] .flip-face-back {
+      pointer-events: auto;
+      max-height: none;
+      min-height: 100%;
+      overflow: hidden;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .flip-lift {
+        transition: none;
+      }
+      .flip-card:hover .flip-lift,
+      .flip-card:active .flip-lift {
+        transform: none;
+      }
+      .flip-inner {
+        transition: height 200ms ease;
+        transform: none !important;
+        transform-style: flat;
+      }
+      .flip-face-front,
+      .flip-face-back {
+        rotate: none !important;
+        transition: opacity 200ms ease;
+      }
+      .flip-face.bento-glow::before {
+        display: none;
+      }
+      .flip-face-back {
+        opacity: 0;
+        visibility: hidden;
+      }
+      .flip-card[data-flipped="true"] .flip-face-front {
+        opacity: 0;
+        visibility: hidden;
+      }
+      .flip-card[data-flipped="true"] .flip-face-back {
+        opacity: 1;
+        visibility: visible;
+      }
+    }
+  </style>
 </head>
 <body class="antialiased selection:bg-[#97B6E3]/30 selection:text-[#1B274A]">
 
@@ -156,136 +293,527 @@
       </div>
     </section>
 
-    <!-- 4 Soluciones en Bento Grid Asimétrico -->
+    <!-- 5 Soluciones Interactivas con Giro en Bento Grid Asimétrico -->
     <section class="py-20 sm:py-28 bg-[#F4F6FA]">
       <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
-        <div class="grid lg:grid-cols-12 gap-6 lg:gap-7">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 reveal">
+          <div>
+            <span class="type-eyebrow inline-block px-3.5 py-1 rounded-full bg-[#1B274A]/[0.06] text-[#1B274A]/75 text-[11px] font-semibold uppercase mb-3">Portafolio Sector Restaurantero</span>
+            <h2 class="type-heading font-bold text-[#1B274A]">
+              Soluciones vigentes para tu restaurante
+            </h2>
+          </div>
+          <p class="inline-flex items-center gap-2 text-xs sm:text-sm text-[#1B274A]/75 bg-white/80 border border-[#1B274A]/10 rounded-full px-4 py-2 self-start sm:self-auto">
+            <svg class="w-4 h-4 text-[#1B274A] shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+            <span>Haz clic en cualquier tarjeta para girarla y consultar detalles</span>
+          </p>
+        </div>
 
-          <!-- Tarjeta 1 (Destacada Oscura 7 columnas) -->
-          <article class="reveal bento-card-dark bento-glow lg:col-span-7 rounded-[28px] p-8 sm:p-10 text-white flex flex-col justify-between" style="--delay: 0ms;">
-            <div>
-              <div class="flex items-center justify-between gap-4 mb-7">
-                <span class="w-12 h-12 rounded-2xl bg-white/[0.1] border border-[#97B6E3]/30 text-[#97B6E3] flex items-center justify-center shrink-0">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
-                </span>
-                <span class="rounded-full bg-[#97B6E3]/20 border border-[#97B6E3]/35 text-[#97B6E3] px-3.5 py-1 text-xs font-semibold">Cobros Ágiles</span>
+        <div class="grid lg:grid-cols-12 gap-6 lg:gap-7 items-start">
+
+          <!-- Tarjeta 1 (Destacada Oscura 7 columnas): TPV Inbursa para Restaurantes -->
+          <article class="reveal flip-card lg:col-span-7" data-flipped="false" style="--delay: 0ms;">
+            <div class="flip-lift">
+            <div class="flip-inner">
+              <!-- Frente compacto -->
+              <div class="flip-face flip-face-front bento-card-dark bento-glow ring-1 ring-inset ring-white/15 rounded-[28px] p-8 sm:p-9 text-white flex flex-col justify-between lg:min-h-[420px]">
+                <div>
+                  <div class="flex items-center justify-between gap-4 mb-6">
+                    <span class="w-12 h-12 rounded-2xl bg-white/[0.1] border border-[#97B6E3]/30 text-[#97B6E3] flex items-center justify-center shrink-0">
+                      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
+                    </span>
+                    <span class="rounded-full bg-[#97B6E3]/20 border border-[#97B6E3]/35 text-[#97B6E3] px-3.5 py-1 text-xs font-semibold">Promoción 4.º Trimestre 2026</span>
+                  </div>
+                  <h3 class="type-subhead text-2xl sm:text-[26px] font-bold text-white mb-3.5">
+                    TPV Inbursa para Restaurantes
+                  </h3>
+                  <p class="type-body text-sm sm:text-base text-[#D2D6D9] mb-5">
+                    Acepta tarjetas y vales en mesa, barra o caja bajo condiciones exclusivas del 4.º trimestre 2026 para Restaurante-Bar y restaurantes con servicio de meseros.
+                  </p>
+                  <ul class="space-y-2.5 text-sm text-[#D2D6D9]/95">
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>Tasa de <strong class="text-white font-semibold tabular-nums">2.40%</strong> en crédito y <strong class="text-white font-semibold tabular-nums">1.70%</strong> en débito, sin costo de contratación ni de servicio de facturación.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>Mes de instalación sin mantenimiento y <strong class="text-white font-semibold tabular-nums">50% de descuento</strong> en renta mensual a partir del 2.º mes por 24 meses.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>Depósito al siguiente día hábil, Asistencia Negocio TPV y acumulación de Puntos Inbursa.</span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mt-6 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+                  <span class="text-xs text-[#97B6E3]/90">Vigencia: 1 oct – 31 dic 2026</span>
+                  <button type="button" data-flip-open aria-expanded="false" class="tactile inline-flex items-center gap-2 rounded-full bg-white/[0.12] hover:bg-white/[0.22] border border-[#97B6E3]/35 px-4 py-2 text-xs font-semibold text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#97B6E3]">
+                    <span>Ver condiciones y cuotas</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                  </button>
+                </div>
               </div>
-              <h2 class="type-subhead text-2xl sm:text-[26px] font-bold text-white mb-4">
-                Terminal Punto de Venta (TPV) fija e inalámbrica con MSI
-              </h2>
-              <p class="type-body text-sm sm:text-base text-[#D2D6D9] mb-6">
-                Cobra directamente en mesa, en barra o a domicilio con equipos confiables, comisiones competitivas y esquemas de Meses Sin Intereses que elevan tu ticket promedio.
-              </p>
-              <ul class="space-y-3 text-sm text-[#D2D6D9]/95">
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
-                  <span>Equipos fijos e inalámbricos con conectividad estable para horas pico.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
-                  <span>Activación de Meses Sin Intereses y control claro de tus depósitos diarios.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
-                  <span>Soporte directo para alta, configuración y seguimiento sin vueltas a sucursal.</span>
-                </li>
-              </ul>
+
+              <!-- Reverso completo -->
+              <div class="flip-face flip-face-back bento-card-dark bento-glow ring-1 ring-inset ring-white/15 rounded-[28px] p-7 sm:p-9 text-white flex flex-col justify-between" aria-hidden="true">
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-white/15">
+                    <div>
+                      <p class="type-eyebrow text-[11px] font-semibold uppercase text-[#97B6E3]">Vigencia 4.º trimestre 2026</p>
+                      <h3 class="type-subhead text-lg sm:text-xl font-bold text-white mt-0.5">TPV Inbursa para Restaurantes</h3>
+                    </div>
+                    <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white/[0.14] hover:bg-white/[0.24] border border-[#97B6E3]/40 px-4 py-2 text-xs font-semibold text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#97B6E3]">
+                      <span aria-hidden="true">←</span> Volver al frente
+                    </button>
+                  </div>
+
+                  <div class="grid sm:grid-cols-2 gap-3 mb-5">
+                    <div class="rounded-2xl bg-white/[0.07] border border-white/12 p-4">
+                      <p class="text-[11px] uppercase tracking-wider text-[#97B6E3] font-semibold">Tasas promocionales</p>
+                      <p class="tabular-nums text-base font-bold text-white mt-1">2.40% crédito · 1.70% débito</p>
+                      <p class="text-xs text-[#D2D6D9]/85 mt-0.5">Sin costo de contratación ni de facturación</p>
+                    </div>
+                    <div class="rounded-2xl bg-white/[0.07] border border-white/12 p-4">
+                      <p class="text-[11px] uppercase tracking-wider text-[#97B6E3] font-semibold">Renta mensual</p>
+                      <p class="tabular-nums text-base font-bold text-white mt-1">50% desc. por 24 meses</p>
+                      <p class="text-xs text-[#D2D6D9]/85 mt-0.5">Mes de instalación gratis · Desde el 2.º mes</p>
+                    </div>
+                  </div>
+
+                  <div class="space-y-4 text-[13px] text-[#D2D6D9]/95 leading-relaxed">
+                    <div>
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#97B6E3] mb-1.5">Condiciones de la promoción</h4>
+                      <ul class="space-y-1.5">
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Vigencia para afiliaciones ingresadas del <strong class="text-white font-semibold">1 de octubre al 31 de diciembre de 2026</strong> (no acumulable con otras promociones y sujeta a criterio del banco según la actividad).</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Mes de instalación sin cobro de mantenimiento y <strong class="text-white font-semibold tabular-nums">50% de descuento</strong> en la renta mensual a partir del 2.º mes durante <span class="tabular-nums">24</span> meses; al finalizar el periodo aplica la tarifa vigente del modelo.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Cuotas base de referencia: <strong class="text-white font-semibold">WiFi</strong> <span class="tabular-nums">$385 más IVA</span> y <strong class="text-white font-semibold">GPRS</strong> <span class="tabular-nums">$625 más IVA</span>.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span><strong class="text-white font-semibold">Requisito documental:</strong> Constancia de Situación Fiscal con actividad de <em>Restaurante-Bar</em> o <em>Restaurantes con servicio de meseros</em>.</span></li>
+                      </ul>
+                    </div>
+
+                    <div class="rounded-2xl bg-white/[0.07] border border-white/12 p-4">
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#97B6E3] mb-1.5">Complementos operativos incluidos</h4>
+                      <ul class="space-y-1.5">
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Aceptación de tarjetas Visa, Mastercard, Carnet, American Express (no aplica en dispositivos I-móvil) y vales de despensa (aplican restricciones).</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Depósito de ventas al siguiente día hábil, sin facturación mínima requerida y trámite administrativo por aclaraciones sin costo.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span><strong class="text-white font-semibold">Asistencia Negocio TPV:</strong> respaldo en eventos inesperados (ambulancia, asistencia legal y mantenimiento en general; algunos servicios con costos preferenciales).</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span><strong class="text-white font-semibold">Puntos Inbursa:</strong> acumula 1 punto por cada 10 dólares facturados, canjeables por recompensas de viaje y hospedaje (sujeto a condiciones del programa).</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+                  <span class="text-xs text-[#D2D6D9]/80">Requiere RFC, contrato de afiliación y cuenta en Banco Inbursa.</span>
+                  <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white/[0.12] hover:bg-white/[0.22] px-4 py-2 text-xs font-semibold text-[#97B6E3] hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#97B6E3]">
+                    <span aria-hidden="true">←</span> Volver al frente
+                  </button>
+                </div>
+              </div>
+            </div>
             </div>
           </article>
 
-          <!-- Tarjeta 2 (5 columnas) -->
-          <article class="reveal bento-card bento-glow lg:col-span-5 rounded-[28px] p-8 sm:p-9 flex flex-col justify-between" style="--delay: 75ms;">
-            <div>
-              <div class="flex items-center justify-between gap-4 mb-7">
-                <span class="w-12 h-12 rounded-2xl bg-[#1B274A] text-[#97B6E3] flex items-center justify-center shrink-0">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
-                </span>
-                <span class="rounded-full bg-[#97B6E3]/25 text-[#1B274A] px-3.5 py-1 text-xs font-semibold">Blindaje Comercial</span>
+          <!-- Tarjeta 2 (Tono Arena 5 columnas): Cuenta Inbursa CT Max -->
+          <article class="reveal flip-card lg:col-span-5" data-flipped="false" style="--delay: 75ms;">
+            <div class="flip-lift">
+            <div class="flip-inner">
+              <!-- Frente compacto -->
+              <div class="flip-face flip-face-front bento-card-tint bento-glow ring-1 ring-inset ring-white/70 rounded-[28px] p-8 sm:p-9 flex flex-col justify-between lg:min-h-[420px]">
+                <div>
+                  <div class="flex items-center justify-between gap-4 mb-6">
+                    <span class="w-12 h-12 rounded-2xl bg-[#1B274A] text-[#97B6E3] flex items-center justify-center shrink-0">
+                      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M4 10h16M5 6l7-3 7 3M6 10v8m4-8v8m4-8v8m4-8v8"/></svg>
+                    </span>
+                    <span class="rounded-full bg-white/85 border border-[#CAC4C2]/60 text-[#1B274A] px-3.5 py-1 text-xs font-semibold">Persona Física · Liquidez</span>
+                  </div>
+                  <h3 class="type-subhead text-xl sm:text-2xl font-bold text-[#1B274A] mb-3.5">
+                    Cuenta Inbursa CT Max
+                  </h3>
+                  <p class="type-body text-sm sm:text-base text-[#1B274A]/80 mb-5">
+                    Cuenta de inversión y operación para persona física que combina liquidez inmediata para tus ventas diarias con rendimientos ligados a CETES.
+                  </p>
+                  <ul class="space-y-2.5 text-sm text-[#1B274A]/85">
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#1B274A] shrink-0"></span>
+                      <span>Liquidez inmediata, sin saldos mínimos y hasta <strong class="text-[#1B274A] font-semibold tabular-nums">100% de CETES</strong> ($1 a $5,000,000) y <strong class="text-[#1B274A] font-semibold tabular-nums">90%</strong> excedente.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#1B274A] shrink-0"></span>
+                      <span>Renta mensual de <strong class="text-[#1B274A] font-semibold tabular-nums">$319 M.N.</strong>, chequera incluida, débito Visa Internacional y SPEI/TEF sin costo.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#1B274A] shrink-0"></span>
+                      <span>Protección <strong class="text-[#1B274A] font-semibold">IPAB</strong> hasta <span class="tabular-nums">400,000 UDIS</span>. ¿Operas como persona moral? Consúltanos directamente.</span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mt-6 pt-5 border-t border-[#1B274A]/10 flex flex-wrap items-center justify-between gap-3">
+                  <span class="text-xs text-[#1B274A]/70">Folleto septiembre 2026</span>
+                  <button type="button" data-flip-open aria-expanded="false" class="tactile inline-flex items-center gap-2 rounded-full bg-white/85 hover:bg-white border border-[#CAC4C2]/70 px-4 py-2 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                    <span>Ver comisiones y requisitos</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                  </button>
+                </div>
               </div>
-              <h2 class="type-subhead text-xl sm:text-2xl font-bold text-[#1B274A] mb-3.5">
-                Seguro TPV para proteger el establecimiento y operación
-              </h2>
-              <p class="type-body text-sm sm:text-base text-[#1B274A]/80 mb-6">
-                Resguarda tu local, equipo de cocina, mobiliario e inventario ante incendios, robos, daños materiales y responsabilidad civil frente a tus comensales y clientes.
-              </p>
-              <ul class="space-y-3 text-sm text-[#1B274A]/85">
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
-                  <span>Cobertura pensada para comercios y restaurantes que facturan con terminal.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
-                  <span>Protección patrimonial accesible para que un imprevisto no frene tu operación.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
-                  <span>Acompañamiento real 24/7 en caso de siniestro o emergencia en tu negocio.</span>
-                </li>
-              </ul>
+
+              <!-- Reverso completo -->
+              <div class="flip-face flip-face-back bento-card-tint bento-glow ring-1 ring-inset ring-white/70 rounded-[28px] p-7 sm:p-8 flex flex-col justify-between" aria-hidden="true">
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-[#1B274A]/10">
+                    <div>
+                      <p class="type-eyebrow text-[11px] font-semibold uppercase text-[#1B274A]/65">Folleto septiembre 2026 · Persona física</p>
+                      <h3 class="type-subhead text-lg sm:text-xl font-bold text-[#1B274A] mt-0.5">Cuenta Inbursa CT Max</h3>
+                    </div>
+                    <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white/85 hover:bg-white border border-[#CAC4C2]/70 px-4 py-2 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                      <span aria-hidden="true">←</span> Volver al frente
+                    </button>
+                  </div>
+
+                  <div class="grid grid-cols-2 gap-3 mb-4">
+                    <div class="rounded-2xl bg-white/80 border border-[#CAC4C2]/60 p-3.5">
+                      <p class="text-[10px] uppercase tracking-wider text-[#1B274A]/65 font-semibold">Rendimiento</p>
+                      <p class="tabular-nums text-sm font-bold text-[#1B274A] mt-0.5">Hasta 100% CETES</p>
+                      <p class="text-[11px] text-[#1B274A]/70">$1 a $5,000,000 · 90% excedente</p>
+                    </div>
+                    <div class="rounded-2xl bg-white/80 border border-[#CAC4C2]/60 p-3.5">
+                      <p class="text-[10px] uppercase tracking-wider text-[#1B274A]/65 font-semibold">Renta y respaldo</p>
+                      <p class="tabular-nums text-sm font-bold text-[#1B274A] mt-0.5">$319.00 M.N. / mes</p>
+                      <p class="text-[11px] text-[#1B274A]/70">Sin saldo mínimo · IPAB 400 mil UDIS</p>
+                    </div>
+                  </div>
+
+                  <div class="space-y-3.5 text-[13px] text-[#1B274A]/85 leading-relaxed">
+                    <div>
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#1B274A] mb-1">Beneficios y servicios sin costo</h4>
+                      <p>Disponibilidad inmediata, chequera incluida, Tarjeta de Débito Visa Internacional, emisión ilimitada de cheques, transferencias SPEI y TEF, pago de servicios, cheque certificado y de caja, retiros en cajeros Inbursa, Alertas Inbursa, Programa de Protección contra Fraudes y banca digital.</p>
+                    </div>
+
+                    <div class="rounded-2xl bg-white/80 border border-[#CAC4C2]/60 p-3.5">
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#1B274A] mb-1.5">Comisiones principales</h4>
+                      <ul class="space-y-1 text-xs">
+                        <li>Administración – renta: <strong class="text-[#1B274A] tabular-nums">$319.00 M.N.</strong> mensual</li>
+                        <li>Reposición o tarjeta adicional: <span class="tabular-nums">$40.60</span> · OXXO: <span class="tabular-nums">$17.00</span></li>
+                        <li>Estado de cuenta adicional (ventanilla): <span class="tabular-nums">$15.00</span></li>
+                        <li>Cheque devuelto por sobregiro: <span class="tabular-nums">$928.00</span> · SWIFT desde <span class="tabular-nums">$15.00 USD</span></li>
+                      </ul>
+                    </div>
+
+                    <div class="rounded-2xl bg-white/80 border border-[#CAC4C2]/60 p-3.5">
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#1B274A] mb-1.5">Requisitos principales</h4>
+                      <p class="text-xs">Depósito inicial recomendado de <strong class="text-[#1B274A] tabular-nums">$100,000 M.N.</strong>, CURP, identificación oficial vigente (INE; o pasaporte vigente con licencia o credencial IMSS) y comprobante de domicilio no mayor a 3 meses.</p>
+                    </div>
+
+                    <div class="rounded-2xl bg-[#1B274A]/[0.06] border border-[#1B274A]/12 p-3.5 text-xs">
+                      <p><strong class="text-[#1B274A] font-semibold">¿Tu restaurante opera como persona moral?</strong> Consúltanos directamente y revisamos contigo la alternativa bancaria correspondiente para sociedades.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-5 pt-4 border-t border-[#1B274A]/10 flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-[11px] text-[#1B274A]/65">Protegida por el IPAB hasta 400,000 UDIS por cliente e institución.</span>
+                  <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white/85 hover:bg-white border border-[#CAC4C2]/70 px-4 py-1.5 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                    <span aria-hidden="true">←</span> Volver al frente
+                  </button>
+                </div>
+              </div>
+            </div>
             </div>
           </article>
 
-          <!-- Tarjeta 3 (5 columnas) -->
-          <article class="reveal bento-card bento-glow lg:col-span-5 rounded-[28px] p-8 sm:p-9 flex flex-col justify-between" style="--delay: 40ms;">
-            <div>
-              <div class="flex items-center justify-between gap-4 mb-7">
-                <span class="w-12 h-12 rounded-2xl bg-[#1B274A] text-[#97B6E3] flex items-center justify-center shrink-0">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-                </span>
-                <span class="rounded-full bg-[#E5DBCC]/70 text-[#1B274A] px-3.5 py-1 text-xs font-semibold">Impulso a tu Negocio</span>
+          <!-- Tarjeta 3 (Blanca 5 columnas): Crédito Express Restauranteros -->
+          <article class="reveal flip-card lg:col-span-5" data-flipped="false" style="--delay: 40ms;">
+            <div class="flip-lift">
+            <div class="flip-inner">
+              <!-- Frente compacto -->
+              <div class="flip-face flip-face-front bento-card bento-glow ring-1 ring-inset ring-[#1B274A]/[0.06] rounded-[28px] p-8 sm:p-9 flex flex-col justify-between lg:min-h-[420px]">
+                <div>
+                  <div class="flex items-center justify-between gap-4 mb-6">
+                    <span class="w-12 h-12 rounded-2xl bg-[#1B274A] text-[#97B6E3] flex items-center justify-center shrink-0">
+                      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                    </span>
+                    <span class="rounded-full bg-[#E5DBCC]/70 text-[#1B274A] px-3.5 py-1 text-xs font-semibold">Impulso a tu Negocio</span>
+                  </div>
+                  <h3 class="type-subhead text-xl sm:text-2xl font-bold text-[#1B274A] mb-3.5">
+                    Crédito Express Restauranteros
+                  </h3>
+                  <p class="type-body text-sm sm:text-base text-[#1B274A]/80 mb-5">
+                    Liquidez en moneda nacional sin garantías reales basada en la facturación real de tu TPV, para remodelar, equipar tu cocina o crecer tu operación.
+                  </p>
+                  <ul class="space-y-2.5 text-sm text-[#1B274A]/85">
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>De <strong class="text-[#1B274A] font-semibold tabular-nums">$40,000 a $500,000 M.N.</strong>: hasta 6 veces tu facturación mensual TPV (o hasta 8 veces con CANIRAC).</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>Plazo de <strong class="text-[#1B274A] font-semibold tabular-nums">48 meses</strong> con tasa fija referencial hasta <strong class="text-[#1B274A] font-semibold tabular-nums">28.00%</strong> (PM) o <strong class="text-[#1B274A] font-semibold tabular-nums">32.50%</strong> (PF).</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>Sin penalización por prepago y domiciliación directa a cuenta de Banco Inbursa.</span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mt-6 pt-5 border-t border-[#1B274A]/10 flex flex-wrap items-center justify-between gap-3">
+                  <span class="text-xs text-[#1B274A]/65 tabular-nums">CAT prom. 33.6% s/IVA</span>
+                  <button type="button" data-flip-open aria-expanded="false" class="tactile inline-flex items-center gap-2 rounded-full bg-[#1B274A]/[0.07] hover:bg-[#1B274A]/[0.13] px-4 py-2 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                    <span>Ver tasas y requisitos</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                  </button>
+                </div>
               </div>
-              <h2 class="type-subhead text-xl sm:text-2xl font-bold text-[#1B274A] mb-3.5">
-                Crédito Express Restauranteros
-              </h2>
-              <p class="type-body text-sm sm:text-base text-[#1B274A]/80 mb-6">
-                Obtén liquidez oportuna para remodelar tu comedor, comprar equipo de cocina, abrir una nueva sucursal o prepararte para temporadas altas sin descapitalizarte.
-              </p>
-              <ul class="space-y-3 text-sm text-[#1B274A]/85">
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
-                  <span>Proceso ágil basado en la operación real de tu restaurante o comercio.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
-                  <span>Plazos claros y pagos diseñados para acompañar tu flujo de ventas.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
-                  <span>Revisión transparente de requisitos y simulación directa antes de firmar.</span>
-                </li>
-              </ul>
+
+              <!-- Reverso completo -->
+              <div class="flip-face flip-face-back bento-card bento-glow ring-1 ring-inset ring-[#1B274A]/[0.06] rounded-[28px] p-7 sm:p-8 flex flex-col justify-between" aria-hidden="true">
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-[#1B274A]/10">
+                    <div>
+                      <p class="type-eyebrow text-[11px] font-semibold uppercase text-[#1B274A]/60">Persona física y persona moral</p>
+                      <h3 class="type-subhead text-lg sm:text-xl font-bold text-[#1B274A] mt-0.5">Crédito Express Restauranteros</h3>
+                    </div>
+                    <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-[#1B274A]/[0.07] hover:bg-[#1B274A]/[0.14] px-4 py-2 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                      <span aria-hidden="true">←</span> Volver al frente
+                    </button>
+                  </div>
+
+                  <div class="grid grid-cols-2 gap-2.5 mb-4">
+                    <div class="rounded-2xl bg-[#F4F6FA] border border-[#1B274A]/10 p-3">
+                      <p class="text-[10px] uppercase tracking-wider text-[#1B274A]/65 font-semibold">Persona Moral</p>
+                      <p class="tabular-nums text-sm font-bold text-[#1B274A] mt-0.5">28.00% fija anual</p>
+                      <p class="text-[11px] text-[#1B274A]/70">$35.08 / $1,000 al mes</p>
+                    </div>
+                    <div class="rounded-2xl bg-[#F4F6FA] border border-[#1B274A]/10 p-3">
+                      <p class="text-[10px] uppercase tracking-wider text-[#1B274A]/65 font-semibold">Persona Física</p>
+                      <p class="tabular-nums text-sm font-bold text-[#1B274A] mt-0.5">32.50% fija anual</p>
+                      <p class="text-[11px] text-[#1B274A]/70">$37.74 / $1,000 al mes</p>
+                    </div>
+                  </div>
+
+                  <div class="space-y-3.5 text-[13px] text-[#1B274A]/85 leading-relaxed">
+                    <div>
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#1B274A] mb-1.5">Monto, comisiones y operación</h4>
+                      <ul class="space-y-1.5">
+                        <li class="flex items-start gap-2"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Monto de <strong class="text-[#1B274A] font-semibold tabular-nums">$40,000 a $500,000 M.N.</strong>, hasta <span class="tabular-nums">6</span> veces la facturación promedio mensual de la TPV (de cualquier banco) o hasta <span class="tabular-nums">8</span> veces con Aportación Voluntaria a CANIRAC en el último año.</span></li>
+                        <li class="flex items-start gap-2"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Plazo único de <strong class="text-[#1B274A] font-semibold tabular-nums">48 meses</strong>; CAT promedio de <strong class="text-[#1B274A] font-semibold tabular-nums">33.6% sin IVA</strong> (informativo y de comparación).</span></li>
+                        <li class="flex items-start gap-2"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Comisión por contratación de <strong class="text-[#1B274A] font-semibold tabular-nums">1.5% más IVA</strong> posterior al depósito; pago tardío de <span class="tabular-nums">$400 M.N.</span> más IVA mensual mientras dure la mora; prepago sin penalización; depósito y domiciliación en cuenta de Banco Inbursa.</span></li>
+                      </ul>
+                    </div>
+
+                    <div class="rounded-2xl bg-[#F4F6FA] border border-[#1B274A]/10 p-3.5">
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#1B274A] mb-1.5">Requisitos</h4>
+                      <ul class="space-y-1.5 text-xs">
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Mínimo 3 años de operación comprobable y al menos 4 meses operando con TPV con facturación promedio mínima de <span class="tabular-nums">$5,000 M.N.</span> en los últimos 3 meses.</span></li>
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Edad de 30 a 65 años (persona física o accionista principal como aval en persona moral).</span></li>
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Buen historial crediticio, capacidad de pago y capital contable positivo en declaraciones anuales.</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-5 pt-4 border-t border-[#1B274A]/10 flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-[11px] text-[#1B274A]/65">Tasas y CAT referenciales, sujetos a validación al cotizar.</span>
+                  <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-[#1B274A]/[0.07] hover:bg-[#1B274A]/[0.14] px-4 py-1.5 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                    <span aria-hidden="true">←</span> Volver al frente
+                  </button>
+                </div>
+              </div>
+            </div>
             </div>
           </article>
 
-          <!-- Tarjeta 4 (Tono Arena 7 columnas) -->
-          <article class="reveal bento-card-tint bento-glow lg:col-span-7 rounded-[28px] p-8 sm:p-10 flex flex-col justify-between" style="--delay: 110ms;">
-            <div>
-              <div class="flex items-center justify-between gap-4 mb-7">
-                <span class="w-12 h-12 rounded-2xl bg-[#1B274A] text-[#97B6E3] flex items-center justify-center shrink-0">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-                </span>
-                <span class="rounded-full bg-white/85 border border-[#CAC4C2]/60 text-[#1B274A] px-3.5 py-1 text-xs font-semibold">Control Diario</span>
+          <!-- Tarjeta 4 (Destacada Oscura 7 columnas): Arrendamiento Puro de Flotilla de Autos -->
+          <article class="reveal flip-card lg:col-span-7" data-flipped="false" style="--delay: 95ms;">
+            <div class="flip-lift">
+            <div class="flip-inner">
+              <!-- Frente compacto -->
+              <div class="flip-face flip-face-front bento-card-dark bento-glow ring-1 ring-inset ring-white/15 rounded-[28px] p-8 sm:p-9 text-white flex flex-col justify-between lg:min-h-[420px]">
+                <div>
+                  <div class="flex items-center justify-between gap-4 mb-6">
+                    <span class="w-12 h-12 rounded-2xl bg-white/[0.1] border border-[#97B6E3]/30 text-[#97B6E3] flex items-center justify-center shrink-0">
+                      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 17h8m-9 0a2 2 0 11-4 0 2 2 0 014 0zm14 0a2 2 0 11-4 0 2 2 0 014 0zM3 13l1.5-5A2 2 0 016.4 6.5h11.2a2 2 0 011.9 1.5L21 13v4h-1.5M3 13v4h1.5M3 13h18"/></svg>
+                    </span>
+                    <span class="rounded-full bg-[#97B6E3]/20 border border-[#97B6E3]/35 text-[#97B6E3] px-3.5 py-1 text-xs font-semibold">Persona Física y Moral</span>
+                  </div>
+                  <h3 class="type-subhead text-2xl sm:text-[26px] font-bold text-white mb-3.5">
+                    Arrendamiento Puro de Flotilla de Autos
+                  </h3>
+                  <p class="type-body text-sm sm:text-base text-[#D2D6D9] mb-5">
+                    Equipa tu restaurante con vehículos utilitarios y ejecutivos nuevos de cualquier marca comercial sin descapitalizarte, optimizando tus inversiones en activo fijo.
+                  </p>
+                  <ul class="space-y-2.5 text-sm text-[#D2D6D9]/95">
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>Disponible tanto para <strong class="text-white font-semibold">persona física</strong> como para <strong class="text-white font-semibold">persona moral</strong>, con deducción de rentas conforme a la ley vigente.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>Opción integral con seguro de daños Seguros Inbursa, seguro de carga y administración de combustible y flota.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>Tres alternativas al término del plazo: compra a valor de mercado, renovación o devolución.</span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mt-6 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+                  <span class="text-xs text-[#97B6E3]/90">Utilitarios y ejecutivos nuevos</span>
+                  <button type="button" data-flip-open aria-expanded="false" class="tactile inline-flex items-center gap-2 rounded-full bg-white/[0.12] hover:bg-white/[0.22] border border-[#97B6E3]/35 px-4 py-2 text-xs font-semibold text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#97B6E3]">
+                    <span>Ver beneficios y opciones</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                  </button>
+                </div>
               </div>
-              <h2 class="type-subhead text-2xl sm:text-[26px] font-bold text-[#1B274A] mb-4">
-                Cuentas Operativas y Empresariales
-              </h2>
-              <p class="type-body text-sm sm:text-base text-[#1B274A]/80 mb-6">
-                Centraliza tus cobros con tarjeta, paga a proveedores y dispersa nómina con orden financiero y disponibilidad rápida de tus ingresos.
-              </p>
-              <ul class="space-y-3 text-sm text-[#1B274A]/85">
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#1B274A] shrink-0"></span>
-                  <span>Opciones tanto para Persona Física con Actividad Empresarial como para Personas Morales.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#1B274A] shrink-0"></span>
-                  <span>Banca digital práctica para transferencias SPEI, pagos de impuestos y control de sucursales.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#1B274A] shrink-0"></span>
-                  <span>Atención ejecutiva directa cuando necesites resolver cualquier movimiento o alta.</span>
-                </li>
-              </ul>
+
+              <!-- Reverso completo -->
+              <div class="flip-face flip-face-back bento-card-dark bento-glow ring-1 ring-inset ring-white/15 rounded-[28px] p-7 sm:p-9 text-white flex flex-col justify-between" aria-hidden="true">
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-white/15">
+                    <div>
+                      <p class="type-eyebrow text-[11px] font-semibold uppercase text-[#97B6E3]">Persona física y persona moral</p>
+                      <h3 class="type-subhead text-lg sm:text-xl font-bold text-white mt-0.5">Arrendamiento Puro de Flotilla de Autos</h3>
+                    </div>
+                    <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white/[0.14] hover:bg-white/[0.24] border border-[#97B6E3]/40 px-4 py-2 text-xs font-semibold text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#97B6E3]">
+                      <span aria-hidden="true">←</span> Volver al frente
+                    </button>
+                  </div>
+
+                  <p class="text-[13px] text-[#D2D6D9]/95 leading-relaxed mb-4">
+                    Arrendamiento puro de vehículos utilitarios y ejecutivos nuevos de cualquier marca comercial, disponible tanto para persona física como para persona moral que busca eficiencia en activo fijo y operación logística.
+                  </p>
+
+                  <div class="space-y-4 text-[13px] text-[#D2D6D9]/95 leading-relaxed">
+                    <div>
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#97B6E3] mb-1.5">Beneficios operativos y fiscales</h4>
+                      <ul class="space-y-1.5">
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Deducción del pago de renta conforme a la ley vigente.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Uso y goce de los automóviles desde el inicio del plazo sin descapitalizarte.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Opción de integrar durante todo el plazo <strong class="text-white font-semibold">seguro de daños con Seguros Inbursa</strong>, seguro de carga, administración de combustible y administración de flota para reducir carga administrativa.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Planes estructurados según el uso real de tus unidades con respuesta ágil.</span></li>
+                      </ul>
+                    </div>
+
+                    <div class="rounded-2xl bg-white/[0.07] border border-white/12 p-4">
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#97B6E3] mb-1.5">Tres opciones al término del plazo</h4>
+                      <ul class="space-y-1.5">
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span><strong class="text-white font-semibold">Compra:</strong> adquirir los vehículos a valor de mercado.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span><strong class="text-white font-semibold">Renovación:</strong> volver a rentar actualizando la renta (sujeto a autorización).</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span><strong class="text-white font-semibold">Devolución:</strong> entregar las unidades en condiciones normales de uso.</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+                  <span class="text-xs text-[#D2D6D9]/80">Cotización a la medida según marca, plazo y uso de flotilla.</span>
+                  <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white/[0.12] hover:bg-white/[0.22] px-4 py-2 text-xs font-semibold text-[#97B6E3] hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#97B6E3]">
+                    <span aria-hidden="true">←</span> Volver al frente
+                  </button>
+                </div>
+              </div>
+            </div>
+            </div>
+          </article>
+
+          <!-- Tarjeta 5 (Tono Arena 12 columnas): Comercio Integral Inbursa -->
+          <article class="reveal flip-card lg:col-span-12" data-flipped="false" style="--delay: 80ms;">
+            <div class="flip-lift">
+            <div class="flip-inner">
+              <!-- Frente compacto -->
+              <div class="flip-face flip-face-front bento-card-tint bento-glow ring-1 ring-inset ring-white/70 rounded-[28px] p-8 sm:p-9 flex flex-col justify-between">
+                <div class="grid lg:grid-cols-12 gap-6 lg:gap-8 items-center">
+                  <div class="lg:col-span-7">
+                    <div class="flex flex-wrap items-center justify-between gap-4 mb-5">
+                      <span class="w-12 h-12 rounded-2xl bg-[#1B274A] text-[#97B6E3] flex items-center justify-center shrink-0">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                      </span>
+                      <span class="rounded-full bg-white/85 border border-[#CAC4C2]/60 text-[#1B274A] px-3.5 py-1 text-xs font-semibold">Blindaje Integral del Restaurante</span>
+                    </div>
+                    <h3 class="type-subhead text-2xl sm:text-[26px] font-bold text-[#1B274A] mb-3">
+                      Comercio Integral Inbursa
+                    </h3>
+                    <p class="type-body text-sm sm:text-base text-[#1B274A]/80">
+                      Todas las coberturas que requiere tu restaurante concentradas en una sola póliza, contratable en Moneda Nacional o Dólares Americanos con pagos anuales, semestrales, trimestrales o mensuales.
+                    </p>
+                  </div>
+
+                  <div class="lg:col-span-5">
+                    <ul class="space-y-2.5 text-sm text-[#1B274A]/85">
+                      <li class="flex items-start gap-3">
+                        <span class="mt-1.5 w-2 h-2 rounded-full bg-[#1B274A] shrink-0"></span>
+                        <span>Daños materiales al inmueble y contenidos, más pérdidas consecuenciales ante suspensión de operaciones.</span>
+                      </li>
+                      <li class="flex items-start gap-3">
+                        <span class="mt-1.5 w-2 h-2 rounded-full bg-[#1B274A] shrink-0"></span>
+                        <span>Responsabilidad Civil (básica, arrendatario, productos, carga y descarga, estacionamiento).</span>
+                      </li>
+                      <li class="flex items-start gap-3">
+                        <span class="mt-1.5 w-2 h-2 rounded-full bg-[#1B274A] shrink-0"></span>
+                        <span>Cristales, anuncios luminosos, robo, dinero y valores, rotura de maquinaria, equipo electrónico y calderas.</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="mt-6 pt-5 border-t border-[#1B274A]/10 flex flex-wrap items-center justify-between gap-3">
+                  <span class="text-xs text-[#1B274A]/70">Moneda Nacional o Dólares · Pago anual, semestral, trimestral o mensual</span>
+                  <button type="button" data-flip-open aria-expanded="false" class="tactile inline-flex items-center gap-2 rounded-full bg-white/85 hover:bg-white border border-[#CAC4C2]/70 px-4 py-2 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                    <span>Ver coberturas principales y opcionales</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Reverso completo -->
+              <div class="flip-face flip-face-back bento-card-tint bento-glow ring-1 ring-inset ring-white/70 rounded-[28px] p-7 sm:p-9 flex flex-col justify-between" aria-hidden="true">
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-[#1B274A]/10">
+                    <div>
+                      <p class="type-eyebrow text-[11px] font-semibold uppercase text-[#1B274A]/65">Póliza integral · Moneda Nacional o Dólares</p>
+                      <h3 class="type-subhead text-lg sm:text-xl font-bold text-[#1B274A] mt-0.5">Comercio Integral Inbursa</h3>
+                    </div>
+                    <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white/85 hover:bg-white border border-[#CAC4C2]/70 px-4 py-2 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                      <span aria-hidden="true">←</span> Volver al frente
+                    </button>
+                  </div>
+
+                  <div class="grid md:grid-cols-3 gap-4 text-[13px] text-[#1B274A]/85 leading-relaxed">
+                    <div class="rounded-2xl bg-white/80 border border-[#CAC4C2]/60 p-4">
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#1B274A] mb-2">Daños materiales y pérdidas consecuenciales</h4>
+                      <ul class="space-y-1.5 text-xs">
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span><strong class="text-[#1B274A]">Inmueble y contenidos:</strong> incendio, rayo, explosión, fenómenos hidrometeorológicos*, terremoto y/o erupción volcánica*, rotura de tuberías o filtraciones accidentales, colisión de vehículos o naves aéreas, caída de árboles o ramas y huelgas, alborotos populares y conmoción civil.</span></li>
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span><strong class="text-[#1B274A]">Pérdidas consecuenciales:</strong> gastos fijos y salarios*, reducción de ingresos*, pérdida de utilidades*, gastos extraordinarios* y remoción de escombros*.</span></li>
+                      </ul>
+                    </div>
+
+                    <div class="rounded-2xl bg-white/80 border border-[#CAC4C2]/60 p-4">
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#1B274A] mb-2">Responsabilidad Civil y riesgos operativos</h4>
+                      <ul class="space-y-1.5 text-xs">
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span><strong class="text-[#1B274A]">Responsabilidad Civil:</strong> básica, arrendatario*, productos*, carga y descarga* y estacionamiento*.</span></li>
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Rotura de cristales* y anuncios luminosos*.</span></li>
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Robo de mercancías*, objetos de valor* y dinero y/o valores*.</span></li>
+                      </ul>
+                    </div>
+
+                    <div class="rounded-2xl bg-white/80 border border-[#CAC4C2]/60 p-4">
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#1B274A] mb-2">Equipos, pagos y contratación</h4>
+                      <ul class="space-y-1.5 text-xs">
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Rotura de maquinaria*, equipo electrónico y calderas y recipientes sujetos a presión*.</span></li>
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span><strong class="text-[#1B274A]">Moneda:</strong> Moneda Nacional o Dólares Americanos.</span></li>
+                        <li class="flex items-start gap-2"><span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span><strong class="text-[#1B274A]">Formas de pago:</strong> anual, semestral, trimestral o mensual.</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-5 pt-4 border-t border-[#1B274A]/10 flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-[11px] text-[#1B274A]/65">* Coberturas de contratación opcional según las necesidades del establecimiento.</span>
+                  <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white/85 hover:bg-white border border-[#CAC4C2]/70 px-4 py-1.5 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                    <span aria-hidden="true">←</span> Volver al frente
+                  </button>
+                </div>
+              </div>
+            </div>
             </div>
           </article>
 
@@ -460,5 +988,148 @@
   </a>
 
   <script src="./assets/apple-ui.js" defer></script>
+  <script>
+    (function () {
+      const cards = Array.from(document.querySelectorAll('.flip-card'));
+      if (!cards.length) return;
+
+      const syncCardHeight = function (card) {
+        const inner = card.querySelector('.flip-inner');
+        const front = card.querySelector('.flip-face-front');
+        const back = card.querySelector('.flip-face-back');
+        if (!inner || !front || !back) return;
+        if (card.dataset.flipped === 'true') {
+          inner.style.height = Math.max(front.scrollHeight, back.scrollHeight) + 'px';
+        }
+      };
+
+      const setFlipped = function (card, open, moveFocus) {
+        const inner = card.querySelector('.flip-inner');
+        const front = card.querySelector('.flip-face-front');
+        const back = card.querySelector('.flip-face-back');
+        const openBtn = card.querySelector('[data-flip-open]');
+        const closeBtns = card.querySelectorAll('[data-flip-close]');
+        if (!inner || !front || !back) return;
+
+        const startHeight = inner.getBoundingClientRect().height;
+        inner.style.height = startHeight + 'px';
+
+        card.dataset.flipped = String(open);
+        front.setAttribute('aria-hidden', String(open));
+        back.setAttribute('aria-hidden', String(!open));
+        if (openBtn) {
+          openBtn.setAttribute('aria-expanded', String(open));
+          openBtn.tabIndex = open ? -1 : 0;
+        }
+        closeBtns.forEach(function (btn) { btn.tabIndex = open ? 0 : -1; });
+
+        const targetHeight = open ? Math.max(front.scrollHeight, back.scrollHeight) : front.scrollHeight;
+        void inner.offsetHeight;
+        inner.style.height = targetHeight + 'px';
+
+        if (!open && Math.abs(targetHeight - startHeight) < 2) {
+          inner.style.height = '';
+        }
+
+        if (moveFocus) {
+          const targetBtn = open ? closeBtns[0] : openBtn;
+          if (targetBtn) targetBtn.focus({ preventScroll: true });
+        }
+      };
+
+      const canTrackPointer = window.matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches;
+
+      cards.forEach(function (card) {
+        const inner = card.querySelector('.flip-inner');
+        const front = card.querySelector('.flip-face-front');
+        const back = card.querySelector('.flip-face-back');
+
+        if (front) {
+          front.addEventListener('click', function (e) {
+            if (e.target.closest('a')) return;
+            setFlipped(card, true, Boolean(e.target.closest('button')));
+          });
+        }
+
+        if (back) {
+          back.addEventListener('click', function (e) {
+            if (e.target.closest('a')) return;
+            const selection = window.getSelection ? window.getSelection().toString() : '';
+            if (selection && !e.target.closest('[data-flip-close]')) return;
+            setFlipped(card, false, Boolean(e.target.closest('button')));
+          });
+        }
+
+        if (canTrackPointer) {
+          let glowRaf = 0;
+          let lastX = 0;
+          let lastY = 0;
+
+          const updateGlow = function () {
+            glowRaf = 0;
+            const rect = card.getBoundingClientRect();
+            const x = (lastX - rect.left) + 'px';
+            const y = (lastY - rect.top) + 'px';
+            card.style.setProperty('--mx', x);
+            card.style.setProperty('--my', y);
+            if (front) {
+              front.style.setProperty('--mx', x);
+              front.style.setProperty('--my', y);
+            }
+            if (back) {
+              back.style.setProperty('--mx', x);
+              back.style.setProperty('--my', y);
+            }
+          };
+
+          const onPointerMove = function (e) {
+            lastX = e.clientX;
+            lastY = e.clientY;
+            if (!glowRaf) glowRaf = requestAnimationFrame(updateGlow);
+          };
+
+          const onPointerLeave = function () {
+            if (glowRaf) {
+              cancelAnimationFrame(glowRaf);
+              glowRaf = 0;
+            }
+            [card, front, back].forEach(function (el) {
+              if (!el) return;
+              el.style.removeProperty('--mx');
+              el.style.removeProperty('--my');
+            });
+          };
+
+          card.addEventListener('pointermove', onPointerMove, { passive: true });
+          card.addEventListener('mousemove', onPointerMove, { passive: true });
+          card.addEventListener('pointerleave', onPointerLeave, { passive: true });
+          card.addEventListener('mouseleave', onPointerLeave, { passive: true });
+        }
+
+        if (inner) {
+          inner.addEventListener('transitionend', function (e) {
+            if (e.target === inner && e.propertyName === 'height' && card.dataset.flipped !== 'true') {
+              inner.style.height = '';
+            }
+          });
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key !== 'Escape') return;
+        cards.forEach(function (card) {
+          if (card.dataset.flipped === 'true') setFlipped(card, false, false);
+        });
+      });
+
+      let resizeRaf = 0;
+      window.addEventListener('resize', function () {
+        cancelAnimationFrame(resizeRaf);
+        resizeRaf = requestAnimationFrame(function () {
+          cards.forEach(syncCardHeight);
+        });
+      }, { passive: true });
+    })();
+  </script>
 </body>
 </html>

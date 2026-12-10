@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sector Salud — Soluciones para Médicos, Odontólogos y Veterinarios | Cháirez Asesores Financieros</title>
-  <meta name="description" content="TPV con Seguro de Responsabilidad Civil Profesional incluido sin costo adicional, Crédito Express Médicos, Tarjeta Enlace Médico e Inburmedic con atención directa." />
+  <meta name="description" content="Soluciones Inbursa para médicos: TPV con RC vinculada, Responsabilidad Civil Profesional individual sin TPV, Crédito Express Médicos, Cuenta Inbursa CT Max, Tarjeta Enlace Médico e Inburmedic." />
   <link rel="icon" href="./favicon.ico" sizes="any" />
   <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
@@ -39,6 +39,143 @@
     };
   </script>
   <link rel="stylesheet" href="./assets/apple-ui.css" />
+  <style>
+    /* Tarjetas interactivas 3D estilo Apple (elevación separada de rotación y sin backdrop-filter en preserve-3d) */
+    .flip-card {
+      position: relative;
+    }
+
+    .flip-lift {
+      perspective: 1600px;
+      transition: transform 400ms var(--ease-spring);
+    }
+
+    .flip-card:hover .flip-lift {
+      transform: translateY(-5px);
+    }
+
+    .flip-card:active .flip-lift {
+      transform: translateY(-1px) scale(0.985);
+      transition: transform 95ms var(--ease-press);
+    }
+
+    .flip-inner {
+      position: relative;
+      width: 100%;
+      transform-style: preserve-3d;
+      transition: transform 620ms var(--ease-spring), height 420ms var(--ease-spring);
+    }
+
+    .flip-card[data-flipped="true"] .flip-inner {
+      transform: rotateY(180deg);
+    }
+
+    .flip-face {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+    }
+
+    .flip-inner > .flip-face {
+      transform: none;
+    }
+
+    .flip-face.bento-card {
+      background: #FFFFFF;
+    }
+
+    .flip-face.bento-card-tint {
+      background: linear-gradient(155deg, #F3ECE1 0%, #FFFFFF 70%);
+    }
+
+    .flip-face.bento-glow::before {
+      border-radius: inherit;
+      background: radial-gradient(
+        440px circle at var(--mx, 50%) var(--my, 50%),
+        rgba(var(--brand-accent-rgb), 0.2),
+        transparent 62%
+      );
+      opacity: 0;
+      transition: opacity 320ms ease;
+    }
+
+    .flip-face.bento-card-dark.bento-glow::before {
+      background: radial-gradient(
+        460px circle at var(--mx, 50%) var(--my, 50%),
+        rgba(var(--brand-accent-rgb), 0.26),
+        transparent 62%
+      );
+    }
+
+    .flip-card:hover .flip-face.bento-glow::before {
+      opacity: 1;
+    }
+
+    .flip-face-front {
+      position: relative;
+      rotate: y 0deg;
+      cursor: pointer;
+    }
+
+    .flip-face-back {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      rotate: y 180deg;
+      pointer-events: none;
+      max-height: 100%;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .flip-card[data-flipped="true"] .flip-face-front {
+      pointer-events: none;
+    }
+
+    .flip-card[data-flipped="true"] .flip-face-back {
+      pointer-events: auto;
+      max-height: none;
+      min-height: 100%;
+      overflow: hidden;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .flip-lift {
+        transition: none;
+      }
+      .flip-card:hover .flip-lift,
+      .flip-card:active .flip-lift {
+        transform: none;
+      }
+      .flip-inner {
+        transition: height 200ms ease;
+        transform: none !important;
+        transform-style: flat;
+      }
+      .flip-face-front,
+      .flip-face-back {
+        rotate: none !important;
+        transition: opacity 200ms ease;
+      }
+      .flip-face.bento-glow::before {
+        display: none;
+      }
+      .flip-face-back {
+        opacity: 0;
+        visibility: hidden;
+      }
+      .flip-card[data-flipped="true"] .flip-face-front {
+        opacity: 0;
+        visibility: hidden;
+      }
+      .flip-card[data-flipped="true"] .flip-face-back {
+        opacity: 1;
+        visibility: visible;
+      }
+    }
+  </style>
 </head>
 <body class="antialiased selection:bg-[#97B6E3]/30 selection:text-[#1B274A]">
 
@@ -122,7 +259,7 @@
       <div class="hero-grid-bg absolute inset-0 pointer-events-none"></div>
       <div
         class="absolute inset-0 pointer-events-none"
-        style="background-image: radial-gradient(ellipse 58% 55% at 86% 18%, rgba(151, 182, 227, 0.26) 0%, transparent 64%), radial-gradient(ellipse 46% 52% at 10% 92%, rgba(38, 54, 99, 0.8) 0%, transparent 62%);"
+        style="background-image: radial-gradient(ellipse 60% 54% at 86% 18%, rgba(151, 182, 227, 0.28) 0%, transparent 64%), radial-gradient(ellipse 48% 54% at 10% 92%, rgba(38, 54, 99, 0.85) 0%, transparent 62%);"
       ></div>
       <div class="relative max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 pt-10 pb-16 sm:pt-14 sm:pb-24 lg:pt-16 lg:pb-28">
         <a href="index.html" class="hero-enter tactile inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.05] hover:bg-white/[0.12] px-4 py-1.5 text-xs sm:text-sm font-medium text-[#97B6E3] hover:text-white mb-8" style="--delay: 0ms;">
@@ -130,15 +267,33 @@
         </a>
         <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           <div class="lg:col-span-7">
-            <span class="hero-enter type-eyebrow inline-block rounded-full border border-[#97B6E3]/35 bg-white/[0.06] px-4 py-1.5 text-[11px] font-semibold uppercase text-[#97B6E3] mb-6" style="--delay: 50ms;">
+            <span class="hero-enter type-eyebrow inline-flex items-center gap-2 rounded-full border border-[#97B6E3]/35 bg-white/[0.06] px-4 py-1.5 text-[11px] font-semibold uppercase text-[#97B6E3] mb-6" style="--delay: 50ms;">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#97B6E3]"></span>
               Sector Salud
             </span>
             <h1 class="hero-enter type-display-sub font-bold text-white mb-6" style="--delay: 110ms;">
               Soluciones financieras y de protección para Médicos, Odontólogos y Veterinarios
             </h1>
-            <p class="hero-enter type-body text-base sm:text-lg lg:text-[19px] text-[#D2D6D9] max-w-2xl" style="--delay: 170ms;">
+            <p class="hero-enter type-body text-base sm:text-lg lg:text-[19px] text-[#D2D6D9] max-w-2xl mb-8" style="--delay: 170ms;">
               Moderniza los cobros de tu consultorio o clínica, obtén liquidez inmediata y protege tu práctica profesional con beneficios exclusivos del sector salud.
             </p>
+            <div class="hero-enter flex flex-wrap items-center gap-3.5" style="--delay: 220ms;">
+              <a
+                href="#soluciones"
+                class="tactile inline-flex items-center gap-2 rounded-full border border-[#97B6E3]/40 bg-white/[0.07] hover:bg-white/[0.14] px-6 py-3.5 text-sm sm:text-base font-medium text-white"
+              >
+                Explorar portafolio médico
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+              </a>
+              <a
+                href="https://wa.me/523122212317?text=Hola,%20soy%20profesional%20de%20la%20salud%20y%20me%20interesa%20informaci%C3%B3n%20sobre%20las%20soluciones%20de%20Inbursa%20para%20mi%20consultorio."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="tactile cta-pill inline-flex items-center gap-2 rounded-full bg-[#16A34A] hover:bg-[#15803D] px-6 py-3.5 text-sm sm:text-base font-semibold text-white"
+              >
+                Cotizar por WhatsApp
+              </a>
+            </div>
           </div>
           <div class="lg:col-span-5 hero-enter" style="--delay: 140ms;">
             <div class="glass-panel rounded-[28px] p-2.5">
@@ -147,7 +302,7 @@
                   src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80"
                   alt="Consultorio médico moderno y luminoso"
                   loading="eager"
-                  class="w-full h-64 sm:h-72 lg:h-[330px] object-cover"
+                  class="w-full h-64 sm:h-72 lg:h-[340px] object-cover"
                 />
               </div>
             </div>
@@ -156,136 +311,632 @@
       </div>
     </section>
 
-    <!-- 4 Soluciones en Bento Grid Asimétrico -->
-    <section class="py-20 sm:py-28 bg-[#F4F6FA]">
+    <!-- 6 Soluciones Interactivas con Giro en Bento Grid Ejecutivo (7/5 · 5/7 · 7/5) -->
+    <section id="soluciones" class="scroll-mt-24 py-20 sm:py-28 bg-[#F4F6FA]">
       <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
-        <div class="grid lg:grid-cols-12 gap-6 lg:gap-7">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-12 reveal">
+          <div class="max-w-2xl">
+            <span class="type-eyebrow inline-block px-3.5 py-1 rounded-full bg-[#1B274A]/[0.06] text-[#1B274A]/75 text-[11px] font-semibold uppercase mb-3.5">Portafolio Sector Salud</span>
+            <h2 class="type-heading font-bold text-[#1B274A]">
+              Soluciones vigentes para tu consultorio
+            </h2>
+          </div>
+          <p class="inline-flex items-center gap-2.5 text-xs sm:text-sm text-[#1B274A]/80 bg-white border border-[#1B274A]/10 shadow-sm rounded-full px-4 py-2.5 self-start lg:self-auto">
+            <svg class="w-4 h-4 text-[#1B274A] shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+            <span>Haz clic en cualquier tarjeta para girarla y consultar detalles</span>
+          </p>
+        </div>
 
-          <!-- Tarjeta 1 (Destacada Oscura 7 columnas) -->
-          <article class="reveal bento-card-dark bento-glow lg:col-span-7 rounded-[28px] p-8 sm:p-10 text-white flex flex-col justify-between" style="--delay: 0ms;">
-            <div>
-              <div class="flex items-center justify-between gap-4 mb-7">
-                <span class="w-13 h-13 w-12 h-12 rounded-2xl bg-white/[0.1] border border-[#97B6E3]/30 text-[#97B6E3] flex items-center justify-center shrink-0">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
-                </span>
-                <span class="rounded-full bg-[#97B6E3]/20 border border-[#97B6E3]/35 text-[#97B6E3] px-3.5 py-1 text-xs font-semibold">Beneficio Exclusivo Salud</span>
+        <div class="grid lg:grid-cols-12 gap-6 lg:gap-7 items-start">
+
+          <!-- Tarjeta 1 (Destacada Oscura 7 columnas): TPV Inbursa + RC vinculada a TPV -->
+          <article class="reveal flip-card lg:col-span-7" data-flipped="false" style="--delay: 0ms;">
+            <div class="flip-lift">
+            <div class="flip-inner">
+              <!-- Frente compacto -->
+              <div class="flip-face flip-face-front bento-card-dark bento-glow ring-1 ring-inset ring-white/15 rounded-[28px] p-8 sm:p-9 text-white flex flex-col justify-between lg:min-h-[420px]">
+                <div>
+                  <div class="flex items-center justify-between gap-4 mb-6">
+                    <span class="w-12 h-12 rounded-2xl bg-white/[0.1] border border-[#97B6E3]/30 text-[#97B6E3] flex items-center justify-center shrink-0">
+                      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z"/></svg>
+                    </span>
+                    <span class="rounded-full bg-[#97B6E3]/20 border border-[#97B6E3]/35 text-[#97B6E3] px-3.5 py-1 text-xs font-semibold">Beneficio Exclusivo Salud</span>
+                  </div>
+                  <h3 class="type-subhead text-2xl sm:text-[26px] font-bold text-white mb-3.5">
+                    TPV Inbursa + RC Médica vinculada a TPV
+                  </h3>
+                  <p class="type-body text-sm sm:text-base text-[#D2D6D9] mb-5">
+                    Cobra con tarjetas en tu consultorio bajo condiciones preferenciales para Médicos y Dentistas del 4.º trimestre 2026, con Seguro de Responsabilidad Civil Médica vinculado a tu terminal.
+                  </p>
+                  <ul class="space-y-2.5 text-sm text-[#D2D6D9]/95">
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>Tasa preferencial <strong class="text-white font-semibold tabular-nums">0.65%</strong> en crédito y débito, más <strong class="text-white font-semibold tabular-nums">50% de descuento</strong> en renta mensual por 12 meses.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>Beneficio RC Médica vinculado a TPV (solo personas físicas) por <strong class="text-white font-semibold tabular-nums">$2,500,000</strong> activable en Punto Electrónico.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>Instalación y acompañamiento directo para que no pierdas horas de consulta en sucursal.</span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mt-6 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+                  <span class="text-xs text-[#97B6E3]/90">Vigencia: 1 oct – 31 dic 2026</span>
+                  <button type="button" data-flip-open aria-expanded="false" class="tactile inline-flex items-center gap-2 rounded-full bg-white/[0.12] hover:bg-white/[0.22] border border-[#97B6E3]/35 px-4 py-2 text-xs font-semibold text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#97B6E3]">
+                    <span>Ver condiciones y cobertura</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                  </button>
+                </div>
               </div>
-              <h2 class="type-subhead text-2xl sm:text-[26px] font-bold text-white mb-4">
-                Terminal Punto de Venta (TPV) + Seguro de Responsabilidad Civil Profesional incluido sin costo adicional
-              </h2>
-              <p class="type-body text-sm sm:text-base text-[#D2D6D9] mb-6">
-                Acepta tarjetas de débito y crédito en tu consultorio o clínica con condiciones preferenciales para el gremio médico, mientras proteges tu ejercicio profesional desde el primer día.
-              </p>
-              <ul class="space-y-3 text-sm text-[#D2D6D9]/95">
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
-                  <span>Seguro de Responsabilidad Civil Profesional incluido sin costo adicional al operar tu TPV.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
-                  <span>Opciones de Meses Sin Intereses para facilitar el pago de procedimientos, cirugías o tratamientos.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
-                  <span>Instalación y seguimiento directo con nosotros para que no pierdas horas de consulta en sucursal.</span>
-                </li>
-              </ul>
+
+              <!-- Reverso completo -->
+              <div class="flip-face flip-face-back bento-card-dark bento-glow ring-1 ring-inset ring-white/15 rounded-[28px] p-7 sm:p-9 text-white flex flex-col justify-between" aria-hidden="true">
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-white/15">
+                    <div>
+                      <p class="type-eyebrow text-[11px] font-semibold uppercase text-[#97B6E3]">Vigencia 4.º trimestre 2026</p>
+                      <h3 class="type-subhead text-lg sm:text-xl font-bold text-white mt-0.5">TPV Inbursa + RC vinculada a TPV</h3>
+                    </div>
+                    <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white/[0.14] hover:bg-white/[0.24] border border-[#97B6E3]/40 px-4 py-2 text-xs font-semibold text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#97B6E3]">
+                      <span aria-hidden="true">←</span> Volver al frente
+                    </button>
+                  </div>
+
+                  <div class="grid sm:grid-cols-2 gap-3 mb-5">
+                    <div class="rounded-2xl bg-white/[0.07] border border-white/12 p-4">
+                      <p class="text-[11px] uppercase tracking-wider text-[#97B6E3] font-semibold">Promoción TPV (4T 2026)</p>
+                      <p class="tabular-nums text-base font-bold text-white mt-1">0.65% crédito y débito</p>
+                      <p class="text-xs text-[#D2D6D9]/85 mt-0.5">50% desc. en renta por 12 meses · Sin costo por contratación</p>
+                    </div>
+                    <div class="rounded-2xl bg-white/[0.07] border border-white/12 p-4">
+                      <p class="text-[11px] uppercase tracking-wider text-[#97B6E3] font-semibold">RC Médica TPV (PF)</p>
+                      <p class="tabular-nums text-base font-bold text-white mt-1">$2,500,000 suma asegurada</p>
+                      <p class="text-xs text-[#D2D6D9]/85 mt-0.5">Fianza hasta $350,000 · Defensa hasta $500,000</p>
+                    </div>
+                  </div>
+
+                  <div class="space-y-4 text-[13px] text-[#D2D6D9]/95 leading-relaxed">
+                    <div>
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#97B6E3] mb-1.5">Condiciones exclusivas Médicos y Dentistas</h4>
+                      <ul class="space-y-1.5">
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Vigencia para afiliaciones ingresadas del <strong class="text-white font-semibold">1 de octubre al 31 de diciembre de 2026</strong>.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span><strong class="text-white font-semibold">50% de descuento</strong> en renta mensual por <span class="tabular-nums">12</span> meses a partir del mes de instalación y tasa de <span class="tabular-nums">0.65%</span> en crédito y débito.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Requisitos obligatorios: Constancia de Situación Fiscal con actividad preponderante médica, fotografías del exterior e interior del consultorio y tope PyME de facturación anual interbancaria hasta <strong class="text-white font-semibold tabular-nums">$3.5 MDP</strong>.</span></li>
+                      </ul>
+                    </div>
+
+                    <div>
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#97B6E3] mb-1.5">Reglas de instalación y mantenimiento</h4>
+                      <ul class="space-y-1.5">
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Mantenimiento mensual base: WiFi <span class="tabular-nums">$310</span>, GPRS <span class="tabular-nums">$550</span>, I-móvil <span class="tabular-nums">$120</span>.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Esquema general (no acumulable con promoción de giro): mes de instalación sin renta; 2.º y 3.er mes sin costo con al menos 10 transacciones mensuales de $100 c/u (o 3 meses sin mantenimiento y 30% de descuento permanente ligada a CT Max u otras cuentas participantes); opción de pago anualizado con 50% de descuento en 1.er año y 20% en 2.º año.</span></li>
+                      </ul>
+                    </div>
+
+                    <div class="rounded-2xl bg-white/[0.07] border border-white/12 p-4">
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#97B6E3] mb-1.5">Beneficio RC Médica vinculado a TPV</h4>
+                      <ul class="space-y-1.5">
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Aplica solo a <strong class="text-white font-semibold">personas físicas</strong> (médicos y dentistas, clientes nuevos o existentes) con terminal GPRS o TPV ligada a Cuenta CT, Inbursa CT Max, CT Empresarial, Empresarial MD o Inbursa Black American Express®.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Suma asegurada de <strong class="text-white font-semibold tabular-nums">$2,500,000</strong> por daños a terceros por negligencia o impericia; deducible de <span class="tabular-nums">10%</span> con mínimo de <span class="tabular-nums">100 UMAS</span>.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Incluye prima por fianza/caución hasta <strong class="text-white font-semibold tabular-nums">$350,000</strong>, gastos de defensa hasta <strong class="text-white font-semibold tabular-nums">$500,000</strong> (sublímites) y asistencia legal telefónica.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span><strong class="text-white font-semibold">Activación:</strong> ingresar a <strong class="text-white font-semibold">Punto Electrónico</strong> (Portal TPV Inbursa), en <em>Servicios – Seguros</em>.</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+                  <span class="text-xs text-[#D2D6D9]/80">¿Buscas RC sin TPV? Consulta la ficha individual de RC Profesional.</span>
+                  <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white/[0.12] hover:bg-white/[0.22] px-4 py-2 text-xs font-semibold text-[#97B6E3] hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#97B6E3]">
+                    <span aria-hidden="true">←</span> Volver al frente
+                  </button>
+                </div>
+              </div>
+            </div>
             </div>
           </article>
 
-          <!-- Tarjeta 2 (5 columnas) -->
-          <article class="reveal bento-card bento-glow lg:col-span-5 rounded-[28px] p-8 sm:p-9 flex flex-col justify-between" style="--delay: 75ms;">
-            <div>
-              <div class="flex items-center justify-between gap-4 mb-7">
-                <span class="w-12 h-12 rounded-2xl bg-[#1B274A] text-[#97B6E3] flex items-center justify-center shrink-0">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                </span>
-                <span class="rounded-full bg-[#97B6E3]/25 text-[#1B274A] px-3.5 py-1 text-xs font-semibold">Liquidez Ágil</span>
+          <!-- Tarjeta 2 (Tono Arena 5 columnas): Responsabilidad Civil Profesional Médicos (Póliza individual, sin TPV) -->
+          <article class="reveal flip-card lg:col-span-5" data-flipped="false" style="--delay: 75ms;">
+            <div class="flip-lift">
+            <div class="flip-inner">
+              <!-- Frente compacto -->
+              <div class="flip-face flip-face-front bento-card-tint bento-glow ring-1 ring-inset ring-white/70 rounded-[28px] p-8 sm:p-9 flex flex-col justify-between lg:min-h-[420px]">
+                <div>
+                  <div class="flex items-center justify-between gap-4 mb-6">
+                    <span class="w-12 h-12 rounded-2xl bg-[#1B274A] text-[#97B6E3] flex items-center justify-center shrink-0 shadow-sm">
+                      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                    </span>
+                    <span class="rounded-full bg-white/90 border border-[#CAC4C2]/65 text-[#1B274A] px-3.5 py-1 text-xs font-semibold">Póliza Individual · Sin TPV</span>
+                  </div>
+                  <h3 class="type-subhead text-xl sm:text-2xl font-bold text-[#1B274A] mb-3.5">
+                    Responsabilidad Civil Profesional Médicos
+                  </h3>
+                  <p class="type-body text-sm sm:text-base text-[#1B274A]/80 mb-5">
+                    Póliza individual completamente independiente de la TPV para proteger tu ejercicio médico frente a posibles demandas realizadas por pacientes.
+                  </p>
+                  <ul class="space-y-2.5 text-sm text-[#1B274A]/85">
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#1B274A] shrink-0"></span>
+                      <span>Ampara daños y perjuicios derivados de tu actividad profesional.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#1B274A] shrink-0"></span>
+                      <span>Incluye asesoría legal, prima de fianza/caución y gastos de defensa.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#1B274A] shrink-0"></span>
+                      <span>Contratable en moneda nacional o dólares, con pago anual, semestral o mensual.</span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mt-6 pt-5 border-t border-[#1B274A]/10 flex flex-wrap items-center justify-between gap-3">
+                  <span class="text-xs text-[#1B274A]/70">Independiente de TPV</span>
+                  <button type="button" data-flip-open aria-expanded="false" class="tactile inline-flex items-center gap-2 rounded-full bg-white/90 hover:bg-white border border-[#CAC4C2]/75 px-4 py-2 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                    <span>Ver coberturas</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                  </button>
+                </div>
               </div>
-              <h2 class="type-subhead text-xl sm:text-2xl font-bold text-[#1B274A] mb-3.5">
-                Crédito Express Médicos
-              </h2>
-              <p class="type-body text-sm sm:text-base text-[#1B274A]/80 mb-6">
-                Financiamiento ágil diseñado para impulsar tu práctica: adquiere equipo médico o dental, remodela tu consultorio o fortalece tu capital de trabajo sin trámites interminables.
-              </p>
-              <ul class="space-y-3 text-sm text-[#1B274A]/85">
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
-                  <span>Evaluación rápida y condiciones competitivas exclusivas para profesionales de la salud.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
-                  <span>Ideal para equipamiento especializado, ampliación de clínica o compra de insumos.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
-                  <span>Te ayudamos a integrar tu expediente y revisar pagos mensuales con claridad total.</span>
-                </li>
-              </ul>
+
+              <!-- Reverso completo -->
+              <div class="flip-face flip-face-back bento-card-tint bento-glow ring-1 ring-inset ring-white/70 rounded-[28px] p-7 sm:p-8 flex flex-col justify-between" aria-hidden="true">
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-[#1B274A]/10">
+                    <div>
+                      <p class="type-eyebrow text-[11px] font-semibold uppercase text-[#1B274A]/65">Póliza independiente · Sin TPV</p>
+                      <h3 class="type-subhead text-lg sm:text-xl font-bold text-[#1B274A] mt-0.5">RC Profesional Médicos</h3>
+                    </div>
+                    <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white/90 hover:bg-white border border-[#CAC4C2]/75 px-4 py-2 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                      <span aria-hidden="true">←</span> Volver al frente
+                    </button>
+                  </div>
+
+                  <p class="text-[13px] text-[#1B274A]/85 leading-relaxed mb-4">
+                    Este seguro se contrata por separado del beneficio vinculado a la TPV. Te permite afrontar posibles demandas de pacientes insatisfechos amparando los daños y perjuicios causados a consecuencia de tu actividad profesional, procurando tu libertad mientras se efectúa el proceso.
+                  </p>
+
+                  <div class="space-y-4 text-[13px] text-[#1B274A]/85 leading-relaxed">
+                    <div class="rounded-2xl bg-white/85 border border-[#CAC4C2]/55 p-4">
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#1B274A] mb-2">Coberturas</h4>
+                      <ul class="space-y-1.5">
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Responsabilidad civil básica.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Responsabilidad civil profesional médicos.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Asistencia legal.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Pago de la prima de la fianza y/o caución.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Gastos de defensa.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Responsabilidad civil arrendatario <em>(contratación opcional)</em>.</span></li>
+                      </ul>
+                    </div>
+
+                    <div>
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#1B274A] mb-1.5">Ventajas y opciones de contratación</h4>
+                      <ul class="space-y-1.5">
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Disponible en <strong class="text-[#1B274A] font-semibold">Moneda Nacional o Dólares Americanos</strong>.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Flexibilidad de pago <strong class="text-[#1B274A] font-semibold">anual, semestral o mensual</strong>.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Cumplimiento de los requisitos de la Comisión Nacional de Arbitraje Médico (CONAMED) para dilucidar posibles conflictos derivados de la prestación de servicios.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>No requiere contratar TPV ni cuenta ligada; te permite ejercer libremente con plena tranquilidad.</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-[#1B274A]/10 flex items-center justify-end">
+                  <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white/90 hover:bg-white border border-[#CAC4C2]/75 px-4 py-2 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                    <span aria-hidden="true">←</span> Volver al frente
+                  </button>
+                </div>
+              </div>
+            </div>
             </div>
           </article>
 
-          <!-- Tarjeta 3 (5 columnas) -->
-          <article class="reveal bento-card bento-glow lg:col-span-5 rounded-[28px] p-8 sm:p-9 flex flex-col justify-between" style="--delay: 40ms;">
-            <div>
-              <div class="flex items-center justify-between gap-4 mb-7">
-                <span class="w-12 h-12 rounded-2xl bg-[#1B274A] text-[#97B6E3] flex items-center justify-center shrink-0">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                </span>
-                <span class="rounded-full bg-[#97B6E3]/25 text-[#1B274A] px-3.5 py-1 text-xs font-semibold">Beneficios Gremiales</span>
+          <!-- Tarjeta 3 (Blanca 5 columnas): Crédito Express Médicos -->
+          <article class="reveal flip-card lg:col-span-5" data-flipped="false" style="--delay: 40ms;">
+            <div class="flip-lift">
+            <div class="flip-inner">
+              <!-- Frente compacto -->
+              <div class="flip-face flip-face-front bento-card bento-glow ring-1 ring-inset ring-[#1B274A]/[0.06] rounded-[28px] p-8 sm:p-9 flex flex-col justify-between lg:min-h-[420px]">
+                <div>
+                  <div class="flex items-center justify-between gap-4 mb-6">
+                    <span class="w-12 h-12 rounded-2xl bg-[#1B274A] text-[#97B6E3] flex items-center justify-center shrink-0 shadow-sm">
+                      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </span>
+                    <span class="rounded-full bg-[#97B6E3]/25 text-[#1B274A] px-3.5 py-1 text-xs font-semibold">Liquidez Ágil</span>
+                  </div>
+                  <h3 class="type-subhead text-xl sm:text-2xl font-bold text-[#1B274A] mb-3.5">
+                    Crédito Express Médicos
+                  </h3>
+                  <p class="type-body text-sm sm:text-base text-[#1B274A]/80 mb-5">
+                    Financiamiento en moneda nacional sin garantías reales para médicos persona física con actividad empresarial: equipa, remodela o impulsa tu consultorio.
+                  </p>
+                  <ul class="space-y-2.5 text-sm text-[#1B274A]/85">
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>De <strong class="text-[#1B274A] font-semibold tabular-nums">$50,000 a $500,000 M.N.</strong> (hasta 50% de ingresos anuales declarados).</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>Plazo de <strong class="text-[#1B274A] font-semibold tabular-nums">48 meses</strong> y tasa fija anual de <strong class="text-[#1B274A] font-semibold tabular-nums">30.20%</strong> (incluye IVA).</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>Pago mensual de <strong class="text-[#1B274A] font-semibold tabular-nums">$36.34</strong> por cada $1,000 y domiciliación en cuenta Inbursa.</span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mt-6 pt-5 border-t border-[#1B274A]/10 flex flex-wrap items-center justify-between gap-3">
+                  <span class="text-xs text-[#1B274A]/65 tabular-nums">CAT prom. 31.0% s/IVA</span>
+                  <button type="button" data-flip-open aria-expanded="false" class="tactile inline-flex items-center gap-2 rounded-full bg-[#1B274A]/[0.07] hover:bg-[#1B274A]/[0.13] px-4 py-2 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                    <span>Ver requisitos y docs</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                  </button>
+                </div>
               </div>
-              <h2 class="type-subhead text-xl sm:text-2xl font-bold text-[#1B274A] mb-3.5">
-                Tarjeta de Crédito Enlace Médico
-              </h2>
-              <p class="type-body text-sm sm:text-base text-[#1B274A]/80 mb-6">
-                Una tarjeta pensada para acompañar el ritmo de tu vida profesional y personal, con beneficios enfocados en viajes, congresos, compras diarias y respaldo médico.
-              </p>
-              <ul class="space-y-3 text-sm text-[#1B274A]/85">
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
-                  <span>Programa de beneficios diseñado específicamente para médicos, odontólogos y veterinarios.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
-                  <span>Herramienta práctica para separar gastos profesionales, congresos y compras de equipo.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
-                  <span>Trámite guiado y explicación puntual de comisiones, beneficios y requisitos.</span>
-                </li>
-              </ul>
+
+              <!-- Reverso completo -->
+              <div class="flip-face flip-face-back bento-card bento-glow ring-1 ring-inset ring-[#1B274A]/[0.06] rounded-[28px] p-7 sm:p-8 flex flex-col justify-between" aria-hidden="true">
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-[#1B274A]/10">
+                    <div>
+                      <p class="type-eyebrow text-[11px] font-semibold uppercase text-[#1B274A]/60">Persona física con actividad empresarial</p>
+                      <h3 class="type-subhead text-lg sm:text-xl font-bold text-[#1B274A] mt-0.5">Crédito Express Médicos</h3>
+                    </div>
+                    <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-[#1B274A]/[0.07] hover:bg-[#1B274A]/[0.14] px-4 py-2 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                      <span aria-hidden="true">←</span> Volver al frente
+                    </button>
+                  </div>
+
+                  <div class="grid grid-cols-2 gap-3 mb-4">
+                    <div class="rounded-2xl bg-[#F4F6FA] border border-[#1B274A]/10 p-3.5">
+                      <p class="text-[11px] uppercase tracking-wider text-[#1B274A]/65 font-semibold">Monto y plazo</p>
+                      <p class="tabular-nums text-sm font-bold text-[#1B274A] mt-1">$50,000 a $500,000 M.N.</p>
+                      <p class="text-xs text-[#1B274A]/70 mt-0.5">Hasta 50% ingresos · 48 meses</p>
+                    </div>
+                    <div class="rounded-2xl bg-[#F4F6FA] border border-[#1B274A]/10 p-3.5">
+                      <p class="text-[11px] uppercase tracking-wider text-[#1B274A]/65 font-semibold">Tasa y pago</p>
+                      <p class="tabular-nums text-sm font-bold text-[#1B274A] mt-1">30.20% fija anual c/IVA</p>
+                      <p class="text-xs text-[#1B274A]/70 mt-0.5">$36.34 / $1,000 · CAT 31.0% s/IVA</p>
+                    </div>
+                  </div>
+
+                  <div class="space-y-4 text-[13px] text-[#1B274A]/85 leading-relaxed">
+                    <div>
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#1B274A] mb-1.5">Condiciones y comisiones</h4>
+                      <ul class="space-y-1.5">
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Financiamiento hasta el <strong class="text-[#1B274A] font-semibold tabular-nums">50%</strong> de ingresos anuales declarados (rango de <span class="tabular-nums">$50,000</span> a <span class="tabular-nums">$500,000 M.N.</span>) a plazo de <span class="tabular-nums">48</span> meses.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Tasa de interés fija anual de <strong class="text-[#1B274A] font-semibold tabular-nums">30.20%</strong> (incluye IVA), pago mensual de <strong class="text-[#1B274A] font-semibold tabular-nums">$36.34</strong> por cada $1,000 (persona física con actividad empresarial) y <strong class="text-[#1B274A] font-semibold tabular-nums">CAT promedio de 31.0% sin IVA</strong>.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span>Comisión por contratación de <strong class="text-[#1B274A] font-semibold tabular-nums">1.5% más IVA</strong> posterior al depósito; disposición y domiciliación a cuenta de Banco Inbursa a nombre del titular.</span></li>
+                      </ul>
+                    </div>
+
+                    <div>
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#1B274A] mb-1.5">Requisitos</h4>
+                      <p>Cédula profesional con mínimo <span class="tabular-nums">3</span> años, edad de <span class="tabular-nums">30</span> a <span class="tabular-nums">65</span> años, buen historial crediticio y capacidad de pago.</p>
+                    </div>
+
+                    <div class="rounded-2xl bg-[#F4F6FA] border border-[#1B274A]/10 p-4">
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#1B274A] mb-2">Documentación completa</h4>
+                      <ul class="space-y-1.5">
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Cédula profesional.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Identificación oficial vigente con leyenda de variación de firma.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Comprobante de domicilio fiscal no mayor a 3 meses.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Constancia de situación fiscal no mayor a 3 meses.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Últimas 2 declaraciones anuales con acuse, sello digital y cadena original (sin leyenda «Sin validez oficial»).</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span>Últimos 3 estados de cuenta bancarios.</span></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-[#1B274A]/10 flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-xs text-[#1B274A]/65">CAT informativo y de comparación. Sujeto a aprobación.</span>
+                  <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-[#1B274A]/[0.07] hover:bg-[#1B274A]/[0.14] px-4 py-2 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                    <span aria-hidden="true">←</span> Volver al frente
+                  </button>
+                </div>
+              </div>
+            </div>
             </div>
           </article>
 
-          <!-- Tarjeta 4 (Tono Arena 7 columnas) -->
-          <article class="reveal bento-card-tint bento-glow lg:col-span-7 rounded-[28px] p-8 sm:p-10 flex flex-col justify-between" style="--delay: 110ms;">
-            <div>
-              <div class="flex items-center justify-between gap-4 mb-7">
-                <span class="w-12 h-12 rounded-2xl bg-[#1B274A] text-[#97B6E3] flex items-center justify-center shrink-0">
-                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
-                </span>
-                <span class="rounded-full bg-white/85 border border-[#CAC4C2]/60 text-[#1B274A] px-3.5 py-1 text-xs font-semibold">Protección de Salud</span>
+          <!-- Tarjeta 4 (Destacada Oscura 7 columnas): Cuenta Inbursa CT Max -->
+          <article class="reveal flip-card lg:col-span-7" data-flipped="false" style="--delay: 95ms;">
+            <div class="flip-lift">
+            <div class="flip-inner">
+              <!-- Frente compacto -->
+              <div class="flip-face flip-face-front bento-card-dark bento-glow ring-1 ring-inset ring-white/15 rounded-[28px] p-8 sm:p-9 text-white flex flex-col justify-between lg:min-h-[420px]">
+                <div>
+                  <div class="flex items-center justify-between gap-4 mb-6">
+                    <span class="w-12 h-12 rounded-2xl bg-white/[0.1] border border-[#97B6E3]/30 text-[#97B6E3] flex items-center justify-center shrink-0">
+                      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M4 10h16M5 6l7-3 7 3M6 10v8m4-8v8m4-8v8m4-8v8"/></svg>
+                    </span>
+                    <span class="rounded-full bg-[#97B6E3]/20 border border-[#97B6E3]/35 text-[#97B6E3] px-3.5 py-1 text-xs font-semibold">Persona Física · Liquidez</span>
+                  </div>
+                  <h3 class="type-subhead text-2xl sm:text-[26px] font-bold text-white mb-3.5">
+                    Cuenta Inbursa CT Max
+                  </h3>
+                  <p class="type-body text-sm sm:text-base text-[#D2D6D9] mb-5">
+                    Cuenta de inversión y operación enfocada en persona física que combina disponibilidad inmediata de tu dinero con rendimientos ligados a CETES y servicios bancarios sin costo.
+                  </p>
+                  <ul class="space-y-2.5 text-sm text-[#D2D6D9]/95">
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>Liquidez inmediata, sin saldos mínimos y rendimiento de hasta <strong class="text-white font-semibold tabular-nums">100% de CETES</strong> ($1 a $5,000,000) y <strong class="text-white font-semibold tabular-nums">90%</strong> excedente.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>Renta mensual de <strong class="text-white font-semibold tabular-nums">$319 M.N.</strong>, chequera incluida, débito Visa Internacional y SPEI/TEF sin costo.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>Protegida por el <strong class="text-white font-semibold">IPAB</strong> hasta <span class="tabular-nums">400,000 UDIS</span>. ¿Requieres cuenta para persona moral? Consúltanos directamente.</span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mt-6 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+                  <span class="text-xs text-[#97B6E3]/90">Folleto septiembre 2026</span>
+                  <button type="button" data-flip-open aria-expanded="false" class="tactile inline-flex items-center gap-2 rounded-full bg-white/[0.12] hover:bg-white/[0.22] border border-[#97B6E3]/35 px-4 py-2 text-xs font-semibold text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#97B6E3]">
+                    <span>Ver comisiones y requisitos</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                  </button>
+                </div>
               </div>
-              <h2 class="type-subhead text-2xl sm:text-[26px] font-bold text-[#1B274A] mb-4">
-                Inburmedic (Gastos Médicos Mayores)
-              </h2>
-              <p class="type-body text-sm sm:text-base text-[#1B274A]/80 mb-6">
-                Tú mejor que nadie conoces el costo real de una hospitalización o especialidad médica. Protege tu salud y la de tu familia con una póliza sólida y acompañamiento 24/7.
-              </p>
-              <ul class="space-y-3 text-sm text-[#1B274A]/85">
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#1B274A] shrink-0"></span>
-                  <span>Amplia red hospitalaria y opciones adaptables de deducible y coaseguro.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#1B274A] shrink-0"></span>
-                  <span>Asesoría transparente sobre tiempos de espera, exclusiones y cobertura real.</span>
-                </li>
-                <li class="flex items-start gap-3">
-                  <span class="mt-1.5 w-2 h-2 rounded-full bg-[#1B274A] shrink-0"></span>
-                  <span>Respaldo directo de nuestro equipo para ingresos programados, reembolsos y urgencias 24/7.</span>
-                </li>
-              </ul>
+
+              <!-- Reverso completo -->
+              <div class="flip-face flip-face-back bento-card-dark bento-glow ring-1 ring-inset ring-white/15 rounded-[28px] p-7 sm:p-9 text-white flex flex-col justify-between" aria-hidden="true">
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-white/15">
+                    <div>
+                      <p class="type-eyebrow text-[11px] font-semibold uppercase text-[#97B6E3]">Folleto septiembre 2026 · Persona física</p>
+                      <h3 class="type-subhead text-lg sm:text-xl font-bold text-white mt-0.5">Cuenta Inbursa CT Max</h3>
+                    </div>
+                    <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white/[0.14] hover:bg-white/[0.24] border border-[#97B6E3]/40 px-4 py-2 text-xs font-semibold text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#97B6E3]">
+                      <span aria-hidden="true">←</span> Volver al frente
+                    </button>
+                  </div>
+
+                  <div class="grid sm:grid-cols-3 gap-3 mb-5">
+                    <div class="rounded-2xl bg-white/[0.07] border border-white/12 p-3.5">
+                      <p class="text-[11px] uppercase tracking-wider text-[#97B6E3] font-semibold">Rendimiento</p>
+                      <p class="tabular-nums text-sm font-bold text-white mt-1">Hasta 100% CETES</p>
+                      <p class="text-xs text-[#D2D6D9]/80 mt-0.5">$1 a $5,000,000 · 90% excedente</p>
+                    </div>
+                    <div class="rounded-2xl bg-white/[0.07] border border-white/12 p-3.5">
+                      <p class="text-[11px] uppercase tracking-wider text-[#97B6E3] font-semibold">Renta mensual</p>
+                      <p class="tabular-nums text-sm font-bold text-white mt-1">$319.00 M.N.</p>
+                      <p class="text-xs text-[#D2D6D9]/80 mt-0.5">Sin saldos mínimos</p>
+                    </div>
+                    <div class="rounded-2xl bg-white/[0.07] border border-white/12 p-3.5">
+                      <p class="text-[11px] uppercase tracking-wider text-[#97B6E3] font-semibold">Protección IPAB</p>
+                      <p class="tabular-nums text-sm font-bold text-white mt-1">Hasta 400,000 UDIS</p>
+                      <p class="text-xs text-[#D2D6D9]/80 mt-0.5">Por cliente e institución</p>
+                    </div>
+                  </div>
+
+                  <div class="space-y-4 text-[13px] text-[#D2D6D9]/95 leading-relaxed">
+                    <div>
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#97B6E3] mb-1.5">Beneficios y servicios sin costo</h4>
+                      <p>Disponibilidad inmediata, sin saldos mínimos, chequera incluida, Tarjeta de Débito Visa Internacional, emisión ilimitada de cheques, transferencias interbancarias SPEI y TEF, pago de servicios, cheque certificado y de caja, retiros en cajeros Inbursa, Alertas Inbursa, Programa de Protección contra Fraudes y acceso a App Inbursa Móvil e Inbursa en Línea.</p>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-3.5">
+                      <div class="rounded-2xl bg-white/[0.07] border border-white/12 p-4">
+                        <h4 class="text-xs font-semibold uppercase tracking-wider text-[#97B6E3] mb-1.5">Comisiones principales</h4>
+                        <ul class="space-y-1">
+                          <li>Administración – renta: <strong class="text-white tabular-nums">$319.00</strong> mensual</li>
+                          <li>Reposición o tarjeta adicional: <span class="tabular-nums">$40.60</span></li>
+                          <li>Depósito en efectivo OXXO: <span class="tabular-nums">$17.00</span></li>
+                          <li>Estado de cuenta adicional (ventanilla): <span class="tabular-nums">$15.00</span></li>
+                          <li>Cheque devuelto / intento sobregiro: <span class="tabular-nums">$928.00</span></li>
+                          <li>Envío SWIFT: desde <span class="tabular-nums">$15.00 USD</span></li>
+                        </ul>
+                      </div>
+                      <div class="rounded-2xl bg-white/[0.07] border border-white/12 p-4">
+                        <h4 class="text-xs font-semibold uppercase tracking-wider text-[#97B6E3] mb-1.5">Requisitos principales</h4>
+                        <ul class="space-y-1.5">
+                          <li>Depósito inicial recomendado: <strong class="text-white tabular-nums">$100,000 M.N.</strong></li>
+                          <li>CURP e identificación oficial vigente (INE; o pasaporte con licencia o credencial IMSS).</li>
+                          <li>Comprobante de domicilio no mayor a 3 meses (telefonía fija o móvil en plan tarifario a nombre del solicitante).</li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    <div class="rounded-2xl bg-white/[0.08] border border-[#97B6E3]/25 p-4">
+                      <p><strong class="text-white font-semibold">Alternativa para persona moral:</strong> si tu clínica o sociedad opera como persona moral, consúltanos directamente para presentarte la cuenta bancaria adecuada a tu régimen.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-2">
+                  <span class="text-xs text-[#D2D6D9]/75">Rendimiento sobre saldo promedio mensual en tasa variable anual antes de impuestos.</span>
+                  <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white/[0.12] hover:bg-white/[0.22] px-4 py-2 text-xs font-semibold text-[#97B6E3] hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#97B6E3]">
+                    <span aria-hidden="true">←</span> Volver al frente
+                  </button>
+                </div>
+              </div>
+            </div>
+            </div>
+          </article>
+
+          <!-- Tarjeta 5 (Blanca 7 columnas): Tarjeta de Crédito Enlace Médico -->
+          <article class="reveal flip-card lg:col-span-7" data-flipped="false" style="--delay: 40ms;">
+            <div class="flip-lift">
+            <div class="flip-inner">
+              <!-- Frente compacto -->
+              <div class="flip-face flip-face-front bento-card bento-glow ring-1 ring-inset ring-[#1B274A]/[0.06] rounded-[28px] p-8 sm:p-9 flex flex-col justify-between lg:min-h-[420px]">
+                <div>
+                  <div class="flex items-center justify-between gap-4 mb-6">
+                    <span class="w-12 h-12 rounded-2xl bg-[#1B274A] text-[#97B6E3] flex items-center justify-center shrink-0 shadow-sm">
+                      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </span>
+                    <span class="rounded-full bg-[#97B6E3]/25 text-[#1B274A] px-3.5 py-1 text-xs font-semibold">Beneficios Gremiales</span>
+                  </div>
+                  <h3 class="type-subhead text-2xl sm:text-[26px] font-bold text-[#1B274A] mb-3.5">
+                    Tarjeta de Crédito Enlace Médico
+                  </h3>
+                  <p class="type-body text-sm sm:text-base text-[#1B274A]/80 mb-5">
+                    Tarjeta internacional Visa diseñada para el gremio médico, con Seguro de Responsabilidad Civil Médica, recompensas en viajes y descuentos en miles de comercios.
+                  </p>
+                  <ul class="space-y-2.5 text-sm text-[#1B274A]/85">
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>Anualidad titular de <strong class="text-[#1B274A] font-semibold tabular-nums">$540 sin IVA</strong> (tarjeta adicional sin costo) y <strong class="text-[#1B274A] font-semibold tabular-nums">CAT promedio 72.9% sin IVA</strong>.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>Seguro de RC Médica de <strong class="text-[#1B274A] font-semibold tabular-nums">$200,000</strong> con gastos de defensa hasta <strong class="text-[#1B274A] font-semibold tabular-nums">$100,000</strong>.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#97B6E3] shrink-0"></span>
+                      <span>Programa Recompensas Inbursa (1 punto por dólar facturado), Club de Descuentos y Sanborns.</span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mt-6 pt-5 border-t border-[#1B274A]/10 flex flex-wrap items-center justify-between gap-3">
+                  <span class="text-xs text-[#1B274A]/65">Vigencia oferta: 30 dic 2026</span>
+                  <button type="button" data-flip-open aria-expanded="false" class="tactile inline-flex items-center gap-2 rounded-full bg-[#1B274A]/[0.07] hover:bg-[#1B274A]/[0.13] px-4 py-2 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                    <span>Ver CAT, beneficios y avisos</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Reverso completo -->
+              <div class="flip-face flip-face-back bento-card bento-glow ring-1 ring-inset ring-[#1B274A]/[0.06] rounded-[28px] p-7 sm:p-9 flex flex-col justify-between" aria-hidden="true">
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-[#1B274A]/10">
+                    <div>
+                      <p class="type-eyebrow text-[11px] font-semibold uppercase text-[#1B274A]/60">Folleto septiembre 2026 · Crédito revolvente Visa</p>
+                      <h3 class="type-subhead text-lg sm:text-xl font-bold text-[#1B274A] mt-0.5">Tarjeta de Crédito Enlace Médico</h3>
+                    </div>
+                    <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-[#1B274A]/[0.07] hover:bg-[#1B274A]/[0.14] px-4 py-2 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                      <span aria-hidden="true">←</span> Volver al frente
+                    </button>
+                  </div>
+
+                  <div class="grid sm:grid-cols-3 gap-3 mb-5">
+                    <div class="rounded-2xl bg-[#F4F6FA] border border-[#1B274A]/10 p-3.5">
+                      <p class="text-[11px] uppercase tracking-wider text-[#1B274A]/65 font-semibold">Anualidad titular</p>
+                      <p class="tabular-nums text-sm font-bold text-[#1B274A] mt-1">$540 sin IVA</p>
+                      <p class="text-xs text-[#1B274A]/70 mt-0.5">Adicional sin costo</p>
+                    </div>
+                    <div class="rounded-2xl bg-[#F4F6FA] border border-[#1B274A]/10 p-3.5">
+                      <p class="text-[11px] uppercase tracking-wider text-[#1B274A]/65 font-semibold">CAT promedio</p>
+                      <p class="tabular-nums text-sm font-bold text-[#1B274A] mt-1">72.9% sin IVA</p>
+                      <p class="text-xs text-[#1B274A]/70 mt-0.5">Tasa prom. 55.59%</p>
+                    </div>
+                    <div class="rounded-2xl bg-[#F4F6FA] border border-[#1B274A]/10 p-3.5">
+                      <p class="text-[11px] uppercase tracking-wider text-[#1B274A]/65 font-semibold">RC Médica</p>
+                      <p class="tabular-nums text-sm font-bold text-[#1B274A] mt-1">$200,000</p>
+                      <p class="text-xs text-[#1B274A]/70 mt-0.5">Defensa hasta $100,000</p>
+                    </div>
+                  </div>
+
+                  <div class="space-y-4 text-[13px] text-[#1B274A]/85 leading-relaxed">
+                    <div>
+                      <h4 class="text-xs font-semibold uppercase tracking-wider text-[#1B274A] mb-1.5">Protecciones y recompensas</h4>
+                      <ul class="space-y-2">
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span><strong class="text-[#1B274A] font-semibold">Seguro de RC Médica ($200,000):</strong> asistencia legal, prima por fianza, gastos de defensa hasta <span class="tabular-nums">$100,000</span> y RC arrendataria (se solicita en el Centro de Atención Telefónica Inbursa), más liberación de saldos por fallecimiento, robo/extravío y protecciones Visa (precio, compra y garantía extendida).</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span><strong class="text-[#1B274A] font-semibold">Recompensas y beneficios:</strong> 1 Punto Inbursa por dólar facturado (liquidando el 100% en fecha límite), canjeable por efectivo, Aeroméxico Rewards, aerolíneas y hoteles participantes (doble de puntos al transferir a hoteles del 1 de enero al 31 de diciembre de 2026); Club de Descuentos (10% a 60%), Sanborns, Meses sin Intereses y Alertas Inbursa sin costo.</span></li>
+                        <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#97B6E3] shrink-0"></span><span><strong class="text-[#1B274A] font-semibold">Requisitos:</strong> cédula profesional (sin importar fecha de emisión), identificación oficial vigente, antigüedad laboral mínima de 1 año y comprobante de domicilio no mayor a 3 meses.</span></li>
+                      </ul>
+                    </div>
+
+                    <div class="rounded-2xl bg-[#F4F6FA] border border-[#1B274A]/10 p-4 space-y-1.5 text-xs text-[#1B274A]/75 leading-relaxed">
+                      <p><strong class="text-[#1B274A] font-semibold">Vigencia y cálculo:</strong> CAT promedio 72.9% sin IVA, tasa de interés promedio ponderada por saldo 55.59%, comisión por administración del titular $540 sin IVA (3 cobros mensuales sin intereses más IVA a partir de la activación). Calculado al <strong class="text-[#1B274A]">30 de junio de 2026</strong>; vigencia de la oferta al <strong class="text-[#1B274A]">30 de diciembre de 2026</strong>.</p>
+                      <p><strong class="text-[#1B274A] font-semibold">Advertencias:</strong> Incumplir tus obligaciones te puede generar comisiones e intereses moratorios. Contratar créditos que excedan tu capacidad de pago afecta tu historial crediticio. Realizar sólo el pago mínimo aumenta el tiempo de pago y el costo de la deuda.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-[#1B274A]/10 flex items-center justify-end">
+                  <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-[#1B274A]/[0.07] hover:bg-[#1B274A]/[0.14] px-4 py-2 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                    <span aria-hidden="true">←</span> Volver al frente
+                  </button>
+                </div>
+              </div>
+            </div>
+            </div>
+          </article>
+
+          <!-- Tarjeta 6 (Tono Arena 5 columnas): Inburmedic -->
+          <article class="reveal flip-card lg:col-span-5" data-flipped="false" style="--delay: 110ms;">
+            <div class="flip-lift">
+            <div class="flip-inner">
+              <!-- Frente compacto -->
+              <div class="flip-face flip-face-front bento-card-tint bento-glow ring-1 ring-inset ring-white/70 rounded-[28px] p-8 sm:p-9 flex flex-col justify-between lg:min-h-[420px]">
+                <div>
+                  <div class="flex items-center justify-between gap-4 mb-6">
+                    <span class="w-12 h-12 rounded-2xl bg-[#1B274A] text-[#97B6E3] flex items-center justify-center shrink-0 shadow-sm">
+                      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                    </span>
+                    <span class="rounded-full bg-white/90 border border-[#CAC4C2]/65 text-[#1B274A] px-3.5 py-1 text-xs font-semibold">Protección de Salud</span>
+                  </div>
+                  <h3 class="type-subhead text-xl sm:text-2xl font-bold text-[#1B274A] mb-3.5">
+                    Inburmedic (Gastos Médicos Mayores)
+                  </h3>
+                  <p class="type-body text-sm sm:text-base text-[#1B274A]/80 mb-5">
+                    Complemento de salud para protegerte a ti y a tu familia frente a hospitalizaciones o especialidades médicas con respaldo directo 24/7.
+                  </p>
+                  <ul class="space-y-2.5 text-sm text-[#1B274A]/85">
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#1B274A] shrink-0"></span>
+                      <span>Amplia red hospitalaria y opciones adaptables de deducible y coaseguro.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#1B274A] shrink-0"></span>
+                      <span>Asesoría clara sobre tiempos de espera, exclusiones y cobertura real.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                      <span class="mt-1.5 w-2 h-2 rounded-full bg-[#1B274A] shrink-0"></span>
+                      <span>Acompañamiento directo en ingresos programados, reembolsos y urgencias 24/7.</span>
+                    </li>
+                  </ul>
+                </div>
+                <div class="mt-6 pt-5 border-t border-[#1B274A]/10 flex flex-wrap items-center justify-between gap-3">
+                  <span class="text-xs text-[#1B274A]/70">Respaldo familiar 24/7</span>
+                  <button type="button" data-flip-open aria-expanded="false" class="tactile inline-flex items-center gap-2 rounded-full bg-white/90 hover:bg-white border border-[#CAC4C2]/75 px-4 py-2 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                    <span>Ver alcances</span>
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Reverso completo -->
+              <div class="flip-face flip-face-back bento-card-tint bento-glow ring-1 ring-inset ring-white/70 rounded-[28px] p-7 sm:p-8 flex flex-col justify-between" aria-hidden="true">
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-5 border-b border-[#1B274A]/10">
+                    <div>
+                      <p class="type-eyebrow text-[11px] font-semibold uppercase text-[#1B274A]/65">Complemento de salud</p>
+                      <h3 class="type-subhead text-lg sm:text-xl font-bold text-[#1B274A] mt-0.5">Inburmedic</h3>
+                    </div>
+                    <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white/90 hover:bg-white border border-[#CAC4C2]/75 px-4 py-2 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                      <span aria-hidden="true">←</span> Volver al frente
+                    </button>
+                  </div>
+
+                  <p class="text-[13px] text-[#1B274A]/85 leading-relaxed mb-4">
+                    Tú mejor que nadie conoces el costo real de una hospitalización o especialidad médica. Inburmedic complementa tus soluciones financieras protegiendo tu patrimonio familiar ante eventos médicos mayores.
+                  </p>
+
+                  <ul class="space-y-3 text-[13px] text-[#1B274A]/85 leading-relaxed">
+                    <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span><strong class="text-[#1B274A] font-semibold">Red y configuración:</strong> amplia red hospitalaria y esquemas adaptables de deducible, coaseguro y nivel hospitalario según tu etapa y presupuesto.</span></li>
+                    <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span><strong class="text-[#1B274A] font-semibold">Claridad desde el inicio:</strong> revisamos contigo tiempos de espera, preexistencias, exclusiones y tabuladores antes de contratar.</span></li>
+                    <li class="flex items-start gap-2.5"><span class="mt-2 w-1.5 h-1.5 rounded-full bg-[#1B274A] shrink-0"></span><span><strong class="text-[#1B274A] font-semibold">Acompañamiento directo 24/7:</strong> gestión cercana para cirugías o ingresos programados, cartas pase, reembolsos y atención en urgencias.</span></li>
+                  </ul>
+                </div>
+
+                <div class="mt-6 pt-4 border-t border-[#1B274A]/10 flex items-center justify-end">
+                  <button type="button" data-flip-close tabindex="-1" class="tactile inline-flex items-center gap-1.5 rounded-full bg-white/90 hover:bg-white border border-[#CAC4C2]/75 px-4 py-2 text-xs font-semibold text-[#1B274A] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1B274A]">
+                    <span aria-hidden="true">←</span> Volver al frente
+                  </button>
+                </div>
+              </div>
+            </div>
             </div>
           </article>
 
@@ -460,5 +1111,148 @@
   </a>
 
   <script src="./assets/apple-ui.js" defer></script>
+  <script>
+    (function () {
+      const cards = Array.from(document.querySelectorAll('.flip-card'));
+      if (!cards.length) return;
+
+      const syncCardHeight = function (card) {
+        const inner = card.querySelector('.flip-inner');
+        const front = card.querySelector('.flip-face-front');
+        const back = card.querySelector('.flip-face-back');
+        if (!inner || !front || !back) return;
+        if (card.dataset.flipped === 'true') {
+          inner.style.height = Math.max(front.scrollHeight, back.scrollHeight) + 'px';
+        }
+      };
+
+      const setFlipped = function (card, open, moveFocus) {
+        const inner = card.querySelector('.flip-inner');
+        const front = card.querySelector('.flip-face-front');
+        const back = card.querySelector('.flip-face-back');
+        const openBtn = card.querySelector('[data-flip-open]');
+        const closeBtns = card.querySelectorAll('[data-flip-close]');
+        if (!inner || !front || !back) return;
+
+        const startHeight = inner.getBoundingClientRect().height;
+        inner.style.height = startHeight + 'px';
+
+        card.dataset.flipped = String(open);
+        front.setAttribute('aria-hidden', String(open));
+        back.setAttribute('aria-hidden', String(!open));
+        if (openBtn) {
+          openBtn.setAttribute('aria-expanded', String(open));
+          openBtn.tabIndex = open ? -1 : 0;
+        }
+        closeBtns.forEach(function (btn) { btn.tabIndex = open ? 0 : -1; });
+
+        const targetHeight = open ? Math.max(front.scrollHeight, back.scrollHeight) : front.scrollHeight;
+        void inner.offsetHeight;
+        inner.style.height = targetHeight + 'px';
+
+        if (!open && Math.abs(targetHeight - startHeight) < 2) {
+          inner.style.height = '';
+        }
+
+        if (moveFocus) {
+          const targetBtn = open ? closeBtns[0] : openBtn;
+          if (targetBtn) targetBtn.focus({ preventScroll: true });
+        }
+      };
+
+      const canTrackPointer = window.matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches;
+
+      cards.forEach(function (card) {
+        const inner = card.querySelector('.flip-inner');
+        const front = card.querySelector('.flip-face-front');
+        const back = card.querySelector('.flip-face-back');
+
+        if (front) {
+          front.addEventListener('click', function (e) {
+            if (e.target.closest('a')) return;
+            setFlipped(card, true, Boolean(e.target.closest('button')));
+          });
+        }
+
+        if (back) {
+          back.addEventListener('click', function (e) {
+            if (e.target.closest('a')) return;
+            const selection = window.getSelection ? window.getSelection().toString() : '';
+            if (selection && !e.target.closest('[data-flip-close]')) return;
+            setFlipped(card, false, Boolean(e.target.closest('button')));
+          });
+        }
+
+        if (canTrackPointer) {
+          let glowRaf = 0;
+          let lastX = 0;
+          let lastY = 0;
+
+          const updateGlow = function () {
+            glowRaf = 0;
+            const rect = card.getBoundingClientRect();
+            const x = (lastX - rect.left) + 'px';
+            const y = (lastY - rect.top) + 'px';
+            card.style.setProperty('--mx', x);
+            card.style.setProperty('--my', y);
+            if (front) {
+              front.style.setProperty('--mx', x);
+              front.style.setProperty('--my', y);
+            }
+            if (back) {
+              back.style.setProperty('--mx', x);
+              back.style.setProperty('--my', y);
+            }
+          };
+
+          const onPointerMove = function (e) {
+            lastX = e.clientX;
+            lastY = e.clientY;
+            if (!glowRaf) glowRaf = requestAnimationFrame(updateGlow);
+          };
+
+          const onPointerLeave = function () {
+            if (glowRaf) {
+              cancelAnimationFrame(glowRaf);
+              glowRaf = 0;
+            }
+            [card, front, back].forEach(function (el) {
+              if (!el) return;
+              el.style.removeProperty('--mx');
+              el.style.removeProperty('--my');
+            });
+          };
+
+          card.addEventListener('pointermove', onPointerMove, { passive: true });
+          card.addEventListener('mousemove', onPointerMove, { passive: true });
+          card.addEventListener('pointerleave', onPointerLeave, { passive: true });
+          card.addEventListener('mouseleave', onPointerLeave, { passive: true });
+        }
+
+        if (inner) {
+          inner.addEventListener('transitionend', function (e) {
+            if (e.target === inner && e.propertyName === 'height' && card.dataset.flipped !== 'true') {
+              inner.style.height = '';
+            }
+          });
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key !== 'Escape') return;
+        cards.forEach(function (card) {
+          if (card.dataset.flipped === 'true') setFlipped(card, false, false);
+        });
+      });
+
+      let resizeRaf = 0;
+      window.addEventListener('resize', function () {
+        cancelAnimationFrame(resizeRaf);
+        resizeRaf = requestAnimationFrame(function () {
+          cards.forEach(syncCardHeight);
+        });
+      }, { passive: true });
+    })();
+  </script>
 </body>
 </html>
