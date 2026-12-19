@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es-MX" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FIDES v1.5.0 — Gestor de Pólizas 100% Offline para Windows | chairezasesores.com</title>
+  <meta name="description" content="Descarga FIDES v1.5.0 para Windows (64 bits), gestor de pólizas 100% offline para agentes de seguros. Incluye 15 días de prueba gratuita y licencia permanente por equipo." />
+  <link rel="icon" href="./favicon.ico" sizes="any" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Montserrat', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            fides: {
+              navy: '#071B38',
+              dark: '#041226',
+              light: '#0E2B57',
+              cyan: '#18A4DC',
+              silver: '#D0DAE3',
+              white: '#FFFFFF',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="./assets/apple-ui.css" />
+  <style>
+    :root {
+      --brand-bg: #071B38;
+      --brand-bg-rgb: 7, 27, 56;
+      --brand-dark: #041226;
+      --brand-light: #0E2B57;
+      --brand-accent: #18A4DC;
+      --brand-accent-rgb: 24, 164, 220;
+    }
+
+    body {
+      font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+      color: #071B38;
+      background-color: #FFFFFF;
+    }
+
+    .cta-fides {
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.35),
+        0 14px 32px -12px rgba(24, 164, 220, 0.6);
+    }
+
+    .cta-fides:hover {
+      box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.45),
+        0 20px 38px -12px rgba(24, 164, 220, 0.72);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#18A4DC]/25 selection:text-[#071B38]">
+
+  <!-- Barra de Navegación -->
+  <header id="site-header" class="glass-header sticky top-0 z-40 text-white">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between min-h-[78px] py-2 gap-4">
+        <a href="fides.html" class="tactile flex items-center gap-3 shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#18A4DC] rounded-xl">
+          <div class="w-10 h-10 rounded-xl bg-[#18A4DC]/15 border border-[#18A4DC]/40 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5 text-[#18A4DC]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v5c0 4.8-3 8.9-7 10-4-1.1-7-5.2-7-10V6l7-3z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.5 12.2l1.8 1.8 3.6-3.8" />
+            </svg>
+          </div>
+          <div class="flex flex-col leading-tight">
+            <span class="text-base font-extrabold tracking-[0.14em] text-white">FIDES</span>
+            <span class="text-[11px] font-medium text-[#D0DAE3]"><span data-fides-version>v1.5.0</span> · Windows</span>
+          </div>
+        </a>
+
+        <!-- Navegación Escritorio -->
+        <nav class="hidden lg:flex items-center gap-1" aria-label="Navegación principal">
+          <a href="index.html" class="tactile px-3.5 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/[0.08]">Inicio</a>
+          <a href="medicos.html" class="tactile px-3.5 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/[0.08]">Médicos</a>
+          <a href="restaurantes.html" class="tactile px-3.5 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/[0.08]">Restaurantes</a>
+          <a href="empresas.html" class="tactile px-3.5 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/[0.08]">Empresas</a>
+          <a href="familia.html" class="tactile px-3.5 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/[0.08]">Familia</a>
+          <a href="inversiones.html" class="tactile px-3.5 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/[0.08]">Inversiones</a>
+          <a href="fides.html" aria-current="page" class="tactile px-3.5 py-2 rounded-full text-sm font-semibold text-[#18A4DC] bg-white/[0.09] ring-1 ring-[#18A4DC]/40">FIDES</a>
+          <a
+            href="#licencia-soporte"
+            class="tactile ml-3 inline-flex items-center gap-2 rounded-full border border-[#18A4DC]/50 bg-[#18A4DC]/15 hover:bg-[#18A4DC] hover:text-[#071B38] px-4 py-2 text-sm font-semibold text-white"
+          >
+            Licencia y soporte
+          </a>
+        </nav>
+
+        <!-- Botón Hamburguesa Móvil -->
+        <button
+          id="menu-toggle"
+          type="button"
+          class="tactile lg:hidden inline-flex items-center justify-center p-2.5 rounded-full text-white hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#18A4DC]"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+          aria-label="Abrir menú de navegación"
+        >
+          <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú Móvil -->
+    <div id="mobile-menu" data-open="false" aria-hidden="true" class="mobile-drawer lg:hidden bg-[#041226]/95 border-t border-white/10">
+      <div class="mobile-drawer-inner">
+        <div class="px-5 pt-4 pb-6 space-y-1">
+          <a href="index.html" class="tactile block px-3.5 py-2.5 rounded-xl text-base font-medium text-white hover:bg-white/[0.06]">Inicio</a>
+          <a href="medicos.html" class="tactile block px-3.5 py-2.5 rounded-xl text-base font-medium text-white hover:bg-white/[0.06]">Médicos</a>
+          <a href="restaurantes.html" class="tactile block px-3.5 py-2.5 rounded-xl text-base font-medium text-white hover:bg-white/[0.06]">Restaurantes</a>
+          <a href="empresas.html" class="tactile block px-3.5 py-2.5 rounded-xl text-base font-medium text-white hover:bg-white/[0.06]">Empresas</a>
+          <a href="familia.html" class="tactile block px-3.5 py-2.5 rounded-xl text-base font-medium text-white hover:bg-white/[0.06]">Familia</a>
+          <a href="inversiones.html" class="tactile block px-3.5 py-2.5 rounded-xl text-base font-medium text-white hover:bg-white/[0.06]">Inversiones</a>
+          <a href="fides.html" aria-current="page" class="tactile block px-3.5 py-2.5 rounded-xl text-base font-semibold text-[#18A4DC] bg-white/[0.08]">FIDES</a>
+          <div class="pt-4">
+            <a
+              href="https://github.com/asraroth/chairez-asesores-web/releases/latest/download/FIDES.Setup.exe"
+              class="tactile cta-fides w-full inline-flex items-center justify-center gap-2 rounded-full bg-[#18A4DC] hover:bg-[#32B4E8] px-5 py-3 text-sm font-bold text-[#071B38]"
+            >
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4-4m4 4l4-4M4 19h16"/></svg>
+              Descargar FIDES <span data-fides-version>v1.5.0</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Encabezado Principal FIDES v1.5.0 -->
+    <section class="relative bg-[#071B38] text-white overflow-hidden">
+      <div class="hero-grid-bg absolute inset-0 pointer-events-none"></div>
+      <div
+        class="absolute inset-0 pointer-events-none"
+        style="background-image: radial-gradient(ellipse 60% 52% at 86% 16%, rgba(24, 164, 220, 0.24) 0%, transparent 64%), radial-gradient(ellipse 52% 58% at 10% 94%, rgba(14, 43, 87, 0.85) 0%, transparent 64%);"
+      ></div>
+
+      <div class="relative max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 pt-14 pb-16 sm:pt-20 sm:pb-24 lg:pt-24 lg:pb-28">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div class="lg:col-span-7">
+            <span
+              class="hero-enter inline-flex items-center gap-2.5 rounded-full border border-[#18A4DC]/40 bg-white/[0.06] backdrop-blur-md px-4 py-1.5 text-xs sm:text-[13px] font-semibold text-[#18A4DC] tracking-wide mb-7"
+              style="--delay: 0ms;"
+            >
+              <span class="w-2 h-2 rounded-full bg-[#18A4DC]"></span>
+              Windows (64 bits) · 100% Offline
+            </span>
+
+            <h1
+              class="hero-enter type-display font-extrabold text-white mb-4"
+              style="--delay: 60ms;"
+            >
+              FIDES <span class="text-[#18A4DC]" data-fides-version>v1.5.0</span>
+            </h1>
+
+            <p
+              class="hero-enter text-xl sm:text-2xl font-semibold text-[#D0DAE3] leading-snug mb-5"
+              style="--delay: 110ms;"
+            >
+              Gestor de Pólizas 100% Offline para Agentes de Seguros
+            </p>
+
+            <p
+              class="hero-enter type-body text-base sm:text-lg text-[#D0DAE3]/90 max-w-2xl mb-9"
+              style="--delay: 160ms;"
+            >
+              Aplicación de escritorio para Windows de 64 bits diseñada para administrar su cartera de pólizas de forma local, directa y sin depender de conexión a internet ni servidores externos.
+            </p>
+
+            <!-- Botón Principal de Descarga Directa -->
+            <div class="hero-enter flex flex-col sm:flex-row sm:items-center gap-4" style="--delay: 210ms;">
+              <a
+                href="https://github.com/asraroth/chairez-asesores-web/releases/latest/download/FIDES.Setup.exe"
+                class="tactile cta-fides inline-flex items-center justify-center gap-3 rounded-full bg-[#18A4DC] hover:bg-[#32B4E8] px-7 py-4 text-base font-bold text-[#071B38] focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-[#071B38] focus-visible:ring-[#18A4DC]"
+              >
+                <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4-4m4 4l4-4M4 19h16" />
+                </svg>
+                Descargar FIDES <span data-fides-version>v1.5.0</span> (.exe)
+              </a>
+
+              <a
+                href="#licencia-soporte"
+                class="tactile inline-flex items-center justify-center gap-2 rounded-full border border-[#D0DAE3]/35 bg-white/[0.06] hover:bg-white/[0.12] px-6 py-4 text-sm font-semibold text-white"
+              >
+                Activación y soporte
+              </a>
+            </div>
+
+            <p class="hero-enter mt-4 text-xs sm:text-sm text-[#D0DAE3]/80" style="--delay: 250ms;">
+              Instalador directo <span class="font-semibold text-white">FIDES.Setup.exe</span> · Para Windows 64 bits · Incluye 15 días de prueba gratuita.
+            </p>
+          </div>
+
+          <!-- Tarjeta Resumen Técnico -->
+          <div class="lg:col-span-5 hero-enter" style="--delay: 180ms;">
+            <div class="glass-panel rounded-3xl p-6 sm:p-8 space-y-5">
+              <div class="flex items-center justify-between border-b border-white/10 pb-4">
+                <span class="type-eyebrow text-[11px] font-semibold uppercase text-[#18A4DC]">Ficha de descarga</span>
+                <span data-fides-version class="rounded-full bg-[#18A4DC]/15 border border-[#18A4DC]/35 px-3 py-1 text-xs font-semibold text-white tabular-nums">v1.5.0</span>
+              </div>
+
+              <dl class="space-y-4 text-sm">
+                <div class="flex items-start justify-between gap-4 border-b border-white/10 pb-3.5">
+                  <dt class="text-[#D0DAE3]">Sistema operativo</dt>
+                  <dd class="font-semibold text-white text-right">Windows (64 bits)</dd>
+                </div>
+                <div class="flex items-start justify-between gap-4 border-b border-white/10 pb-3.5">
+                  <dt class="text-[#D0DAE3]">Modalidad de trabajo</dt>
+                  <dd class="font-semibold text-white text-right">100% Offline (local)</dd>
+                </div>
+                <div class="flex items-start justify-between gap-4 border-b border-white/10 pb-3.5">
+                  <dt class="text-[#D0DAE3]">Archivo de instalación</dt>
+                  <dd class="font-semibold text-white text-right">FIDES.Setup.exe</dd>
+                </div>
+                <div class="flex items-start justify-between gap-4">
+                  <dt class="text-[#D0DAE3]">Licenciamiento</dt>
+                  <dd class="font-semibold text-white text-right">15 días de prueba gratuita<br /><span class="text-xs font-normal text-[#D0DAE3]">y licencia permanente por equipo</span></dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recuadro de Advertencia de Respaldo JSON -->
+    <section aria-labelledby="titulo-respaldo" class="bg-white py-12 sm:py-16">
+      <div class="max-w-5xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div
+          role="alert"
+          class="reveal rounded-3xl border-2 border-[#18A4DC] bg-[#071B38]/[0.03] p-6 sm:p-8 shadow-sm"
+        >
+          <div class="flex flex-col sm:flex-row items-start gap-5">
+            <div class="w-12 h-12 rounded-2xl bg-[#071B38] text-[#18A4DC] flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+              </svg>
+            </div>
+            <div class="space-y-2.5">
+              <span class="type-eyebrow inline-block text-[11px] font-bold uppercase text-[#18A4DC]">
+                Advertencia antes de actualizar
+              </span>
+              <h2 id="titulo-respaldo" class="type-subhead text-xl sm:text-2xl font-bold text-[#071B38]">
+                Si ya tiene una versión anterior instalada, exporte primero su respaldo JSON
+              </h2>
+              <p class="type-body text-sm sm:text-base text-[#071B38]/85">
+                Antes de instalar <strong class="font-semibold text-[#071B38]">FIDES <span data-fides-version>v1.5.0</span></strong> sobre una instalación previa, abra su versión actual de FIDES y <strong class="font-semibold text-[#071B38]">exporte un respaldo en formato JSON de su cartera</strong> en una ubicación segura de su equipo. Realice la actualización únicamente después de confirmar que cuenta con dicho archivo de respaldo.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Activación de Licencia y Soporte -->
+    <section id="licencia-soporte" aria-labelledby="titulo-licencia" class="bg-[#D0DAE3]/25 border-t border-[#D0DAE3]/70 py-16 sm:py-24">
+      <div class="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-12 reveal">
+          <span class="type-eyebrow inline-block text-[11px] font-bold uppercase text-[#18A4DC] mb-3">
+            Activación de Licencia y Soporte
+          </span>
+          <h2 id="titulo-licencia" class="type-heading font-extrabold text-[#071B38] mb-4">
+            15 días de prueba gratuita y licencia permanente por equipo
+          </h2>
+          <p class="type-body text-base sm:text-lg text-[#071B38]/80">
+            Al instalar FIDES dispone automáticamente de <strong class="font-semibold text-[#071B38]">15 días de prueba gratuita</strong>. Para adquirir su <strong class="font-semibold text-[#071B38]">licencia permanente por equipo</strong>, solo copie su <strong class="font-semibold text-[#071B38]">ID de Equipo</strong> desde la sección <strong class="font-semibold text-[#071B38]">&ldquo;Ayuda y Acerca de&rdquo;</strong> dentro de FIDES y envíelo por cualquiera de nuestros canales oficiales de soporte.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
+          <!-- Pasos de Activación -->
+          <div class="lg:col-span-7 reveal">
+            <div class="bento-card bento-glow rounded-3xl p-7 sm:p-9 h-full border-[#D0DAE3]">
+              <h3 class="text-lg sm:text-xl font-bold text-[#071B38] mb-6">
+                Cómo solicitar su licencia permanente
+              </h3>
+
+              <ol class="space-y-5">
+                <li class="flex items-start gap-4">
+                  <span class="w-8 h-8 rounded-full bg-[#071B38] text-white text-sm font-bold flex items-center justify-center shrink-0 tabular-nums">1</span>
+                  <div>
+                    <p class="font-semibold text-[#071B38]">Instale y pruebe FIDES durante 15 días</p>
+                    <p class="text-sm text-[#071B38]/75 mt-1 leading-relaxed">
+                      Descargue e instale el programa en el equipo Windows de 64 bits donde administrará su cartera.
+                    </p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-4">
+                  <span class="w-8 h-8 rounded-full bg-[#071B38] text-white text-sm font-bold flex items-center justify-center shrink-0 tabular-nums">2</span>
+                  <div>
+                    <p class="font-semibold text-[#071B38]">Copie su ID de Equipo</p>
+                    <p class="text-sm text-[#071B38]/75 mt-1 leading-relaxed">
+                      Dentro de FIDES, abra el apartado <strong class="font-semibold text-[#071B38]">&ldquo;Ayuda y Acerca de&rdquo;</strong> y copie el código correspondiente a su <strong class="font-semibold text-[#071B38]">ID de Equipo</strong>.
+                    </p>
+                  </div>
+                </li>
+                <li class="flex items-start gap-4">
+                  <span class="w-8 h-8 rounded-full bg-[#18A4DC] text-[#071B38] text-sm font-bold flex items-center justify-center shrink-0 tabular-nums">3</span>
+                  <div>
+                    <p class="font-semibold text-[#071B38]">Envíelo por WhatsApp o correo electrónico</p>
+                    <p class="text-sm text-[#071B38]/75 mt-1 leading-relaxed">
+                      Comparta su ID de Equipo por WhatsApp o al correo <strong class="font-semibold text-[#071B38]">fides@chairezasesores.com</strong> para gestionar su licencia permanente o recibir soporte técnico.
+                    </p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+          </div>
+
+          <!-- Canales Directos de Contacto -->
+          <div class="lg:col-span-5 reveal" style="--delay: 80ms;">
+            <div class="bento-card-dark bento-glow rounded-3xl p-7 sm:p-9 h-full text-white flex flex-col justify-between gap-7">
+              <div>
+                <span class="type-eyebrow inline-block text-[11px] font-semibold uppercase text-[#18A4DC] mb-3">
+                  Canales directos
+                </span>
+                <h3 class="text-xl font-bold text-white mb-3">
+                  Contacto para licencias y soporte
+                </h3>
+                <p class="type-body text-sm text-[#D0DAE3]">
+                  Escríbanos directamente con su ID de Equipo o cualquier duda relacionada con la instalación, actualización o respaldo de FIDES.
+                </p>
+              </div>
+
+              <div class="space-y-4">
+                <a
+                  href="https://wa.me/524921448972?text=Hola%2C%20me%20interesa%20informaci%C3%B3n%20o%20soporte%20sobre%20FIDES."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="tactile cta-fides w-full inline-flex items-center justify-center gap-2.5 rounded-full bg-[#18A4DC] hover:bg-[#32B4E8] px-6 py-3.5 text-sm font-bold text-[#071B38]"
+                >
+                  <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.9 11.9 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42Zm-8.46 18.33h-.01a9.89 9.89 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.27c0-5.46 4.45-9.91 9.92-9.91 2.65 0 5.14 1.03 7.01 2.91a9.84 9.84 0 0 1 2.9 7c0 5.47-4.45 9.89-9.92 9.89Zm5.44-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+                  </svg>
+                  Enviar mensaje por WhatsApp
+                </a>
+
+                <a
+                  href="mailto:fides@chairezasesores.com"
+                  class="tactile w-full inline-flex items-center justify-center gap-2.5 rounded-full border border-[#D0DAE3]/35 bg-white/[0.06] hover:bg-white/[0.12] px-6 py-3.5 text-sm font-semibold text-white"
+                >
+                  <svg class="w-4 h-4 shrink-0 text-[#18A4DC]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 0 0 2.22 0L21 8M5 19h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2z" />
+                  </svg>
+                  fides@chairezasesores.com
+                </a>
+
+                <p class="text-xs text-[#D0DAE3]/75 text-center tabular-nums">
+                  WhatsApp de soporte: +52 492 144 8972
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de Página -->
+  <footer class="bg-[#071B38] text-white border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-14 sm:py-16">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6 pb-8 border-b border-white/10">
+        <div>
+          <p class="text-base font-extrabold tracking-[0.14em] text-white">FIDES</p>
+          <p class="text-xs sm:text-sm text-[#D0DAE3] mt-1">
+            Gestor de Pólizas 100% Offline para Agentes de Seguros · Windows (64 bits)
+          </p>
+        </div>
+
+        <a
+          href="index.html"
+          class="tactile inline-flex items-center justify-center gap-2 rounded-full border border-[#18A4DC]/45 bg-white/[0.06] hover:bg-[#18A4DC] hover:text-[#071B38] px-5 py-2.5 text-sm font-semibold text-white self-start md:self-auto"
+        >
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+          </svg>
+          Volver a la portada de chairezasesores.com
+        </a>
+      </div>
+
+      <div class="pt-8 space-y-3 text-xs sm:text-sm text-[#D0DAE3] leading-relaxed">
+        <p>
+          FIDES es una herramienta independiente desarrollada por Luis Enrique Cháirez López. No está afiliada, patrocinada ni respaldada oficialmente por Grupo Financiero Inbursa. El agente es responsable de verificar cifras, fechas y coberturas contra las carátulas oficiales.
+        </p>
+        <p class="text-xs text-[#D0DAE3]/65">
+          © <span id="year"></span> Luis Enrique Cháirez López · chairezasesores.com
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/apple-ui.js" defer></script>
+  <script>
+    (function () {
+      fetch('https://api.github.com/repos/asraroth/chairez-asesores-web/releases/latest', {
+        headers: { Accept: 'application/vnd.github+json' },
+      })
+        .then(function (res) {
+          return res.ok ? res.json() : null;
+        })
+        .then(function (data) {
+          var raw = data && typeof data.tag_name === 'string' ? data.tag_name.trim() : '';
+          if (!raw) return;
+          var version = /^v/i.test(raw) ? raw : 'v' + raw;
+          document.querySelectorAll('[data-fides-version]').forEach(function (el) {
+            el.textContent = version;
+          });
+          document.title = document.title.replace(/v\d+\.\d+\.\d+[^\s—]*/i, version);
+        })
+        .catch(function () {});
+    })();
+  </script>
+</body>
+</html>
