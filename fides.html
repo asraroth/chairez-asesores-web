@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FIDES v1.5.1 — Gestor de Pólizas 100% Offline para Windows | chairezasesores.com</title>
-  <meta name="description" content="Descargue FIDES v1.5.1 para Windows (64 bits), gestor de pólizas 100% offline para agentes de seguros. Incluye 15 días de prueba gratuita y licencia permanente por equipo." />
+  <title>FIDES — Gestor de Pólizas 100% Offline para Windows | chairezasesores.com</title>
+  <meta name="description" content="Descargue FIDES desde Microsoft Store para Windows (64 bits), gestor de pólizas 100% offline para agentes de seguros. Incluye 15 días de prueba gratuita y licencia permanente por equipo." />
+  <link rel="canonical" href="https://chairezasesores.com/fides.html" />
   <link rel="icon" href="./favicon.ico" sizes="any" />
   <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
@@ -78,13 +79,13 @@
           </div>
           <div class="flex flex-col leading-tight">
             <span class="text-base font-extrabold tracking-[0.14em] text-white">FIDES</span>
-            <span class="text-[11px] font-medium text-[#D0DAE3]"><span data-fides-version>v1.5.1</span> · Windows</span>
+            <span class="text-[11px] font-medium text-[#D0DAE3]">Windows (64 bits) · 100% Offline</span>
           </div>
         </a>
 
         <!-- Navegación Escritorio -->
         <nav class="hidden lg:flex items-center gap-1" aria-label="Navegación principal">
-          <a href="index.html" class="tactile px-3.5 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/[0.08]">Inicio</a>
+          <a href="/" class="tactile px-3.5 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/[0.08]">Inicio</a>
           <a href="medicos.html" class="tactile px-3.5 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/[0.08]">Médicos</a>
           <a href="restaurantes.html" class="tactile px-3.5 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/[0.08]">Restaurantes</a>
           <a href="empresas.html" class="tactile px-3.5 py-2 rounded-full text-sm font-medium text-white/85 hover:text-white hover:bg-white/[0.08]">Empresas</a>
@@ -118,7 +119,7 @@
     <div id="mobile-menu" data-open="false" aria-hidden="true" class="mobile-drawer lg:hidden bg-[#041226]/95 border-t border-white/10">
       <div class="mobile-drawer-inner">
         <div class="px-5 pt-4 pb-6 space-y-1">
-          <a href="index.html" class="tactile block px-3.5 py-2.5 rounded-xl text-base font-medium text-white hover:bg-white/[0.06]">Inicio</a>
+          <a href="/" class="tactile block px-3.5 py-2.5 rounded-xl text-base font-medium text-white hover:bg-white/[0.06]">Inicio</a>
           <a href="medicos.html" class="tactile block px-3.5 py-2.5 rounded-xl text-base font-medium text-white hover:bg-white/[0.06]">Médicos</a>
           <a href="restaurantes.html" class="tactile block px-3.5 py-2.5 rounded-xl text-base font-medium text-white hover:bg-white/[0.06]">Restaurantes</a>
           <a href="empresas.html" class="tactile block px-3.5 py-2.5 rounded-xl text-base font-medium text-white hover:bg-white/[0.06]">Empresas</a>
@@ -126,16 +127,20 @@
           <a href="inversiones.html" class="tactile block px-3.5 py-2.5 rounded-xl text-base font-medium text-white hover:bg-white/[0.06]">Inversiones</a>
           <a href="fides.html" aria-current="page" class="tactile block px-3.5 py-2.5 rounded-xl text-base font-semibold text-[#18A4DC] bg-white/[0.08]">FIDES</a>
           <div class="pt-4">
-            <button
-              type="button"
-              data-open-download-modal
-              aria-haspopup="dialog"
-              aria-controls="modal-descarga"
-              class="tactile cta-fides w-full inline-flex items-center justify-center gap-2 rounded-full bg-[#18A4DC] hover:bg-[#32B4E8] px-5 py-3 text-sm font-bold text-[#071B38]"
+            <a
+              href="https://apps.microsoft.com/detail/9NPWCBF90LFD?hl=es-mx&gl=MX"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="tactile w-full inline-flex items-center justify-center gap-2.5 rounded-xl bg-white hover:bg-[#D0DAE3] px-5 py-3 text-sm font-bold text-[#071B38]"
             >
-              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4-4m4 4l4-4M4 19h16"/></svg>
-              Descargar FIDES <span data-fides-version>v1.5.1</span>
-            </button>
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 21 21" aria-hidden="true">
+                <rect x="1" y="1" width="9" height="9" fill="#F25022" />
+                <rect x="11" y="1" width="9" height="9" fill="#7FBA00" />
+                <rect x="1" y="11" width="9" height="9" fill="#00A4EF" />
+                <rect x="11" y="11" width="9" height="9" fill="#FFB900" />
+              </svg>
+              Obtener en Microsoft Store
+            </a>
           </div>
         </div>
       </div>
@@ -143,7 +148,7 @@
   </header>
 
   <main>
-    <!-- Encabezado Principal FIDES v1.5.1 -->
+    <!-- Encabezado Principal FIDES -->
     <section class="relative bg-[#071B38] text-white overflow-hidden">
       <div class="hero-grid-bg absolute inset-0 pointer-events-none"></div>
       <div
@@ -159,14 +164,14 @@
               style="--delay: 0ms;"
             >
               <span class="w-2 h-2 rounded-full bg-[#18A4DC]"></span>
-              Windows (64 bits) · 100% Offline
+              Microsoft Store · Windows (64 bits) · 100% Offline
             </span>
 
             <h1
               class="hero-enter type-display font-extrabold text-white mb-4"
               style="--delay: 60ms;"
             >
-              FIDES <span class="text-[#18A4DC]" data-fides-version>v1.5.1</span>
+              FIDES
             </h1>
 
             <p
@@ -183,31 +188,48 @@
               Aplicación de escritorio para Windows de 64 bits diseñada para administrar su cartera de pólizas de forma local, directa y sin depender de conexión a internet ni servidores externos.
             </p>
 
-            <!-- Botón Principal de Descarga Directa -->
-            <div class="hero-enter flex flex-col sm:flex-row sm:items-center gap-4" style="--delay: 210ms;">
-              <button
-                type="button"
-                data-open-download-modal
-                aria-haspopup="dialog"
-                aria-controls="modal-descarga"
-                class="tactile cta-fides inline-flex items-center justify-center gap-3 rounded-full bg-[#18A4DC] hover:bg-[#32B4E8] px-7 py-4 text-base font-bold text-[#071B38] focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-[#071B38] focus-visible:ring-[#18A4DC]"
+            <!-- Distintivo Oficial de Microsoft Store -->
+            <div class="hero-enter flex flex-wrap items-center gap-4" style="--delay: 210ms;">
+              <a
+                href="https://apps.microsoft.com/detail/9NPWCBF90LFD?hl=es-mx&gl=MX"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Obtener FIDES en Microsoft Store"
+                class="tactile inline-flex items-center shrink-0 rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-[#071B38] focus-visible:ring-[#18A4DC]"
               >
-                <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4-4m4 4l4-4M4 19h16" />
-                </svg>
-                Descargar FIDES <span data-fides-version>v1.5.1</span> (.exe)
-              </button>
+                <img
+                  id="ms-store-badge-img"
+                  src="https://get.microsoft.com/images/es%20light.svg"
+                  alt="Obtener en Microsoft Store"
+                  class="h-14 w-auto block rounded-lg shadow-lg"
+                />
+                <span
+                  id="ms-store-badge-fallback"
+                  class="hidden h-14 px-4 rounded-lg bg-white text-[#071B38] border border-[#D0DAE3] shadow-lg items-center gap-3"
+                >
+                  <svg class="w-6 h-6 shrink-0" viewBox="0 0 21 21" aria-hidden="true">
+                    <rect x="1" y="1" width="9" height="9" fill="#F25022" />
+                    <rect x="11" y="1" width="9" height="9" fill="#7FBA00" />
+                    <rect x="1" y="11" width="9" height="9" fill="#00A4EF" />
+                    <rect x="11" y="11" width="9" height="9" fill="#FFB900" />
+                  </svg>
+                  <span class="flex flex-col leading-tight text-left">
+                    <span class="text-[10px] font-medium text-[#071B38]/75">Obtener en</span>
+                    <span class="text-sm font-bold tracking-tight text-[#071B38]">Microsoft Store</span>
+                  </span>
+                </span>
+              </a>
 
               <a
                 href="#licencia-soporte"
-                class="tactile inline-flex items-center justify-center gap-2 rounded-full border border-[#D0DAE3]/35 bg-white/[0.06] hover:bg-white/[0.12] px-6 py-4 text-sm font-semibold text-white"
+                class="tactile inline-flex items-center justify-center gap-2 h-14 rounded-full border border-[#D0DAE3]/35 bg-white/[0.06] hover:bg-white/[0.12] px-6 text-sm font-semibold text-white"
               >
                 Activación y soporte
               </a>
             </div>
 
-            <p class="hero-enter mt-4 text-xs sm:text-sm text-[#D0DAE3]/80" style="--delay: 250ms;">
-              Instalador directo <span class="font-semibold text-white">FIDES.Setup.exe</span> · Para Windows 64 bits · Incluye 15 días de prueba gratuita.
+            <p class="hero-enter mt-4 text-xs sm:text-sm text-[#D0DAE3]/85 leading-relaxed max-w-2xl" style="--delay: 250ms;">
+              Instalación oficial para Windows de 64 bits con actualizaciones automáticas. Incluye 15 días de prueba gratuita.
             </p>
           </div>
 
@@ -216,7 +238,7 @@
             <div class="glass-panel rounded-3xl p-6 sm:p-8 space-y-5">
               <div class="flex items-center justify-between border-b border-white/10 pb-4">
                 <span class="type-eyebrow text-[11px] font-semibold uppercase text-[#18A4DC]">Ficha de descarga</span>
-                <span data-fides-version class="rounded-full bg-[#18A4DC]/15 border border-[#18A4DC]/35 px-3 py-1 text-xs font-semibold text-white tabular-nums">v1.5.1</span>
+                <span class="rounded-full bg-[#18A4DC]/15 border border-[#18A4DC]/35 px-3 py-1 text-xs font-semibold text-white">Microsoft Store</span>
               </div>
 
               <dl class="space-y-4 text-sm">
@@ -229,8 +251,8 @@
                   <dd class="font-semibold text-white text-right">100% Offline (local)</dd>
                 </div>
                 <div class="flex items-start justify-between gap-4 border-b border-white/10 pb-3.5">
-                  <dt class="text-[#D0DAE3]">Archivo de instalación</dt>
-                  <dd class="font-semibold text-white text-right">FIDES.Setup.exe</dd>
+                  <dt class="text-[#D0DAE3]">Instalación oficial</dt>
+                  <dd class="font-semibold text-white text-right">Microsoft Store<br /><span class="text-xs font-normal text-[#D0DAE3]">Actualizaciones automáticas</span></dd>
                 </div>
                 <div class="flex items-start justify-between gap-4">
                   <dt class="text-[#D0DAE3]">Licenciamiento</dt>
@@ -356,7 +378,7 @@
                 Si ya tiene una versión anterior instalada, exporte primero su respaldo JSON
               </h2>
               <p class="type-body text-sm sm:text-base text-[#071B38]/85">
-                Antes de instalar <strong class="font-semibold text-[#071B38]">FIDES <span data-fides-version>v1.5.1</span></strong> sobre una instalación previa, abra su versión actual de FIDES y <strong class="font-semibold text-[#071B38]">exporte un respaldo en formato JSON de su cartera</strong> en una ubicación segura de su equipo. Realice la actualización únicamente después de confirmar que cuenta con dicho archivo de respaldo.
+                Antes de instalar una nueva actualización de <strong class="font-semibold text-[#071B38]">FIDES</strong> sobre una instalación previa, abra su versión actual de FIDES y <strong class="font-semibold text-[#071B38]">exporte un respaldo en formato JSON de su cartera</strong> en una ubicación segura de su equipo. Realice la actualización únicamente después de confirmar que cuenta con dicho archivo de respaldo.
               </p>
             </div>
           </div>
@@ -480,7 +502,7 @@
         </div>
 
         <a
-          href="index.html"
+          href="/"
           class="tactile inline-flex items-center justify-center gap-2 rounded-full border border-[#18A4DC]/45 bg-white/[0.06] hover:bg-[#18A4DC] hover:text-[#071B38] px-5 py-2.5 text-sm font-semibold text-white self-start md:self-auto"
         >
           <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
@@ -501,120 +523,21 @@
     </div>
   </footer>
 
-  <!-- Modal de Aviso Preventivo de Windows -->
-  <div
-    id="modal-descarga"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="titulo-modal-descarga"
-    aria-hidden="true"
-    class="fixed inset-0 z-50 hidden items-center justify-center bg-[#041226]/75 backdrop-blur-sm p-4 sm:p-6"
-  >
-    <div class="relative w-full max-w-lg rounded-3xl bg-white text-[#071B38] border border-[#D0DAE3] shadow-2xl overflow-hidden">
-      <div class="bg-[#071B38] text-white px-6 py-5 sm:px-7 flex items-center justify-between gap-4">
-        <div class="flex items-center gap-3">
-          <div class="w-10 h-10 rounded-xl bg-[#18A4DC]/15 border border-[#18A4DC]/40 text-[#18A4DC] flex items-center justify-center shrink-0">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v5c0 4.8-3 8.9-7 10-4-1.1-7-5.2-7-10V6l7-3z" />
-              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8.5v4m0 3h.01" />
-            </svg>
-          </div>
-          <h2 id="titulo-modal-descarga" class="text-lg sm:text-xl font-bold text-white leading-snug">
-            Aviso importante antes de instalar
-          </h2>
-        </div>
-
-        <button
-          type="button"
-          data-close-download-modal
-          aria-label="Cerrar aviso"
-          class="tactile inline-flex items-center justify-center w-9 h-9 rounded-full text-[#D0DAE3] hover:text-white hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#18A4DC] shrink-0"
-        >
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-          </svg>
-        </button>
-      </div>
-
-      <div class="px-6 py-6 sm:px-7 sm:py-7 space-y-5">
-        <p class="type-body text-sm sm:text-base text-[#071B38]/85">
-          Al ser una aplicación independiente sin certificado comercial de Microsoft, Windows mostrará una pantalla azul preventiva indicando <span class="font-semibold text-[#071B38]">&ldquo;Editor desconocido&rdquo;</span> la primera vez que ejecute <code class="font-semibold text-[#071B38] bg-[#D0DAE3]/40 px-1.5 py-0.5 rounded">FIDES.Setup.exe</code>.
-        </p>
-
-        <div class="rounded-2xl border border-[#18A4DC]/45 bg-[#18A4DC]/[0.08] px-4 py-3.5 text-sm sm:text-[15px] text-[#071B38] leading-relaxed">
-          Para instalarlo con normalidad, solo haga clic en <strong class="font-bold text-[#071B38]">Más información</strong> y después en <strong class="font-bold text-[#071B38]">Ejecutar de todas formas</strong>.
-        </div>
-
-        <div class="flex flex-col-reverse sm:flex-row sm:items-center sm:justify-end gap-3 pt-1">
-          <button
-            type="button"
-            data-close-download-modal
-            class="tactile inline-flex items-center justify-center rounded-full border border-[#D0DAE3] hover:border-[#071B38]/40 px-5 py-3 text-sm font-semibold text-[#071B38]/80 hover:text-[#071B38] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#18A4DC]"
-          >
-            Cancelar
-          </button>
-
-          <a
-            id="confirm-download-btn"
-            href="https://github.com/asraroth/chairez-asesores-web/releases/latest/download/FIDES.Setup.exe"
-            data-close-download-modal
-            class="tactile cta-fides inline-flex items-center justify-center gap-2.5 rounded-full bg-[#18A4DC] hover:bg-[#32B4E8] px-6 py-3 text-sm sm:text-base font-bold text-[#071B38] focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-[#18A4DC]"
-          >
-            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0l-4-4m4 4l4-4M4 19h16" />
-            </svg>
-            Entendido, descargar FIDES
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <script src="./assets/apple-ui.js" defer></script>
   <script>
     (function () {
-      var modal = document.getElementById('modal-descarga');
-      var confirmBtn = document.getElementById('confirm-download-btn');
-      var lastTrigger = null;
-
-      if (modal) {
-        var openModal = function (trigger) {
-          lastTrigger = trigger || null;
-          modal.classList.remove('hidden');
-          modal.classList.add('flex');
-          modal.setAttribute('aria-hidden', 'false');
-          document.body.style.overflow = 'hidden';
-          if (confirmBtn) confirmBtn.focus();
+      var badgeImg = document.getElementById('ms-store-badge-img');
+      var badgeFallback = document.getElementById('ms-store-badge-fallback');
+      if (badgeImg && badgeFallback) {
+        var showFallback = function () {
+          badgeImg.classList.add('hidden');
+          badgeFallback.classList.remove('hidden');
+          badgeFallback.classList.add('inline-flex');
         };
-
-        var closeModal = function () {
-          if (modal.classList.contains('hidden')) return;
-          modal.classList.add('hidden');
-          modal.classList.remove('flex');
-          modal.setAttribute('aria-hidden', 'true');
-          document.body.style.overflow = '';
-          if (lastTrigger && typeof lastTrigger.focus === 'function') {
-            lastTrigger.focus();
-          }
-        };
-
-        document.querySelectorAll('[data-open-download-modal]').forEach(function (btn) {
-          btn.addEventListener('click', function () {
-            openModal(btn);
-          });
-        });
-
-        modal.querySelectorAll('[data-close-download-modal]').forEach(function (el) {
-          el.addEventListener('click', closeModal);
-        });
-
-        modal.addEventListener('click', function (e) {
-          if (e.target === modal) closeModal();
-        });
-
-        document.addEventListener('keydown', function (e) {
-          if (e.key === 'Escape') closeModal();
-        });
+        badgeImg.addEventListener('error', showFallback);
+        if (badgeImg.complete && badgeImg.naturalWidth === 0) {
+          showFallback();
+        }
       }
 
       var preview = document.getElementById('fides-preview');
@@ -633,23 +556,6 @@
           probe.src = previewSrc;
         }
       }
-
-      fetch('https://api.github.com/repos/asraroth/chairez-asesores-web/releases/latest', {
-        headers: { Accept: 'application/vnd.github+json' },
-      })
-        .then(function (res) {
-          return res.ok ? res.json() : null;
-        })
-        .then(function (data) {
-          var raw = data && typeof data.tag_name === 'string' ? data.tag_name.trim() : '';
-          if (!raw) return;
-          var version = /^v/i.test(raw) ? raw : 'v' + raw;
-          document.querySelectorAll('[data-fides-version]').forEach(function (el) {
-            el.textContent = version;
-          });
-          document.title = document.title.replace(/v\d+\.\d+\.\d+[^\s—]*/i, version);
-        })
-        .catch(function () {});
     })();
   </script>
 </body>
